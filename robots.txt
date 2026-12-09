@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://investimmopro.github.io/sitemap.xml
