@@ -147,6 +147,7 @@ legend{font:600 15px Inter,sans-serif;color:var(--gold);margin-bottom:8px}
 .gen input{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 /* report */
 #rapport[hidden]{display:none}
+.btn[hidden],.pp-txt[hidden]{display:none}
 #rapport,#simulateur,#offres,#faq,#pourquoi{scroll-margin-top:80px}
 .rep{background:#fff;border:1px solid var(--line);border-radius:10px;max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px);display:grid;gap:26px}
 .rep .run{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B5320;border-bottom:1px solid var(--navy);padding-bottom:10px}
@@ -326,6 +327,7 @@ footer a{color:var(--gold2)}
       <div class="acts">
         <button class="btn navy" type="button" onclick="window.print()">Imprimer ou enregistrer en PDF</button>
         <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener">Payer mon étude · 149 €</a>
+        <a class="btn ghost pay paypal" href="#" target="_blank" rel="noopener" hidden>Payer avec PayPal · 149 €</a>
         <a class="btn ghost" id="wa2" href="#" target="_blank" rel="noopener">Envoyer ma simulation sur WhatsApp</a>
       </div>
     </div>
@@ -396,8 +398,9 @@ footer a{color:var(--gold2)}
       <label class="consent"><input type="checkbox" class="cgv-ok"> <span>J'ai lu les <a href="cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
       <p class="consent-msg" role="alert" style="margin:0"></p>
       <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener">Payer mon étude · 149 €</a>
+      <a class="btn ghost pay paypal" href="#" target="_blank" rel="noopener" hidden style="margin-top:0">Payer avec PayPal · 149 €</a>
       <a class="btn ghost" id="wa3" href="#" target="_blank" rel="noopener" style="margin-top:0">Une question avant ? WhatsApp</a>
-      <span class="small">Paiement sécurisé par carte ou Apple Pay. Ensuite, envoyez-moi les informations du bien sur WhatsApp ou par e-mail : je vous confirme la commande et vous recevez votre facture.</span>
+      <span class="small">Paiement sécurisé par carte ou Apple Pay<span class="pp-txt" hidden>, ou avec PayPal</span>. Ensuite, envoyez-moi les informations du bien sur WhatsApp ou par e-mail : je vous confirme la commande et vous recevez votre facture.</span>
       <span class="small">Échange de 20 minutes offert pour cadrer votre projet. <a href="cgv.html" style="color:#D9C28F">Conditions de vente</a></span>
     </div>
   </div>
@@ -584,6 +587,10 @@ form.addEventListener('input',()=>{
 form.addEventListener('submit',e=>e.preventDefault());
 $('adr').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false);else links()});
 $('nom').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false)});
+// PayPal : indiquez ici votre nom PayPal.me (ex. 'investimmopro' pour paypal.me/investimmopro).
+// Tant que c'est vide, les boutons PayPal restent cachés.
+const PAYPAL_ME='';
+if(PAYPAL_ME){document.querySelectorAll('a.paypal').forEach(a=>{a.href='https://www.paypal.me/'+encodeURIComponent(PAYPAL_ME)+'/149EUR';a.hidden=false});document.querySelectorAll('.pp-txt').forEach(t=>t.hidden=false)}
 // Paiement : accord exprès demandé avant (CGV, article 5).
 const oks=()=>document.querySelectorAll('.cgv-ok');
 document.addEventListener('change',e=>{if(e.target.classList.contains('cgv-ok')){oks().forEach(c=>c.checked=e.target.checked);if(e.target.checked)document.querySelectorAll('.consent-msg').forEach(m=>m.textContent='')}});
