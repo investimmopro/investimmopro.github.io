@@ -589,7 +589,7 @@ $('adr').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false);
 $('nom').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false)});
 // PayPal : collez ici le lien de paiement créé dans PayPal (ex. 'https://www.paypal.com/ncp/payment/XXXX').
 // Tant que c'est vide, les boutons PayPal restent cachés.
-const PAYPAL_LINK='';
+const PAYPAL_LINK='https://www.paypal.com/ncp/payment/W7AM4DGTJJF76';
 if(/^https:\/\/(www\.)?paypal\.(com|me)\//.test(PAYPAL_LINK)){document.querySelectorAll('a.paypal').forEach(a=>{a.href=PAYPAL_LINK;a.hidden=false});document.querySelectorAll('.pp-txt').forEach(t=>t.hidden=false)}
 // Paiement : accord exprès demandé avant (CGV, article 5).
 const oks=()=>document.querySelectorAll('.cgv-ok');
