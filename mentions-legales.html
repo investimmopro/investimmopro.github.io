@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mentions légales · INVESTIMMO PRO</title>
-<meta name="description" content="Mentions légales du site INVESTIMMO PRO, investissement immobilier partout en France.">
+<title data-i18n="ml.title">Mentions légales · INVESTIMMO PRO</title>
+<meta name="description" data-i18n-attr="content=ml.desc" content="Mentions légales du site INVESTIMMO PRO, investissement immobilier partout en France.">
 <link rel="canonical" href="https://investimmopro.github.io/mentions-legales.html">
-<link rel="icon" href="favicon.png" type="image/png"><meta name="robots" content="noindex"><style>body{background:#F7F4EC;color:#0F1B2D;font:16px/1.6 Inter,system-ui,sans-serif;margin:0;padding:40px max(5vw,16px)}main{max-width:760px;margin:0 auto}h1,h2{font-family:Georgia,serif}a{color:#8A6A2B}</style>
+<link rel="icon" href="favicon.png" type="image/png"><meta name="robots" content="noindex"><style>body{background:#F7F4EC;color:#0F1B2D;font:16px/1.6 Inter,system-ui,sans-serif;margin:0;padding:40px max(5vw,16px)}main{max-width:760px;margin:0 auto}h1,h2{font-family:Georgia,serif}a{color:#8A6A2B}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.lang{font:600 14px Inter,system-ui,sans-serif;min-height:40px;padding:6px 8px;border:1px solid #CFC8B6;border-radius:8px;background:transparent;color:#0F1B2D;cursor:pointer}.note{font-size:14px;font-style:italic;color:#3A4250}.note:empty{display:none}</style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -16,7 +16,10 @@
 <meta name="theme-color" content="#0F1B2D">
 </head>
 <body><main>
-<p><a href="index.html">← Retour au site</a></p>
+<p class="top"><a href="index.html" data-i18n="back">← Retour au site</a>
+<select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua"><option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="de" lang="de">DE</option><option value="it" lang="it">IT</option></select></p>
+<p class="note" data-i18n="legal.note"></p>
+<div data-i18n="ml.body">
 <h1>Mentions légales</h1>
 <h2>Éditeur du site</h2>
 <p>INVESTIMMO PRO est la marque de l'entreprise individuelle de Wissam Zamrani, investisseur immobilier<br>Saint-Étienne (Loire)<br>Téléphone : 06 50 31 85 32 · E-mail : investimmopro@outlook.fr<br>SIREN : 830 612 180</p>
@@ -33,6 +36,11 @@
 <p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
 <h2>Avertissement</h2>
 <p>Les simulations et rapports sont indicatifs, établis à partir des hypothèses saisies. Ils ne constituent ni un conseil en investissement, ni un conseil juridique ou fiscal, ni une offre de prêt. Faites-les valider par les professionnels compétents (banque, expert-comptable, notaire) avant tout engagement.</p>
-</main><script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))}</script>
+</div>
+</main>
+<script src="i18n.js"></script>
+<script src="i18n-legal.js"></script>
+<script>I18N.init()</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))}</script>
 </body>
 </html>

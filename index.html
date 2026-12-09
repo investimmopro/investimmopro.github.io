@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>INVESTIMMO PRO · Investir comme une entreprise · Simulateur et rapport gratuit</title>
-<meta name="description" content="Simulez votre investissement locatif, partout en France. Rapport de 1er niveau gratuit et immédiat, étude complète sur demande.">
+<title data-i18n="m.title">INVESTIMMO PRO · Investir comme une entreprise · Simulateur et rapport gratuit</title>
+<meta name="description" data-i18n-attr="content=m.desc" content="Simulez votre investissement locatif, partout en France. Rapport de 1er niveau gratuit et immédiat, étude complète sur demande.">
 <link rel="canonical" href="https://investimmopro.github.io/">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -77,6 +77,10 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 nav a{text-decoration:none;font-weight:500;margin-left:20px;font-size:15px}
 @media(max-width:760px){nav a:not(.btn){display:none}}
 nav .btn{padding:10px 16px;min-height:40px;font-size:14px}
+nav{display:flex;align-items:center}
+.lang{font:600 14px Inter,sans-serif;min-height:40px;padding:6px 8px;margin-left:20px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+nav .lang+.btn{margin-left:12px}
+@media(max-width:420px){.lang{margin-left:0;min-height:36px;padding:4px 6px;font-size:13px}nav .lang+.btn{margin-left:6px}}
 /* hero */
 .hero{background:var(--navy);color:#F7F4EC}
 .hero .lead{color:#D5DBE5}
@@ -186,7 +190,7 @@ legend{font:600 15px Inter,sans-serif;color:var(--gold);margin-bottom:8px}
 .ex strong{display:block;font:600 clamp(28px,3.4vw,40px)/1 Fraunces,serif;margin-bottom:8px}
 .ex span{color:var(--soft);font-size:15px}
 .cmp{width:100%;border-collapse:collapse;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
-.cmp th,.cmp td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;hyphens:auto;overflow-wrap:anywhere}
 .cmp thead th{background:var(--navy);color:#F7F4EC;font-weight:600}
 .cmp thead th:last-child{color:var(--gold2)}
 .cmp td:first-child{font-weight:600;width:22%}
@@ -249,27 +253,30 @@ footer a{color:var(--gold2)}
 <body>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="#"><img src="logo/logo-96.png" alt="Logo INVESTIMMO PRO" width="40" height="40"><span>INVESTIMMO PRO<small>Chiffrez l'avenir avant de signer le présent.</small></span></a>
+  <a class="brand" href="#"><img src="logo/logo-96.png" alt="Logo INVESTIMMO PRO" width="40" height="40"><span>INVESTIMMO PRO<small data-i18n="tagline">Chiffrez l'avenir avant de signer le présent.</small></span></a>
   <nav>
-    <a href="#simulateur">Simulateur</a>
-    <a href="#pourquoi">Pourquoi</a>
-    <a href="#offres">Études</a>
-    <a href="#faq">Questions</a>
-    <a class="btn navy" href="#simulateur">Rapport gratuit</a>
+    <a href="#simulateur" data-i18n="nav.sim">Simulateur</a>
+    <a href="#pourquoi" data-i18n="nav.why">Pourquoi</a>
+    <a href="#offres" data-i18n="nav.offers">Études</a>
+    <a href="#faq" data-i18n="nav.faq">Questions</a>
+    <select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua">
+      <option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="de" lang="de">DE</option><option value="it" lang="it">IT</option>
+    </select>
+    <a class="btn navy" href="#simulateur" data-i18n="nav.cta">Rapport gratuit</a>
   </nav>
 </div></header>
 
 <main>
 <section class="band hero"><div class="wrap">
  <div class="hero-grid"><div class="hero-txt">
-  <div class="eyebrow">Investissement locatif · Partout en France</div>
-  <h1>Votre investissement locatif, chiffré comme une entreprise</h1>
-  <p class="lead">Entrez le prix, le crédit et le loyer. Vous obtenez tout de suite un rapport gratuit : ce qui reste chaque mois, la résistance aux imprévus et un premier avis. Pour décider avant de signer, je réalise l'étude complète.</p>
+  <div class="eyebrow" data-i18n="hero.eyebrow">Investissement locatif · Partout en France</div>
+  <h1 data-i18n="hero.h1">Votre investissement locatif, chiffré comme une entreprise</h1>
+  <p class="lead" data-i18n="hero.lead">Entrez le prix, le crédit et le loyer. Vous obtenez tout de suite un rapport gratuit : ce qui reste chaque mois, la résistance aux imprévus et un premier avis. Pour décider avant de signer, je réalise l'étude complète.</p>
   <div class="row">
-    <a class="btn gold" href="#simulateur">Obtenir mon rapport gratuit</a>
-    <a class="btn ghost" href="#offres">Étude complète · 149 €</a>
+    <a class="btn gold" href="#simulateur" data-i18n="hero.cta1">Obtenir mon rapport gratuit</a>
+    <a class="btn ghost" href="#offres" data-i18n="hero.cta2">Étude complète · 149 €</a>
   </div>
-  <p style="margin:22px 0 0;font:600 clamp(18px,2vw,22px) Fraunces,serif;color:#D9C28F">Une étude coûte 149 €. Une erreur coûte 20 ans de crédit.</p>
+  <p style="margin:22px 0 0;font:600 clamp(18px,2vw,22px) Fraunces,serif;color:#D9C28F" data-i18n="hero.punch">Une étude coûte 149 €. Une erreur coûte 20 ans de crédit.</p>
  </div>
  <div class="hero-anim" aria-hidden="true">
   <video autoplay muted loop playsinline preload="metadata" poster="animation/animation-pieces.jpg" width="900" height="900">
@@ -279,46 +286,46 @@ footer a{color:var(--gold2)}
  </div></div>
  <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){var v=document.querySelector('.hero-anim video');v.removeAttribute('autoplay');v.pause()}</script>
   <div class="proof">
-    <div><strong>2 minutes</strong><span>pour votre rapport de 1er niveau</span></div>
-    <div><strong>3 scénarios</strong><span>pessimiste, base et optimiste</span></div>
-    <div><strong>9 critères</strong><span>examinés dans l'étude complète</span></div>
+    <div data-i18n="proof1"><strong>2 minutes</strong><span>pour votre rapport de 1er niveau</span></div>
+    <div data-i18n="proof2"><strong>3 scénarios</strong><span>pessimiste, base et optimiste</span></div>
+    <div data-i18n="proof3"><strong>9 critères</strong><span>examinés dans l'étude complète</span></div>
   </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="eyebrow">Comment ça marche</div>
-  <h2>De l'idée à la décision, en trois étapes</h2>
+  <div class="eyebrow" data-i18n="how.eyebrow">Comment ça marche</div>
+  <h2 data-i18n="how.h2">De l'idée à la décision, en trois étapes</h2>
   <div class="steps">
-    <div class="step"><b>1</b><h3>Vous simulez</h3><p>Prix, travaux, crédit, loyer, charges : le résultat se met à jour en direct.</p></div>
-    <div class="step"><b>2</b><h3>Vous recevez le rapport gratuit</h3><p>Avis, score sur 4 critères, mois type et trois scénarios. À imprimer ou à garder en PDF.</p></div>
-    <div class="step"><b>3</b><h3>Je réalise l'étude complète</h3><p>Viabilité sur 9 critères, seuils de rupture, 1 000 cas simulés, conditions à réunir : un rapport premium pour décider.</p></div>
+    <div class="step"><b>1</b><h3 data-i18n="s1.h">Vous simulez</h3><p data-i18n="s1.p">Prix, travaux, crédit, loyer, charges : le résultat se met à jour en direct.</p></div>
+    <div class="step"><b>2</b><h3 data-i18n="s2.h">Vous recevez le rapport gratuit</h3><p data-i18n="s2.p">Avis, score sur 4 critères, mois type et trois scénarios. À imprimer ou à garder en PDF.</p></div>
+    <div class="step"><b>3</b><h3 data-i18n="s3.h">Je réalise l'étude complète</h3><p data-i18n="s3.p">Viabilité sur 9 critères, seuils de rupture, 1 000 cas simulés, conditions à réunir : un rapport premium pour décider.</p></div>
   </div>
 </div></section>
 
 <section class="band" id="simulateur" style="padding-top:0"><div class="wrap">
-  <div class="eyebrow">Simulateur</div>
-  <h2>Simulez votre projet</h2>
-  <p class="lead" style="margin-top:0">Partez d'un exemple ou de votre propre projet. Tous les champs sont modifiables.</p>
+  <div class="eyebrow" data-i18n="sim.eyebrow">Simulateur</div>
+  <h2 data-i18n="sim.h2">Simulez votre projet</h2>
+  <p class="lead" style="margin-top:0" data-i18n="sim.lead">Partez d'un exemple ou de votre propre projet. Tous les champs sont modifiables.</p>
   <div class="grid">
-    <section class="panel" aria-label="Réglages">
+    <section class="panel" aria-label="Réglages" data-i18n-attr="aria-label=sim.aria">
       <div class="presets" id="presets"></div>
       <form id="form" autocomplete="off"></form>
-      <p class="small">Frais de notaire estimés à 8 % (ancien). Le taux proposé dans les exemples (3,91 % sur 25 ans) est indicatif : remplacez-le par le taux proposé par votre banque. Les nombres décimaux s'écrivent avec une virgule ou un point.</p>
+      <p class="small" data-i18n="sim.note">Frais de notaire estimés à 8 % (ancien). Le taux proposé dans les exemples (3,91 % sur 25 ans) est indicatif : remplacez-le par le taux proposé par votre banque. Les nombres décimaux s'écrivent avec une virgule ou un point.</p>
     </section>
     <section class="panel res" aria-live="polite">
       <p class="verdict" id="verdict"></p>
       <p class="small" id="sub"></p>
       <div class="sc" id="sc"></div>
       <div class="kpi" id="kpi"></div>
-      <h3 style="font-size:20px;margin-bottom:8px">Le mois type (scénario de base)</h3>
+      <h3 style="font-size:20px;margin-bottom:8px" data-i18n="sim.month">Le mois type (scénario de base)</h3>
       <div class="bars" id="bars"></div>
       <div class="gen">
-        <strong>Votre rapport de 1er niveau, gratuit et immédiat</strong>
+        <strong data-i18n="gen.title">Votre rapport de 1er niveau, gratuit et immédiat</strong>
         <div class="two">
-          <label>Adresse ou ville du bien<input id="adr" placeholder="ex. 12 rue de la République, Lyon"></label>
-          <label>Votre prénom (facultatif)<input id="nom" placeholder="ex. Camille"></label>
+          <label><span data-i18n="gen.adr">Adresse ou ville du bien</span><input id="adr" placeholder="ex. 12 rue de la République, Lyon" data-i18n-attr="placeholder=gen.adr.ph"></label>
+          <label><span data-i18n="gen.nom">Votre prénom (facultatif)</span><input id="nom" placeholder="ex. Camille" data-i18n-attr="placeholder=gen.nom.ph"></label>
         </div>
-        <button class="btn navy" id="genbtn" type="button">Générer mon rapport gratuit</button>
+        <button class="btn navy" id="genbtn" type="button" data-i18n="gen.btn">Générer mon rapport gratuit</button>
       </div>
     </section>
   </div>
@@ -328,86 +335,69 @@ footer a{color:var(--gold2)}
   <div id="rapport" hidden>
     <article class="rep" id="rep"></article>
     <div class="repbar">
-      <label class="consent"><input type="checkbox" class="cgv-ok"> <span>J'ai lu les <a href="cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
+      <label class="consent"><input type="checkbox" class="cgv-ok"> <span data-i18n="consent">J'ai lu les <a href="cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
       <p class="consent-msg" role="alert"></p>
       <div class="acts">
-        <button class="btn navy" type="button" onclick="window.print()">Imprimer ou enregistrer en PDF</button>
-        <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener">Payer mon étude · 149 €</a>
-        <a class="btn ghost pay paypal" href="#" target="_blank" rel="noopener" hidden>Payer avec PayPal · 149 €</a>
-        <a class="btn ghost" id="wa2" href="#" target="_blank" rel="noopener">Envoyer ma simulation sur WhatsApp</a>
+        <button class="btn navy" type="button" onclick="window.print()" data-i18n="rep.print">Imprimer ou enregistrer en PDF</button>
+        <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener" data-i18n="pay.btn">Payer mon étude · 149 €</a>
+        <a class="btn ghost pay paypal" href="#" target="_blank" rel="noopener" hidden data-i18n="pp.btn">Payer avec PayPal · 149 €</a>
+        <a class="btn ghost" id="wa2" href="#" target="_blank" rel="noopener" data-i18n="wa2">Envoyer ma simulation sur WhatsApp</a>
       </div>
     </div>
   </div>
 </div></section>
 
 <section class="band" id="pourquoi"><div class="wrap">
-  <div class="eyebrow">Pourquoi une étude complète</div>
-  <h2>Le rapport gratuit montre un mois. L'étude montre jusqu'où le projet résiste.</h2>
-  <p class="lead" style="margin-top:0">Exemple réel, anonymisé : un immeuble de 5 logements à rénover, 214 600 € investis dont 200 000 € empruntés. Voici ce que l'étude complète a révélé, et qu'aucun simulateur gratuit ne montre.</p>
+  <div class="eyebrow" data-i18n="why.eyebrow">Pourquoi une étude complète</div>
+  <h2 data-i18n="why.h2">Le rapport gratuit montre un mois. L'étude montre jusqu'où le projet résiste.</h2>
+  <p class="lead" style="margin-top:0" data-i18n="why.lead">Exemple réel, anonymisé : un immeuble de 5 logements à rénover, 214 600 € investis dont 200 000 € empruntés. Voici ce que l'étude complète a révélé, et qu'aucun simulateur gratuit ne montre.</p>
   <div class="ex">
-    <div><strong class="pos">+286 €</strong><span>par mois dans le cas prévu…</span></div>
-    <div><strong class="neg">−468 €</strong><span>par mois si les loyers baissent, que le logement reste vide 2 mois et que les taux montent.</span></div>
-    <div><strong>4 122 €</strong><span>de réserve à prévoir avant de signer : pendant les travaux, la trésorerie tombait à 85 €.</span></div>
+    <div data-i18n="ex1"><strong class="pos">+286 €</strong><span>par mois dans le cas prévu…</span></div>
+    <div data-i18n="ex2"><strong class="neg">−468 €</strong><span>par mois si les loyers baissent, que le logement reste vide 2 mois et que les taux montent.</span></div>
+    <div data-i18n="ex3"><strong>4 122 €</strong><span>de réserve à prévoir avant de signer : pendant les travaux, la trésorerie tombait à 85 €.</span></div>
   </div>
   <table class="cmp">
-    <thead><tr><th></th><th>Rapport gratuit</th><th>Étude complète · 149 €</th></tr></thead>
+    <thead><tr data-i18n="cmp.head"><th></th><th>Rapport gratuit</th><th>Étude complète · 149 €</th></tr></thead>
     <tbody>
-      <tr><td>Trésorerie</td><td>Un mois type</td><td>Plan de financement et trésorerie</td></tr>
-      <tr><td>Hypothèses</td><td>Les vôtres, non vérifiées</td><td>Vérifiées avec le marché local, avec le niveau de preuve de chaque donnée</td></tr>
-      <tr><td>Critères</td><td>4</td><td>9, avec un avis de viabilité sur 18 points</td></tr>
-      <tr><td>Imprévus</td><td>Un scénario dégradé</td><td>Seuils de rupture, 3 scénarios et 1 000 cas simulés</td></tr>
-<tr><td>Décision</td><td>Un premier avis</td><td>Oui, non, ou oui à condition de… avec les pièces à demander</td></tr>
+      <tr data-i18n="cmp.r1"><td>Trésorerie</td><td>Un mois type</td><td>Plan de financement et trésorerie</td></tr>
+      <tr data-i18n="cmp.r2"><td>Hypothèses</td><td>Les vôtres, non vérifiées</td><td>Vérifiées avec le marché local, avec le niveau de preuve de chaque donnée</td></tr>
+      <tr data-i18n="cmp.r3"><td>Critères</td><td>4</td><td>9, avec un avis de viabilité sur 18 points</td></tr>
+      <tr data-i18n="cmp.r4"><td>Imprévus</td><td>Un scénario dégradé</td><td>Seuils de rupture, 3 scénarios et 1 000 cas simulés</td></tr>
+      <tr data-i18n="cmp.r5"><td>Décision</td><td>Un premier avis</td><td>Oui, non, ou oui à condition de… avec les pièces à demander</td></tr>
     </tbody>
   </table>
 
-  <div class="eyebrow" style="margin-top:56px">Ce que vous recevez</div>
-  <h2>Un rapport premium de 8 pages</h2>
+  <div class="eyebrow" style="margin-top:56px" data-i18n="recv.eyebrow">Ce que vous recevez</div>
+  <h2 data-i18n="recv.h2">Un rapport premium de 8 pages</h2>
   <div class="docs">
-    <div class="doc"><div class="pg">Rapport premium · 8 pages</div><h3>Le projet tient-il ?</h3>
-      <ul><li>Avis de viabilité sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture : jusqu'où le projet résiste</li><li>1 000 cas simulés et probabilité de réussite</li><li>Conditions à réunir et pièces à demander</li></ul>
-      <p>Pour décider : oui, non, ou oui à condition de…</p></div>
+    <div class="doc" data-i18n="recv.doc"><div class="pg">Rapport premium · 8 pages</div><h3>Le projet tient-il ?</h3><ul><li>Avis de viabilité sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture : jusqu'où le projet résiste</li><li>1 000 cas simulés et probabilité de réussite</li><li>Conditions à réunir et pièces à demander</li></ul><p>Pour décider : oui, non, ou oui à condition de…</p></div>
   </div>
-  <p class="small" style="margin-top:16px">Simulations à faire valider par votre expert-comptable et votre banque : l'étude est une aide à la décision, pas un conseil fiscal ni une offre de prêt.</p>
+  <p class="small" style="margin-top:16px" data-i18n="why.note">Simulations à faire valider par votre expert-comptable et votre banque : l'étude est une aide à la décision, pas un conseil fiscal ni une offre de prêt.</p>
 </div></section>
 
 <section class="band" id="offres" style="background:#EFEADD"><div class="wrap">
-  <div class="eyebrow">Les études</div>
-  <h2>Le rapport gratuit pour trier, l'étude complète pour décider</h2>
-  <p class="lead" style="margin-top:0">Une charge oubliée, des travaux sous-estimés, un régime fiscal mal choisi : en immobilier, une erreur de calcul se paie chaque mois, pendant toute la durée du crédit. L'étude complète la repère avant que vous signiez.</p>
+  <div class="eyebrow" data-i18n="off.eyebrow">Les études</div>
+  <h2 data-i18n="off.h2">Le rapport gratuit pour trier, l'étude complète pour décider</h2>
+  <p class="lead" style="margin-top:0" data-i18n="off.lead">Une charge oubliée, des travaux sous-estimés, un régime fiscal mal choisi : en immobilier, une erreur de calcul se paie chaque mois, pendant toute la durée du crédit. L'étude complète la repère avant que vous signiez.</p>
   <div class="offers">
     <div class="offer">
-      <h3>Rapport de 1er niveau</h3>
-      <div class="price">Gratuit <small>· immédiat</small></div>
-      <ul>
-        <li>Avis et score sur 4 critères clés</li>
-        <li>Coût total du projet et financement</li>
-        <li>Mois type : ce qui entre, ce qui sort</li>
-        <li>Trois scénarios : pessimiste, base, optimiste</li>
-        <li class="no">Avis de viabilité sur 9 critères</li>
-        <li class="no">Seuils de rupture et 1 000 cas simulés</li>
-        <li class="no">Conditions à réunir et pièces à demander</li>
-      </ul>
-      <a class="btn navy" href="#simulateur">Faire ma simulation</a>
+      <h3 data-i18n="o1.h">Rapport de 1er niveau</h3>
+      <div class="price" data-i18n="o1.price">Gratuit <small>· immédiat</small></div>
+      <ul data-i18n="o1.list"><li>Avis et score sur 4 critères clés</li><li>Coût total du projet et financement</li><li>Mois type : ce qui entre, ce qui sort</li><li>Trois scénarios : pessimiste, base, optimiste</li><li class="no">Avis de viabilité sur 9 critères</li><li class="no">Seuils de rupture et 1 000 cas simulés</li><li class="no">Conditions à réunir et pièces à demander</li></ul>
+      <a class="btn navy" href="#simulateur" data-i18n="o1.btn">Faire ma simulation</a>
     </div>
     <div class="offer pro">
-      <h3>Étude complète</h3>
-      <div class="price">149 € <small>· sous 72 h ouvrées</small></div>
-      <p style="margin:0;color:#D5DBE5">Moins d'un mois de loyer, pour éviter une erreur que vous paieriez pendant 20 ans.</p>
-      <ul>
-        <li>Avis de viabilité et score sur 9 critères</li>
-        <li>Plan de financement et trésorerie</li>
-        <li>Seuils de rupture : jusqu'où le projet résiste</li>
-        <li>1 000 cas simulés et probabilité de réussite</li>
-        <li>Conditions à réunir et pièces à demander</li>
-        <li>Un rapport premium de 8 pages en PDF</li>
-      </ul>
-      <label class="consent"><input type="checkbox" class="cgv-ok"> <span>J'ai lu les <a href="cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
+      <h3 data-i18n="o2.h">Étude complète</h3>
+      <div class="price" data-i18n="o2.price">149 € <small>· sous 72 h ouvrées</small></div>
+      <p style="margin:0;color:#D5DBE5" data-i18n="o2.p">Moins d'un mois de loyer, pour éviter une erreur que vous paieriez pendant 20 ans.</p>
+      <ul data-i18n="o2.list"><li>Avis de viabilité et score sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture : jusqu'où le projet résiste</li><li>1 000 cas simulés et probabilité de réussite</li><li>Conditions à réunir et pièces à demander</li><li>Un rapport premium de 8 pages en PDF</li></ul>
+      <label class="consent"><input type="checkbox" class="cgv-ok"> <span data-i18n="consent">J'ai lu les <a href="cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
       <p class="consent-msg" role="alert" style="margin:0"></p>
-      <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener">Payer mon étude · 149 €</a>
-      <a class="btn ghost pay paypal" href="#" target="_blank" rel="noopener" hidden style="margin-top:0">Payer avec PayPal · 149 €</a>
-      <a class="btn ghost" id="wa3" href="#" target="_blank" rel="noopener" style="margin-top:0">Une question avant ? WhatsApp</a>
-      <span class="small">Paiement sécurisé par carte ou Apple Pay<span class="pp-txt" hidden>, ou avec PayPal</span>. Ensuite, envoyez-moi les informations du bien sur WhatsApp ou par e-mail : je vous confirme la commande et vous recevez votre facture.</span>
-      <span class="small">Échange de 20 minutes offert pour cadrer votre projet. <a href="cgv.html" style="color:#D9C28F">Conditions de vente</a></span>
+      <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener" data-i18n="pay.btn">Payer mon étude · 149 €</a>
+      <a class="btn ghost pay paypal" href="#" target="_blank" rel="noopener" hidden style="margin-top:0" data-i18n="pp.btn">Payer avec PayPal · 149 €</a>
+      <a class="btn ghost" id="wa3" href="#" target="_blank" rel="noopener" style="margin-top:0" data-i18n="wa3">Une question avant ? WhatsApp</a>
+      <span class="small" data-i18n="o2.s1">Paiement sécurisé par carte ou Apple Pay<span class="pp-txt" hidden>, ou avec PayPal</span>. Ensuite, envoyez-moi les informations du bien sur WhatsApp ou par e-mail : je vous confirme la commande et vous recevez votre facture.</span>
+      <span class="small" data-i18n="o2.s2">Échange de 20 minutes offert pour cadrer votre projet. <a href="cgv.html" style="color:#D9C28F">Conditions de vente</a></span>
     </div>
   </div>
 </div></section>
@@ -415,80 +405,92 @@ footer a{color:var(--gold2)}
 <section class="band"><div class="wrap about">
   <div>
     <div class="me"><img src="logo/logo-profil-1080.png" alt="Logo INVESTIMMO PRO" width="120" height="120"></div>
-    <div class="eyebrow">L'approche INVESTIMMO PRO</div>
-    <h2>Un investisseur qui chiffre avant d'acheter</h2>
-    <p class="lead" style="margin-top:0">Ma méthode : traiter chaque bien comme une petite entreprise, avec un bilan, une trésorerie et des tests de résistance. Je vous aide à faire de même, sans jargon.</p>
+    <div class="eyebrow" data-i18n="about.eyebrow">L'approche INVESTIMMO PRO</div>
+    <h2 data-i18n="about.h2">Un investisseur qui chiffre avant d'acheter</h2>
+    <p class="lead" style="margin-top:0" data-i18n="about.lead">Ma méthode : traiter chaque bien comme une petite entreprise, avec un bilan, une trésorerie et des tests de résistance. Je vous aide à faire de même, sans jargon.</p>
     <p class="social" style="margin:16px 0 0"><a class="soc" href="https://www.facebook.com/profile.php?id=61596877756540" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a><a class="soc" href="https://www.instagram.com/investimmopro/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/investimmopro/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></p>
   </div>
   <div id="faq">
-    <div class="eyebrow">Questions fréquentes</div>
-    <details><summary>Le rapport gratuit suffit-il pour la banque ?</summary><p>Il suffit pour savoir si un projet tient la route. Pour savoir jusqu'où il résiste aux imprévus et à quelles conditions signer, il faut l'étude complète.</p></details>
-    <details><summary>Mes données sont-elles enregistrées ?</summary><p>Non. Le simulateur et le rapport gratuit sont calculés dans votre navigateur, rien n'est envoyé. Vous ne me transmettez vos chiffres que si vous demandez l'étude complète.</p></details>
-    <details><summary>Pourquoi payer 149 € alors que le simulateur est gratuit ?</summary><p>Le simulateur vous dit si un projet tient la route. L'étude complète vous dit jusqu'où il résiste aux imprévus et à quelles conditions signer. Sous-estimer des travaux ou une vacance locative peut coûter des milliers d'euros : 149 €, c'est le prix pour le savoir avant de signer.</p></details>
-    <details><summary>149 €, ce n'est pas cher pour un simple calcul ?</summary><p>Ce n'est pas un simple calcul : c'est un rapport premium de 8 pages, avec 9 critères, des seuils de rupture et 1 000 cas simulés. Et c'est moins d'un mois de loyer. Dans notre exemple, deux mois de vacance non prévus coûtaient environ 5 400 € par an.</p></details>
-    <details><summary>Je peux le faire moi-même avec un tableur, non ?</summary><p>Les loyers et la mensualité, oui. Un avis sur 9 critères, les seuils de rupture du projet et 1 000 scénarios simulés, c'est une autre affaire. C'est précisément ce que l'étude vous apporte.</p></details>
-    <details><summary>Ma banque ne fera-t-elle pas les calculs ?</summary><p>Votre banque calcule si elle peut vous prêter, pas si le projet vous enrichit. Et un projet chiffré, dont vous connaissez les limites, se négocie mieux.</p></details>
-    <details><summary>Mon projet est simple, ai-je besoin d'une étude ?</summary><p>Si le projet est bon, l'étude le confirme et vous donne votre marge de sécurité exacte. Pouvoir dire oui sereinement a aussi de la valeur.</p></details>
-    <details><summary>Quel délai pour l'étude complète ?</summary><p>72 heures ouvrées après réception des informations du bien (annonce, devis, loyers, conditions de prêt).</p></details>
-    <details><summary>Travaillez-vous partout en France ?</summary><p>Oui. L'étude se fait entièrement à distance et l'analyse financière vaut pour tout bien, où qu'il se trouve. Les loyers et les prix sont vérifiés sur le marché de la commune concernée.</p></details>
+    <div class="eyebrow" data-i18n="faq.eyebrow">Questions fréquentes</div>
+    <details data-i18n="faq1"><summary>Le rapport gratuit suffit-il pour la banque ?</summary><p>Il suffit pour savoir si un projet tient la route. Pour savoir jusqu'où il résiste aux imprévus et à quelles conditions signer, il faut l'étude complète.</p></details>
+    <details data-i18n="faq2"><summary>Mes données sont-elles enregistrées ?</summary><p>Non. Le simulateur et le rapport gratuit sont calculés dans votre navigateur, rien n'est envoyé. Vous ne me transmettez vos chiffres que si vous demandez l'étude complète.</p></details>
+    <details data-i18n="faq3"><summary>Pourquoi payer 149 € alors que le simulateur est gratuit ?</summary><p>Le simulateur vous dit si un projet tient la route. L'étude complète vous dit jusqu'où il résiste aux imprévus et à quelles conditions signer. Sous-estimer des travaux ou une vacance locative peut coûter des milliers d'euros : 149 €, c'est le prix pour le savoir avant de signer.</p></details>
+    <details data-i18n="faq4"><summary>149 €, ce n'est pas cher pour un simple calcul ?</summary><p>Ce n'est pas un simple calcul : c'est un rapport premium de 8 pages, avec 9 critères, des seuils de rupture et 1 000 cas simulés. Et c'est moins d'un mois de loyer. Dans notre exemple, deux mois de vacance non prévus coûtaient environ 5 400 € par an.</p></details>
+    <details data-i18n="faq5"><summary>Je peux le faire moi-même avec un tableur, non ?</summary><p>Les loyers et la mensualité, oui. Un avis sur 9 critères, les seuils de rupture du projet et 1 000 scénarios simulés, c'est une autre affaire. C'est précisément ce que l'étude vous apporte.</p></details>
+    <details data-i18n="faq6"><summary>Ma banque ne fera-t-elle pas les calculs ?</summary><p>Votre banque calcule si elle peut vous prêter, pas si le projet vous enrichit. Et un projet chiffré, dont vous connaissez les limites, se négocie mieux.</p></details>
+    <details data-i18n="faq7"><summary>Mon projet est simple, ai-je besoin d'une étude ?</summary><p>Si le projet est bon, l'étude le confirme et vous donne votre marge de sécurité exacte. Pouvoir dire oui sereinement a aussi de la valeur.</p></details>
+    <details data-i18n="faq8"><summary>Quel délai pour l'étude complète ?</summary><p>72 heures ouvrées après réception des informations du bien (annonce, devis, loyers, conditions de prêt).</p></details>
+    <details data-i18n="faq9"><summary>Travaillez-vous partout en France ?</summary><p>Oui. L'étude se fait entièrement à distance et l'analyse financière vaut pour tout bien, où qu'il se trouve. Les loyers et les prix sont vérifiés sur le marché de la commune concernée.</p></details>
   </div>
 </div></section>
 </main>
 
 <footer class="band"><div class="wrap">
-  <p><strong style="color:#F7F4EC">INVESTIMMO PRO</strong> · <em>Chiffrez l'avenir avant de signer le présent.</em><br>Investissement immobilier · Partout en France<br>
-  <a href="tel:+33650318532">06 50 31 85 32</a> · <a href="mailto:investimmopro@outlook.fr">investimmopro@outlook.fr</a><br><a href="mentions-legales.html">Mentions légales</a> · <a href="cgv.html">Conditions de vente</a></p>
+  <p><strong style="color:#F7F4EC">INVESTIMMO PRO</strong> · <em data-i18n="foot.tag">Chiffrez l'avenir avant de signer le présent.</em><br><span data-i18n="foot.line">Investissement immobilier · Partout en France</span><br>
+  <a href="tel:+33650318532" data-i18n="foot.tel">06 50 31 85 32</a> · <a href="mailto:investimmopro@outlook.fr">investimmopro@outlook.fr</a><br><a href="mentions-legales.html" data-i18n="foot.legal">Mentions légales</a> · <a href="cgv.html" data-i18n="foot.cgv">Conditions de vente</a></p>
   <p class="social"><a class="soc" href="https://www.facebook.com/profile.php?id=61596877756540" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a><a class="soc" href="https://www.instagram.com/investimmopro/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/investimmopro/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></p>
-  <p class="small" style="color:#B8C2D1">Simulations indicatives, avant impôts, qui ne valent ni offre de prêt, ni conseil en investissement, juridique ou fiscal. À faire valider par les professionnels compétents (banque, expert-comptable, notaire).</p>
+  <p class="small" style="color:#B8C2D1" data-i18n="foot.disc">Simulations indicatives, avant impôts, qui ne valent ni offre de prêt, ni conseil en investissement, juridique ou fiscal. À faire valider par les professionnels compétents (banque, expert-comptable, notaire).</p>
 </div></footer>
 
+<script src="i18n.js"></script>
 <script>
 {
+const I=I18N,t=I.t;
 const TEL='33650318532';
-// [id, libellé, unité, minimum, maximum, nombre entier ?]
+// [id, unité, minimum, maximum, nombre entier ?] · libellés et unités traduits dans i18n.js (f.<id>, u.<unité>)
 const F=[
- ['Le bien',[['prix','Prix du bien','€',1000,20000000],['travaux','Travaux','€',0,10000000],['meuble','Ameublement','€',0,1000000]]],
- ['Le crédit',[['apport','Apport','€',0,20000000],['taux','Taux du crédit','%',0,15],['duree','Durée','ans',1,30,1],['assur','Assurance emprunteur','%',0,2]]],
- ['Les loyers',[['loyer','Loyer hors charges','€/mois',0,200000],['vac','Vacance locative','mois/an',0,12]]],
- ['Les charges',[['copro','Charges de copropriété','€/mois',0,20000],['recup','Part récupérable','%',0,100],['tf','Taxe foncière','€/an',0,200000],['pno','Assurance PNO','€/an',0,50000],['entretien','Entretien','€/an',0,200000]]]
+ ['g1',[['prix','eur',1000,20000000],['travaux','eur',0,10000000],['meuble','eur',0,1000000]]],
+ ['g2',[['apport','eur',0,20000000],['taux','pct',0,15],['duree','ans',1,30,1],['assur','pct',0,2]]],
+ ['g3',[['loyer','eurm',0,200000],['vac','mpa',0,12]]],
+ ['g4',[['copro','eurm',0,20000],['recup','pct',0,100],['tf','eury',0,200000],['pno','eury',0,50000],['entretien','eury',0,200000]]]
 ];
 const FL=F.flatMap(([,fs])=>fs);
 const P={
- libre:{nom:'Mon projet',prix:85000,travaux:10000,meuble:0,apport:10000,taux:3.91,duree:25,assur:0.30,loyer:720,vac:1,copro:80,recup:50,tf:900,pno:150,entretien:500},
- exemple:{nom:'Exemple : appartement T3 · 60 000 €',prix:60000,travaux:8000,meuble:0,apport:5000,taux:3.91,duree:25,assur:0.30,loyer:560,vac:1,copro:120,recup:60,tf:750,pno:150,entretien:300},
- ricamarie:{nom:'Exemple : maison avec jardin · 180 000 €',prix:180000,travaux:5000,meuble:0,apport:20000,taux:3.91,duree:25,assur:0.30,loyer:1050,vac:1,copro:0,recup:0,tf:1500,pno:250,entretien:900}
+ libre:{prix:85000,travaux:10000,meuble:0,apport:10000,taux:3.91,duree:25,assur:0.30,loyer:720,vac:1,copro:80,recup:50,tf:900,pno:150,entretien:500},
+ exemple:{prix:60000,travaux:8000,meuble:0,apport:5000,taux:3.91,duree:25,assur:0.30,loyer:560,vac:1,copro:120,recup:60,tf:750,pno:150,entretien:300},
+ ricamarie:{prix:180000,travaux:5000,meuble:0,apport:20000,taux:3.91,duree:25,assur:0.30,loyer:1050,vac:1,copro:0,recup:0,tf:1500,pno:250,entretien:900}
 };
 const $=id=>document.getElementById(id);
 const form=$('form');
-form.innerHTML=F.map(([lg,fs])=>'<fieldset><legend>'+lg+'</legend>'+fs.map(([id,l,u])=>'<div class="f"><label for="'+id+'">'+l+'</label><div class="in"><input id="'+id+'" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="e-'+id+'"><span class="u">'+u+'</span></div><span class="err" id="e-'+id+'"></span></div>').join('')+'</fieldset>').join('');
+form.innerHTML=F.map(([g,fs])=>'<fieldset><legend data-g="'+g+'"></legend>'+fs.map(([id,u])=>'<div class="f"><label for="'+id+'"></label><div class="in"><input id="'+id+'" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="e-'+id+'"><span class="u" data-u="'+u+'"></span></div><span class="err" id="e-'+id+'"></span></div>').join('')+'</fieldset>').join('');
 const pr=$('presets');
 let cur='libre',R=null;
-pr.innerHTML=Object.entries(P).map(([k,v])=>'<button type="button" data-k="'+k+'">'+v.nom+'</button>').join('');
-const eur=n=>Math.round(n).toLocaleString('fr-FR')+' €';
-const sgn=n=>(n>=0?'+':'−')+Math.abs(Math.round(n)).toLocaleString('fr-FR')+' €';
-const pct=n=>n.toFixed(1).replace('.',',')+' %';
+pr.innerHTML=Object.keys(P).map(k=>'<button type="button" data-k="'+k+'"></button>').join('');
+// Libellés du formulaire dans la langue choisie (les valeurs saisies sont conservées).
+function labels(){
+ form.querySelectorAll('legend').forEach(l=>l.textContent=t('f.'+l.dataset.g));
+ form.querySelectorAll('label').forEach(l=>l.textContent=t('f.'+l.htmlFor));
+ form.querySelectorAll('.u').forEach(s=>s.textContent=t('u.'+s.dataset.u));
+ pr.querySelectorAll('button').forEach(b=>b.textContent=t('p.'+b.dataset.k));
+}
+// Formats de nombres, montants et pourcentages selon la langue.
+const nloc=(n,o)=>n.toLocaleString(I.loc(),o);
+const eur=n=>t('eur',nloc(Math.round(n)));
+const sgn=n=>(n>=0?'+':'−')+t('eur',nloc(Math.abs(Math.round(n))));
+const pct=n=>t('pct',nloc(n,{minimumFractionDigits:1,maximumFractionDigits:1}));
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const nfr=n=>n.toLocaleString('fr-FR',{maximumFractionDigits:2});
-const mv=v=>v<=0?'aucun mois vide':nfr(v)+' mois vide'+(v>1?'s':'');
+const nfr=n=>nloc(n,{maximumFractionDigits:2});
+const mv=v=>t('mv',v,nfr(v));
 // Lecture d'un champ : accepte la virgule ou le point, ignore les espaces. NaN si vide ou invalide.
 function parse(s){s=String(s).replace(/[\s  ]/g,'').replace(',','.');return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN}
 function g(id){return parse($(id).value)}
 // Contrôle de tous les champs : renvoie le nombre d'erreurs et les affiche sous chaque champ.
 function validate(){
  let n=0;
- for(const [id,l,u,mi,ma,ent] of FL){
+ for(const [id,u,mi,ma,ent] of FL){
   const el=$(id),raw=el.value.trim(),x=parse(raw);let m='';
-  if(raw==='')m='Champ obligatoire (mettez 0 si aucun).';
-  else if(!isFinite(x))m='Nombre invalide.';
-  else if(x<mi||x>ma)m='Valeur attendue entre '+nfr(mi)+' et '+nfr(ma)+' '+u+'.';
-  else if(ent&&x!==Math.round(x))m='Nombre entier attendu.';
+  if(raw==='')m=t('e.req');
+  else if(!isFinite(x))m=t('e.nan');
+  else if(x<mi||x>ma)m=t('e.range',nfr(mi),nfr(ma),t('u.'+u));
+  else if(ent&&x!==Math.round(x))m=t('e.int');
   el.setAttribute('aria-invalid',m?'true':'false');
   $('e-'+id).textContent=m;
   if(m)n++;
  }
  return n;
 }
-function load(k){cur=k;const v=P[k];for(const [id] of FL)$(id).value=String(v[id]).replace('.',',');pr.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));calc()}
+// Les exemples s'affichent avec le séparateur décimal de la langue (virgule ou point : les deux sont acceptés).
+function load(k){cur=k;const v=P[k],dec=I.lang()==='en'?'.':',';for(const [id] of FL)$(id).value=String(v[id]).replace('.',dec);pr.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));calc()}
 function compute(){
  const prix=g('prix'),not=prix*0.08,trav=g('travaux'),meub=g('meuble'),cout=prix+not+trav+meub,apport=g('apport');
  const K=Math.max(0,cout-apport),r=g('taux')/1200,n=Math.max(1,g('duree'))*12;
@@ -497,19 +499,21 @@ function compute(){
  const fixes=copNR+(g('tf')+g('pno')+g('entretien'))/12;
  const L=g('loyer'),vac=g('vac');
  const vP=Math.min(12,Math.max(vac,2)),vO=Math.max(0,vac-1);
- const sc=[['Pessimiste',L*0.9,vP,'loyer −10 %, '+mv(vP)],['Base',L,vac,'vos hypothèses'],['Optimiste',L*1.05,vO,'loyer +5 %, '+mv(vO)]]
-  .map(([t,l,v,h])=>({t,h,v,cf:l*(12-v)/12-credit-fixes}));
+ const sc=[['pess',L*0.9,vP],['base',L,vac],['opt',L*1.05,vO]]
+  .map(([k,l,v])=>({k,v,cf:l*(12-v)/12-credit-fixes}));
  const enc=L*(12-vac)/12;
  const brut=prix?L*12/prix*100:0,net=cout?(L*(12-vac)-fixes*12)/cout*100:0;
  const dscr=credit?(enc-fixes)/credit:9;
  return {prix,not,trav,meub,cout,apport,K,mens,ass,credit,copNR,fixes,L,vac,sc,enc,brut,net,dscr,base:sc[1].cf,duree:g('duree'),taux:g('taux'),tf:g('tf'),pno:g('pno'),ent:g('entretien')};
 }
+// Une colonne de scénario (simulateur et rapport).
+const scCol=(s,i,h3style)=>'<div class="col'+(i===1?' base':'')+'"><h3'+(h3style||'')+'>'+t('sc.'+s.k)+'</h3><div class="big '+(s.cf>=0?'pos':'neg')+'">'+sgn(s.cf)+'</div><div class="hint">'+t('sc.per')+' · '+t('sc.h.'+s.k,mv(s.v))+'</div></div>';
 function calc(){
  const nErr=validate();
  if(nErr){
   R=null;
-  $('verdict').textContent=nErr>1?nErr+' champs sont à corriger':'Un champ est à corriger';
-  $('sub').textContent='Les valeurs signalées en rouge sont vides ou impossibles. Le calcul et le rapport reprendront dès qu\'elles seront corrigées.';
+  $('verdict').textContent=nErr>1?t('v.errN',nErr):t('v.err1');
+  $('sub').textContent=t('v.errSub');
   $('sc').innerHTML=$('kpi').innerHTML=$('bars').innerHTML='';
   $('genbtn').disabled=true;
   $('rapport').hidden=true;
@@ -518,69 +522,65 @@ function calc(){
  }
  $('genbtn').disabled=false;
  R=compute();
- $('verdict').textContent=R.base>=0?'Le loyer paie le crédit et laisse '+sgn(R.base)+' par mois':'Il faut compléter de '+eur(-R.base)+' par mois';
- $('sub').textContent='Projet total '+eur(R.cout)+' (notaire '+eur(R.not)+'), '+(R.K>0?'emprunt '+eur(R.K)+' sur '+R.duree+' ans.':'achat sans emprunt.');
- $('sc').innerHTML=R.sc.map((s,i)=>'<div class="col'+(i===1?' base':'')+'"><h3>'+s.t+'</h3><div class="big '+(s.cf>=0?'pos':'neg')+'">'+sgn(s.cf)+'</div><div class="hint">par mois · '+s.h+'</div></div>').join('');
- $('kpi').innerHTML=[[pct(R.brut),'rendement brut'],[pct(R.net),'rendement net de charges'],[eur(R.credit),'mensualité assurance comprise'],[eur(R.base*12),'solde sur un an']].map(([a,b])=>'<div><strong>'+a+'</strong><span>'+b+'</span></div>').join('');
- const rows=[['Loyer encaissé',R.enc,0],['Crédit',R.credit,1],['Charges non récup.',R.copNR,1],['Taxe foncière',R.tf/12,1],['Assurance, entretien',(R.pno+R.ent)/12,1]];
+ $('verdict').textContent=R.base>=0?t('v.pos',sgn(R.base)):t('v.neg',eur(-R.base));
+ $('sub').textContent=R.K>0?t('sub.loan',eur(R.cout),eur(R.not),eur(R.K),R.duree):t('sub.cash',eur(R.cout),eur(R.not));
+ $('sc').innerHTML=R.sc.map((s,i)=>scCol(s,i)).join('');
+ $('kpi').innerHTML=[[pct(R.brut),t('k.brut')],[pct(R.net),t('k.net')],[eur(R.credit),t('k.mens')],[eur(R.base*12),t('k.year')]].map(([a,b])=>'<div><strong>'+a+'</strong><span>'+b+'</span></div>').join('');
+ const rows=[[t('b.loyer'),R.enc,0],[t('b.credit'),R.credit,1],[t('b.charges'),R.copNR,1],[t('b.tf'),R.tf/12,1],[t('b.ass'),(R.pno+R.ent)/12,1]];
  const mx=Math.max(...rows.map(x=>x[1]),1);
- $('bars').innerHTML=rows.map(([t,v,o])=>'<div class="bar"><span>'+t+'</span><span class="t"><i class="'+(o?'out':'')+'" style="width:'+(v/mx*100).toFixed(1)+'%"></i></span><b>'+(o?'−':'+')+eur(v)+'</b></div>').join('');
+ $('bars').innerHTML=rows.map(([tt,v,o])=>'<div class="bar"><span>'+tt+'</span><span class="t"><i class="'+(o?'out':'')+'" style="width:'+(v/mx*100).toFixed(1)+'%"></i></span><b>'+(o?'−':'+')+eur(v)+'</b></div>').join('');
  links();
  // Le rapport affiché reste toujours identique au simulateur.
  if(!$('rapport').hidden)report(false);
 }
 function links(){
  const adr=$('adr').value.trim();
- const msg=R?'Bonjour INVESTIMMO PRO, j\'ai fait une simulation'+(adr?' pour un bien à '+adr:'')+' : prix '+eur(R.prix)+', travaux '+eur(R.trav)+', loyer '+eur(R.L)+'/mois, solde '+sgn(R.base)+'/mois. Je suis intéressé(e) par l\'étude complète à 149 €.':'Bonjour INVESTIMMO PRO, je suis intéressé(e) par l\'étude complète à 149 €.';
+ const msg=R?t('wa.sim',adr,eur(R.prix),eur(R.trav),eur(R.L),sgn(R.base)):t('wa.plain');
  const u='https://wa.me/'+TEL+'?text='+encodeURIComponent(msg);
  $('wa2').href=u;$('wa3').href=u;
 }
 // critères du rapport de 1er niveau
 function grade(v,a,b){return v>=a?2:v>=b?1:0}
-const TAG=[['ko','✖ Insuffisant'],['wa','⚠ À surveiller'],['ok','✔ Solide']];
+const TAG=['ko','wa','ok'];
 function report(scroll=true){
  // Pas de rapport tant qu'une valeur est invalide.
  if(validate()){$('rapport').hidden=true;return}
  R=compute();
- const adr=$('adr').value.trim()||'Bien non précisé',nom=$('nom').value.trim();
+ const adr=$('adr').value.trim()||t('r.noAdr'),nom=$('nom').value.trim();
  const pess=R.sc[0].cf,apPct=R.cout?R.apport/R.cout*100:0;
  const C=[
   R.credit>0
-   ?['Couverture de la dette',grade(R.dscr,1.2,1.0),'Loyers nets de charges = '+R.dscr.toFixed(2).replace('.',',')+' fois la mensualité de '+eur(R.credit)+'.']
-   :['Couverture de la dette',2,'Achat sans crédit : aucune mensualité à couvrir.'],
-  ['Autofinancement mensuel',grade(R.base,50,-100),sgn(R.base)+' par mois avant impôt, dans le scénario de base.'],
-  ['Rendement',grade(R.brut,8,6),'Rendement brut de '+pct(R.brut)+', net de charges de '+pct(R.net)+'.'],
-  ['Résistance à un scénario dégradé',grade(pess,0,-100),'Avec un loyer −10 % et '+nfr(R.sc[0].v)+' mois de vacance par an, le solde passe à '+sgn(pess)+' par mois.']
+   ?[t('c.dscr'),grade(R.dscr,1.2,1.0),t('c.dscrTxt',nloc(R.dscr,{minimumFractionDigits:2,maximumFractionDigits:2}),eur(R.credit))]
+   :[t('c.dscr'),2,t('c.dscrNone')],
+  [t('c.auto'),grade(R.base,50,-100),t('c.autoTxt',sgn(R.base))],
+  [t('c.rend'),grade(R.brut,8,6),t('c.rendTxt',pct(R.brut),pct(R.net))],
+  [t('c.res'),grade(pess,0,-100),t('c.resTxt',nfr(R.sc[0].v),sgn(pess))]
  ];
  const score=C.reduce((s,c)=>s+c[1],0),nKo=C.filter(c=>c[1]===0).length;
- let avis,txt;
- if(score>=7&&nKo===0){avis='Prometteur';txt='Les premiers indicateurs sont bons. L\'étude complète confirmera la viabilité après impôt et sur la durée du prêt.'}
- else if(score>=4&&nKo<=1){avis='À approfondir';txt='Le projet peut fonctionner, mais certains points demandent à être sécurisés avant de s\'engager.'}
- else{avis='Fragile en l\'état';txt='Avec ces hypothèses, le projet coûte de l\'argent chaque mois. Il faut revoir le prix, le financement ou le loyer.'}
+ const avis=score>=7&&nKo===0?'good':score>=4&&nKo<=1?'mid':'bad';
  const forts=C.filter(c=>c[1]===2).length,surv=C.filter(c=>c[1]===1).length;
- const LOCK=[['Phase travaux et différé','Trésorerie minimale pendant les travaux : 0 000 €.'],['Structure du financement','Apport réel et ratio emprunt sur valeur : 00 %.'],['Création de valeur','Valeur estimée après travaux : 000 000 €.'],['Rentabilité après impôt','Rendement net-net selon le régime fiscal : 0,0 %.'],['Profil de l\'emprunteur','Taux d\'endettement et score bancaire : 00 %.']];
- const date=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+ const date=new Date().toLocaleDateString(I.loc(),{day:'numeric',month:'long',year:'numeric'});
  const ref='R1-'+Date.now().toString(36).toUpperCase().slice(-6);
- const cfRow=(t,v,o)=>'<tr><td>'+t+'</td><td>'+(o?'−':'+')+eur(v)+'</td></tr>';
+ const cfRow=(tt,v,o)=>'<tr><td>'+tt+'</td><td>'+(o?'−':'+')+eur(v)+'</td></tr>';
  $('rep').innerHTML=
- '<div class="run"><span>Rapport de 1er niveau · '+esc(adr)+'</span><span>'+date+' · '+ref+'</span></div>'+
- '<div><h2>'+(nom?esc(nom)+', voici':'Voici')+' le premier avis sur votre projet</h2><p class="small" style="margin:6px 0 0">Établi automatiquement à partir des hypothèses saisies dans le simulateur.</p></div>'+
- '<div class="avis"><div class="l"><div class="k">Avis</div><div class="v">'+avis+'</div><p>'+txt+'</p></div>'+
- '<div class="r"><div class="k">Score 1er niveau</div><div class="score">'+score+'<span> / 8</span></div><p style="font-size:12px">'+forts+' solide'+(forts>1?'s':'')+' · '+surv+' à surveiller · '+nKo+' insuffisant'+(nKo>1?'s':'')+'</p></div></div>'+
- '<div><h3>Les critères examinés</h3>'+
- C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]][0]+'">'+TAG[c[1]][1]+'</div></div>').join('')+
- LOCK.map(c=>'<div class="crit locked"><div class="lab">'+c[0]+'</div><div aria-hidden="true">'+c[1]+'</div><div class="tag lock">🔒 Étude complète</div></div>').join('')+
+ '<div class="run"><span>'+t('r.head')+' · '+esc(adr)+'</span><span>'+date+' · '+ref+'</span></div>'+
+ '<div><h2>'+t('r.hello',nom?esc(nom):'')+'</h2><p class="small" style="margin:6px 0 0">'+t('r.auto')+'</p></div>'+
+ '<div class="avis"><div class="l"><div class="k">'+t('r.avis')+'</div><div class="v">'+t('a.'+avis)+'</div><p>'+t('a.'+avis+'Txt')+'</p></div>'+
+ '<div class="r"><div class="k">'+t('r.score')+'</div><div class="score">'+score+'<span> / 8</span></div><p style="font-size:12px">'+t('r.counts',forts,surv,nKo)+'</p></div></div>'+
+ '<div><h3>'+t('r.crit')+'</h3>'+
+ C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]]+'">'+t('tag.'+TAG[c[1]])+'</div></div>').join('')+
+ t('lock').map(c=>'<div class="crit locked"><div class="lab">'+c[0]+'</div><div aria-hidden="true">'+c[1]+'</div><div class="tag lock">'+t('tag.lock')+'</div></div>').join('')+
  '</div>'+
- '<div class="cols2"><div><h3>Le projet</h3><table class="tbl">'+
- '<tr><td>Prix du bien</td><td>'+eur(R.prix)+'</td></tr><tr><td>Frais de notaire (8 %)</td><td>'+eur(R.not)+'</td></tr><tr><td>Travaux</td><td>'+eur(R.trav)+'</td></tr><tr><td>Ameublement</td><td>'+eur(R.meub)+'</td></tr>'+
- '<tr class="tot"><td>Coût total</td><td>'+eur(R.cout)+'</td></tr><tr><td>Apport</td><td>'+eur(R.apport)+' ('+pct(apPct)+')</td></tr>'+(R.K>0?'<tr><td>Emprunt sur '+R.duree+' ans à '+nfr(R.taux)+' %</td><td>'+eur(R.K)+'</td></tr>':'<tr><td>Emprunt</td><td>aucun (achat comptant)</td></tr>')+'</table></div>'+
- '<div><h3>Le mois type</h3><table class="tbl">'+cfRow('Loyer encaissé (vacance déduite)',R.enc,0)+cfRow('Crédit et assurance',R.credit,1)+cfRow('Charges non récupérables',R.copNR,1)+cfRow('Taxe foncière',R.tf/12,1)+cfRow('Assurance PNO et entretien',(R.pno+R.ent)/12,1)+
- '<tr class="tot"><td>Reste chaque mois</td><td class="'+(R.base>=0?'pos':'neg')+'">'+sgn(R.base)+'</td></tr></table></div></div>'+
- '<div><h3>Trois scénarios</h3><div class="sc" style="margin:0">'+R.sc.map((s,i)=>'<div class="col'+(i===1?' base':'')+'"><h3 style="letter-spacing:0;text-transform:none;color:var(--soft);margin:0">'+s.t+'</h3><div class="big '+(s.cf>=0?'pos':'neg')+'">'+sgn(s.cf)+'</div><div class="hint">par mois · '+s.h+'</div></div>').join('')+'</div></div>'+
- '<div class="upsell"><strong style="font:600 20px Fraunces,serif">Avant de signer : l\'étude complète, 149 €</strong><p style="margin:0">Une erreur de chiffrage se paie chaque mois pendant 20 ans. Pour le prix d\'un dîner à deux, vérifiez tout avant de vous engager sur '+eur(R.cout)+'.</p>'+
- '<ul><li>Les 5 critères verrouillés ci-dessus et un avis de viabilité sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture et 1 000 cas simulés (taux, vacance, travaux)</li><li>Conditions à réunir et pièces à demander, dans un rapport premium de 8 pages</li></ul>'+
- '<p style="margin:0"><b>149 € · rapport sous 72 h ouvrées · échange de 20 minutes offert</b><br>Paiement en ligne : <a class="pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" style="color:inherit">checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42</a><br>INVESTIMMO PRO · 06 50 31 85 32 · investimmopro@outlook.fr</p></div>'+
- '<div class="disc">Rapport automatique établi à partir des hypothèses saisies : simulation indicative, avant impôts, ne constituant ni un conseil en investissement, ni un conseil juridique ou fiscal, ni une offre de financement. Frais de notaire estimés à 8 %. Les résultats réels peuvent différer.</div>';
+ '<div class="cols2"><div><h3>'+t('r.proj')+'</h3><table class="tbl">'+
+ '<tr><td>'+t('r.prix')+'</td><td>'+eur(R.prix)+'</td></tr><tr><td>'+t('r.not')+'</td><td>'+eur(R.not)+'</td></tr><tr><td>'+t('r.trav')+'</td><td>'+eur(R.trav)+'</td></tr><tr><td>'+t('r.meub')+'</td><td>'+eur(R.meub)+'</td></tr>'+
+ '<tr class="tot"><td>'+t('r.cout')+'</td><td>'+eur(R.cout)+'</td></tr><tr><td>'+t('r.apport')+'</td><td>'+eur(R.apport)+' ('+pct(apPct)+')</td></tr>'+(R.K>0?'<tr><td>'+t('r.loan',R.duree,t('pct',nfr(R.taux)))+'</td><td>'+eur(R.K)+'</td></tr>':'<tr><td>'+t('r.noLoan')+'</td><td>'+t('r.noLoanV')+'</td></tr>')+'</table></div>'+
+ '<div><h3>'+t('r.month')+'</h3><table class="tbl">'+cfRow(t('r.enc'),R.enc,0)+cfRow(t('r.credit'),R.credit,1)+cfRow(t('r.charges'),R.copNR,1)+cfRow(t('r.tf'),R.tf/12,1)+cfRow(t('r.pno'),(R.pno+R.ent)/12,1)+
+ '<tr class="tot"><td>'+t('r.rest')+'</td><td class="'+(R.base>=0?'pos':'neg')+'">'+sgn(R.base)+'</td></tr></table></div></div>'+
+ '<div><h3>'+t('r.three')+'</h3><div class="sc" style="margin:0">'+R.sc.map((s,i)=>scCol(s,i,' style="letter-spacing:0;text-transform:none;color:var(--soft);margin:0"')).join('')+'</div></div>'+
+ '<div class="upsell"><strong style="font:600 20px Fraunces,serif">'+t('r.upT')+'</strong><p style="margin:0">'+t('r.upP',eur(R.cout))+'</p>'+
+ '<ul>'+t('r.upL')+'</ul>'+
+ '<p style="margin:0"><b>'+t('r.upB')+'</b><br>'+t('r.pay')+' <a class="pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" style="color:inherit">checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42</a><br>INVESTIMMO PRO · '+t('r.tel')+' · investimmopro@outlook.fr</p></div>'+
+ '<div class="disc">'+t('r.disc')+'</div>';
  links();
  $('rapport').hidden=false;
  if(scroll)$('rapport').scrollIntoView({behavior:'smooth',block:'start'});
@@ -597,7 +597,8 @@ $('nom').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false)}
 // PayPal : collez ici le lien de paiement créé dans PayPal (ex. 'https://www.paypal.com/ncp/payment/XXXX').
 // Tant que c'est vide, les boutons PayPal restent cachés.
 const PAYPAL_LINK='https://www.paypal.com/ncp/payment/W7AM4DGTJJF76';
-if(/^https:\/\/(www\.)?paypal\.(com|me)\//.test(PAYPAL_LINK)){document.querySelectorAll('a.paypal').forEach(a=>{a.href=PAYPAL_LINK;a.hidden=false});document.querySelectorAll('.pp-txt').forEach(t=>t.hidden=false)}
+function paypal(){if(/^https:\/\/(www\.)?paypal\.(com|me)\//.test(PAYPAL_LINK)){document.querySelectorAll('a.paypal').forEach(a=>{a.href=PAYPAL_LINK;a.hidden=false});document.querySelectorAll('.pp-txt').forEach(t=>t.hidden=false)}}
+paypal();
 // Paiement : accord exprès demandé avant (CGV, article 5).
 const oks=()=>document.querySelectorAll('.cgv-ok');
 document.addEventListener('change',e=>{if(e.target.classList.contains('cgv-ok')){oks().forEach(c=>c.checked=e.target.checked);if(e.target.checked)document.querySelectorAll('.consent-msg').forEach(m=>m.textContent='')}});
@@ -608,10 +609,13 @@ document.addEventListener('click',e=>{
  const box=a.closest('.repbar,.offer,.upsell')||document;
  const c=(box.querySelector('.cgv-ok')||$('rapport').querySelector('.cgv-ok'));
  const m=(box.querySelector('.consent-msg')||$('rapport').querySelector('.consent-msg'));
- if(m)m.textContent='Cochez la case ci-dessus pour accéder au paiement.';
+ if(m)m.textContent=t('pay.msg');
  if(c){c.scrollIntoView({block:'center'});c.focus()}
 });
 $('genbtn').addEventListener('click',()=>report(true));
+// Changement de langue : textes de la page, libellés, résultats et rapport (les valeurs saisies sont gardées).
+I.on(()=>{labels();paypal();document.querySelectorAll('.consent-msg').forEach(m=>{if(m.textContent)m.textContent=t('pay.msg')});calc()});
+I.init();
 load('libre');
 }
 </script>
