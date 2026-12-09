@@ -587,10 +587,10 @@ form.addEventListener('input',()=>{
 form.addEventListener('submit',e=>e.preventDefault());
 $('adr').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false);else links()});
 $('nom').addEventListener('input',()=>{if(!$('rapport').hidden&&R)report(false)});
-// PayPal : indiquez ici votre nom PayPal.me (ex. 'investimmopro' pour paypal.me/investimmopro).
+// PayPal : collez ici le lien de paiement créé dans PayPal (ex. 'https://www.paypal.com/ncp/payment/XXXX').
 // Tant que c'est vide, les boutons PayPal restent cachés.
-const PAYPAL_ME='';
-if(PAYPAL_ME){document.querySelectorAll('a.paypal').forEach(a=>{a.href='https://www.paypal.me/'+encodeURIComponent(PAYPAL_ME)+'/149EUR';a.hidden=false});document.querySelectorAll('.pp-txt').forEach(t=>t.hidden=false)}
+const PAYPAL_LINK='';
+if(/^https:\/\/(www\.)?paypal\.(com|me)\//.test(PAYPAL_LINK)){document.querySelectorAll('a.paypal').forEach(a=>{a.href=PAYPAL_LINK;a.hidden=false});document.querySelectorAll('.pp-txt').forEach(t=>t.hidden=false)}
 // Paiement : accord exprès demandé avant (CGV, article 5).
 const oks=()=>document.querySelectorAll('.cgv-ok');
 document.addEventListener('change',e=>{if(e.target.classList.contains('cgv-ok')){oks().forEach(c=>c.checked=e.target.checked);if(e.target.checked)document.querySelectorAll('.consent-msg').forEach(m=>m.textContent='')}});
