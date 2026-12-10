@@ -10,7 +10,7 @@
 
 **Preheader** : Prix stables, crédit plus cher, règles revues : pourquoi un rendement facial ne vaut que s'il résiste au chiffrage.
 
-Nombre de mots (corps) : 825
+Nombre de mots (corps) : 776 (hors ponctuation et puces isolées)
 
 *Le corps s'étend de « Bonjour, » à la ligne Sources incluse (décompte `wc -w`).*
 

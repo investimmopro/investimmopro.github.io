@@ -2,7 +2,7 @@
 
 *Chaîne INVESTIMMO PRO. Décliné de `00-article-source.md` et `00-fiche-cles.md` (données à jour au 10 décembre 2026).*
 
-**Mots voix off : 437 (≈ 2 min 55 s à 150 mots/min, pauses et transitions comprises : ≈ 3 min)**
+**Mots voix off : 430 (≈ 2 min 55 s à 150 mots/min, pauses et transitions comprises : ≈ 3 min)**
 *Décompte réalisé avec `wc -w` sur le seul texte parlé (colonne VOIX OFF), signes « % » et « : » isolés inclus ; 432 mots hors ponctuation isolée.*
 
 ---

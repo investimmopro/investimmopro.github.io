@@ -28,4 +28,4 @@ Information générale, ni conseil en investissement ni conseil fiscal personnal
 
 ---
 
-Nombre de mots : 313
+Nombre de mots : 303 (hors emojis et puces isolés)
