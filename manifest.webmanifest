@@ -1,7 +1,8 @@
 {
   "name": "INVESTIMMO PRO · Investir comme une entreprise",
   "short_name": "INVESTIMMO PRO",
-  "description": "Simulateur d'investissement locatif et rapport gratuit de 1er niveau, partout en France.",
+  "description": "Simulateur d'investissement locatif gratuit : rentabilité, cash-flow et rapport de 1er niveau, partout en France.",
+  "dir": "ltr",
   "lang": "fr",
   "id": "/",
   "start_url": "/",
