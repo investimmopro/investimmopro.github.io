@@ -261,6 +261,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .brand small{display:block;font:500 12px Inter,sans-serif;color:var(--soft)}
 nav a{text-decoration:none;font-weight:500;margin-left:20px;font-size:15px}
 @media(max-width:760px){nav a:not(.btn){display:none}}
+.mnav{display:none}@media(max-width:760px){.mnav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding:9px max(5vw,16px);border-top:1px solid var(--line);-webkit-overflow-scrolling:touch}.mnav a{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink);flex:0 0 auto}.mnav a strong{font-weight:700}}
 nav .btn{padding:10px 16px;min-height:40px;font-size:14px}
 nav{display:flex;align-items:center}
 .lang{font:600 14px Inter,sans-serif;min-height:40px;padding:6px 8px;margin-left:20px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
@@ -443,13 +444,14 @@ footer a{color:var(--gold2)}
     <a href="#simulateur" data-i18n="nav.sim">Simulateur</a>
     <a href="#pourquoi" data-i18n="nav.why">Pourquoi</a>
     <a href="#offres" data-i18n="nav.offers">Études</a>
+    <a href="guides.html">Guides</a>
     <a href="#faq" data-i18n="nav.faq">Questions</a>
     <select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua">
       <option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="de" lang="de">DE</option><option value="it" lang="it">IT</option>
     </select>
     <a class="btn navy" href="#simulateur" data-i18n="nav.cta">Rapport gratuit</a>
   </nav>
-</div></header>
+</div><div class="mnav"><a href="#simulateur">Simulateur</a><a href="#pourquoi">Pourquoi</a><a href="#offres">Études</a><a href="guides.html"><strong>Guides</strong></a><a href="#faq">Questions</a></div></header>
 
 <main>
 <section class="band hero"><div class="wrap">
