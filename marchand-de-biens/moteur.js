@@ -116,13 +116,9 @@ function bissection(f,lo,hi){ // f croissante, f(lo)<0<=f(hi)
  return hi;
 }
 // Prix d'achat maximal pour atteindre la marge visée (avant impôt, en % du prix de revient). null si impossible.
-// Apport maintenu au même pourcentage du besoin.
+// Apport maintenu en euros : saisir ce prix dans le formulaire redonne exactement la marge visée.
 function prixMax(d){
- const p0=compute(d).apportPct/100;
- const f=p=>{
-  let x=avec(d,{prix:p});x=avec(x,{apport:compute(x).besoin*p0});
-  return d.cible-compute(x).margeRev;
- };
+ const f=p=>d.cible-compute(avec(d,{prix:p})).margeRev;
  if(f(0)>0)return null;
  const hi=Math.max(1,d.lots.reduce((s,l)=>s+l.prix,0)*2);
  return bissection(f,0,hi);
