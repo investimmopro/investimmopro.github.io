@@ -87,6 +87,22 @@
     },
     {
      "@type": "Question",
+     "name": "Quand une rénovation rend-elle l'immeuble neuf pour la TVA ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Quand les travaux refont la majorité des fondations, de la structure porteuse ou des façades hors ravalement, ou au moins les deux tiers de chacun des six lots de second œuvre : planchers non porteurs, menuiseries extérieures, cloisons, plomberie, électricité, chauffage. Une surélévation compte aussi. La revente dans les 5 ans relève alors en principe de la TVA sur le prix total."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quel apport et quel taux pour un prêt de marchand de biens ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les professionnels du financement citaient en 2026 un apport de 20 à 30 %, davantage pour un premier projet, un taux d'environ 5,5 à 7,5 % et une durée de 12 à 24 mois. Ce sont des repères : seule l'offre de votre banque compte."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Quelle marge viser ?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -272,6 +288,21 @@ footer a{color:var(--gold2)}
 .msg{font-size:14px;font-weight:600;color:var(--gold);min-height:21px;margin:0}
 .rep>*{min-width:0}
 .rep .sc{margin:0}
+.plus{border:1px solid var(--line);border-radius:8px;padding:0 12px;margin:0 0 16px}
+.plus[open]{padding-bottom:12px}
+.plus summary{min-height:44px;display:flex;align-items:center;flex-wrap:wrap;gap:4px;cursor:pointer;font-weight:600}
+.plus summary::before{content:"+";width:18px;color:var(--gold)}.plus[open] summary::before{content:"−"}
+.opt{font-weight:400;font-size:13px;color:var(--soft)}
+.ck{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
+.ck input{width:20px;height:20px;flex:none;accent-color:var(--navy)}
+.ckres{font-weight:600;margin:8px 0 0}.ckres.pos{color:#1F5A44}.ckres.neg{color:var(--neg)}
+#plot svg{display:block;width:100%;height:auto;touch-action:pan-y}
+#plot text{font:12px Inter,sans-serif;fill:var(--soft);font-variant-numeric:tabular-nums}
+#plot .gr{stroke:var(--line)}#plot .z{stroke:var(--soft)}#plot .cr{stroke:var(--soft);stroke-dasharray:3 3}
+#plot .ln{fill:none;stroke:var(--navy);stroke-width:2;stroke-linejoin:round}
+#plot .ar{fill:var(--navy);opacity:.1}
+#plot .pt{fill:var(--navy);stroke:#fff;stroke-width:2}
+.tip{min-height:21px;margin:4px 0}
 @media(max-width:520px){.sc{grid-template-columns:1fr}.f{grid-template-columns:minmax(0,1fr) 130px}}
 @media print{
  @page{size:A4;margin:12mm}
@@ -280,8 +311,10 @@ footer a{color:var(--gold2)}
  #bilan{padding:0}
  .rep{border:0;padding:0;max-width:none;gap:18px}
  .avis,.tag,.heat td,.heat th,.tbl tr.sub td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
- .crit,.tbl tr,.heat,.sc,.avis{break-inside:avoid}
+ .cash,.crit,.tbl tr,.heat,.sc,.avis{break-inside:avoid}
  .rep h3{break-after:avoid}
+ .tip{display:none}
+ .heat th,.heat td{padding:5px 6px}
  .sc{grid-template-columns:repeat(3,1fr)}
 }
 .lot .err:empty{display:none}
@@ -303,7 +336,7 @@ footer a{color:var(--gold2)}
 <section class="band hero" style="padding-top:clamp(32px,4vw,56px);padding-bottom:clamp(32px,4vw,56px)"><div class="wrap">
   <div class="eyebrow">Marchand de biens · Achat-revente</div>
   <h1>À quel prix acheter pour garder votre marge&nbsp;?</h1>
-  <p class="lead">Marge nette, TVA lot par lot, prix d'achat maximum et résistance aux imprévus. Gratuit, sans inscription, bilan d'opération à imprimer pour votre banque.</p>
+  <p class="lead">Marge nette, TVA lot par lot, prix d'achat maximum, trésorerie mois par mois et résistance aux imprévus. Gratuit, sans inscription, bilan d'opération à imprimer pour votre banque.</p>
 </div></section>
 
 <section class="band" id="simulateur"><div class="wrap">
@@ -352,14 +385,24 @@ footer a{color:var(--gold2)}
 <section class="band" id="methode" style="padding-top:0"><div class="wrap" style="max-width:860px">
   <h2>Ce que le calcul suppose</h2>
   <ul>
-    <li><strong>Frais de notaire :</strong> droits à 0,715 % avec engagement de revendre, sinon 6,32 % ou 5,81 % selon le département, plus émoluments au barème, contribution de sécurité immobilière et débours.</li>
-    <li><strong>TVA sur la marge :</strong> (prix de vente − part du prix d'achat) × 20/120. Les travaux ne réduisent pas cette base, mais leur TVA est déduite.</li>
-    <li><strong>Lot exonéré :</strong> aucune TVA à reverser, mais celle des travaux, du notaire, des frais annexes et des honoraires reste à votre charge.</li>
-    <li><strong>Achat :</strong> considéré sans TVA récupérable. La TVA sur les émoluments du notaire est récupérée pour les lots soumis à la TVA.</li>
-    <li><strong>Prêt :</strong> in fine, débloqué en totalité à l'achat. Un déblocage par tranches réduirait les intérêts.</li>
-    <li><strong>Impôt :</strong> impôt sur les sociétés calculé sur cette seule opération, sans rémunération, dividendes ni frais de structure.</li>
+    <li><strong>Frais de notaire :</strong> droits à 0,715 % avec engagement de revendre, 125 € avec engagement de construire, sinon taux du département (barème au 1<sup>er</sup> juin 2026). S'y ajoutent les émoluments, la contribution de sécurité immobilière et les débours.</li>
+    <li><strong>TVA sur la marge :</strong> (prix de vente − part du prix d'achat et des droits de mutation) × 20/120. Les travaux ne réduisent pas cette base, mais leur TVA est déduite.</li>
+    <li><strong>Terrain à bâtir :</strong> la TVA sur la marge suppose que le terrain ait été acheté comme terrain non bâti. Issu d'un bien bâti, il relève en principe de la TVA sur le prix total.</li>
+    <li><strong>Lot exonéré :</strong> aucune TVA à reverser, mais celle des dépenses reste à votre charge.</li>
+    <li><strong>Achat :</strong> considéré sans TVA récupérable. La TVA du notaire et de l'agence est récupérée pour les lots soumis à la TVA.</li>
+    <li><strong>Prêt :</strong> in fine, remboursé au fil des ventes, intérêts payés chaque mois. Les frais annexes sont payés à l'achat, les travaux répartis également sur leur durée.</li>
+    <li><strong>Impôt :</strong> calculé sur cette seule opération, sans rémunération de votre temps.</li>
   </ul>
-  <p class="small">Sources : CGI, articles 268 et 1115 ; BOFiP, <a href="https://bofip.impots.gouv.fr/bofip/3290-PGP.html/identifiant=BOI-ENR-DMTOI-10-50-20140429" rel="noopener">BOI-ENR-DMTOI-10-50</a>. Les règles de TVA sont en cours de transfert vers le Code des impositions sur les biens et services : faites confirmer le texte applicable à la date de votre vente.</p>
+  <h3>Avant de signer</h3>
+  <ul>
+    <li>Prix de revente appuyés sur des ventes réelles et récentes, pas sur des annonces.</li>
+    <li>Devis signés pour les travaux, diagnostics amiante et plomb lus.</li>
+    <li>Urbanisme, règlement de copropriété, servitudes et procès-verbaux d'assemblée vérifiés.</li>
+    <li>Situation des locataires connue : baux, congés, droits de préemption.</li>
+    <li>Régime de TVA et engagement écrits dans l'acte, validés par le notaire.</li>
+    <li>Condition suspensive de prêt dans la promesse, et réserve de trésorerie pour 6 mois de retard.</li>
+  </ul>
+  <p class="small">Sources lues en décembre 2026 : BOFiP, <a href="https://bofip.impots.gouv.fr/bofip/3290-PGP.html" rel="noopener">engagement de revendre</a>, <a href="https://bofip.impots.gouv.fr/bofip/3137-PGP.html" rel="noopener">engagement de construire</a>, <a href="https://bofip.impots.gouv.fr/bofip/2480-PGP.html" rel="noopener">immeuble rendu neuf</a>, <a href="https://bofip.impots.gouv.fr/bofip/2487-PGP.html" rel="noopener">base de la TVA</a> ; impots.gouv.fr, <a href="https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/dmto/dmto_2026-06.pdf" rel="noopener">droits par département</a> ; Service Public, <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23575" rel="noopener">impôt sur les sociétés</a> et <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F32963" rel="noopener">dividendes</a>. Les règles de TVA sont en cours de transfert vers le Code des impositions sur les biens et services : faites confirmer le texte applicable à la date de votre vente.</p>
 </div></section>
 
 <section class="band" id="faq" style="padding-top:0"><div class="wrap" style="max-width:860px">
@@ -367,6 +410,8 @@ footer a{color:var(--gold2)}
   <details><summary>Comment calculer la marge d'une opération de marchand de biens ?</summary><p>Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le simulateur la calcule avant et après impôt sur les sociétés.</p></details>
   <details><summary>Quels frais de notaire pour un marchand de biens ?</summary><p>Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Le délai tombe à 2 ans pour une vente par lots ouvrant un droit de préemption aux locataires. Sans revente dans le délai, les droits normaux deviennent exigibles, avec des intérêts de retard.</p></details>
   <details><summary>TVA sur la marge, sur le prix total ou exonération ?</summary><p>Cela dépend du bien, de son achat et des travaux. Un immeuble achevé depuis plus de 5 ans est en principe exonéré, avec option possible pour la TVA, calculée sur la marge si l'achat n'a pas ouvert droit à déduction. Un immeuble rendu neuf par les travaux relève en principe de la TVA sur le prix total. Faites valider le régime avant de signer.</p></details>
+  <details><summary>Quand une rénovation rend-elle l'immeuble neuf pour la TVA ?</summary><p>Quand les travaux refont la majorité des fondations, de la structure porteuse ou des façades hors ravalement, ou au moins les deux tiers de chacun des six lots de second œuvre : planchers non porteurs, menuiseries extérieures, cloisons, plomberie, électricité, chauffage. Une surélévation compte aussi. La revente dans les 5 ans relève alors en principe de la TVA sur le prix total.</p></details>
+  <details><summary>Quel apport et quel taux pour un prêt de marchand de biens ?</summary><p>Les professionnels du financement citaient en 2026 un apport de 20 à 30 %, davantage pour un premier projet, un taux d'environ 5,5 à 7,5 % et une durée de 12 à 24 mois. Ce sont des repères : seule l'offre de votre banque compte.</p></details>
   <details><summary>Quelle marge viser ?</summary><p>Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. Le simulateur calcule le prix d'achat maximum pour la marge que vous fixez.</p></details>
   <details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Le calcul se fait dans votre navigateur. Les opérations que vous gardez pour comparaison restent sur votre appareil. Vos chiffres ne sortent que si vous partagez le lien ou nous écrivez.</p></details>
 </div></section>
@@ -389,15 +434,23 @@ const F=[
  ['Achat',[
   ['prix',"Prix d'achat net vendeur",'€',1000,50000000],
   ['agenceAchat',"Honoraires d'agence à votre charge (TTC)",'€',0,5000000],
-  ['regimeDroits','Droits de mutation',{reduit:'Réduits, engagement de revendre (0,715 %)',normal:'Droit commun (6,32 %)',ancien:'Droit commun sans hausse locale (5,81 %)'}],
+  ['regimeDroits','Droits de mutation',{reduit:'Engagement de revendre sous 5 ans (0,715 %)',construire:'Engagement de construire sous 4 ans (125 €)',commun:'Droit commun, sans engagement'}],
+  ['dept','Taux voté par le département',{'5':'5 % : la plupart des départements','4.5':'4,50 % : 05, 06, 07, 16, 26, 48, 60, 65, 71, 971, 976','3.8':'3,80 % : 36 Indre'}],
+  ['valeur',"Valeur de marché actuelle, si connue",'€',0,50000000],
   ['vendeur','Acheté à',{particulier:'Un particulier',tva:'Un professionnel, avec TVA'}],
   ['debours','Débours et formalités du notaire','€',0,50000]]],
  ['Travaux',[
   ['travaux','Travaux hors taxes','€',0,50000000],
   ['imprevus','Marge pour imprévus','%',0,100],
   ['tvaTravaux','TVA sur les travaux',{'10':'10 % (rénovation de logement)','20':'20 % (taux normal)','5.5':'5,5 % (rénovation énergétique)'}],
-  ['nature','Ampleur des travaux',{legere:'Rénovation : le bâtiment reste ancien',lourde:"Lourde : l'immeuble est rendu neuf"}],
-  ['annexes','Architecte, géomètre, diagnostics (HT)','€',0,5000000]]],
+  ['annexes','Architecte, études, diagnostics (HT)','€',0,5000000]]],
+ ['Coûts souvent oubliés',[
+  ['copro','Géomètre, division, règlement de copropriété (HT)','€',0,1000000],
+  ['raccord','Compteurs et raccordements (HT)','€',0,1000000],
+  ['divers','Désamiantage, éviction, comptable, autres (HT)','€',0,5000000],
+  ['doPct','Assurance dommages-ouvrage, en % des travaux','%',0,20],
+  ['ta',"Taxe d'aménagement",'€',0,5000000]],"Repères relevés chez des professionnels, à confirmer par devis : division 3 000 à 8 000 €, règlement de copropriété 2 000 à 3 000 €, dommages-ouvrage 2 à 4 % des travaux avec un minimum de 2 500 à 3 500 €, désamiantage 5 000 à 30 000 €."],
+ ["L'immeuble devient-il neuf ?",[['neuf']],"Si oui, la TVA porte en principe sur le prix total de vente. Cochez ce que les travaux refont, à l'échelle de l'immeuble entier."],
  ['Revente',[
   ['lots'],
   ['occupe','Vente par lots avec locataires en place',{non:'Non',oui:'Oui : ils ont un droit de préemption'}],
@@ -406,22 +459,37 @@ const F=[
  ['Durée et portage',[
   ['duree',"Durée, de l'achat à la dernière vente",'mois',1,120,1],
   ['tf','Taxe foncière','€/an',0,500000],
-  ['charges','Assurance, copropriété, énergie','€/mois',0,100000]]],
+  ['charges','Assurance, copropriété, énergie','€/mois',0,100000],
+  ['loyers',"Loyers encaissés jusqu'à la vente",'€/mois',0,1000000]]],
  ['Financement',[
   ['apport','Apport','€',0,50000000],
   ['taux','Taux du prêt','%',0,20],
-  ['fraisBanque','Dossier, garantie et commission d\'engagement, en % du prêt','%',0,10]]],
+  ['fraisBanque','Dossier, garantie et commission d\'engagement, en % du prêt','%',0,10],
+  ['deblocage','Déblocage du prêt',{total:"En totalité à l'achat (prudent)",progressif:"Par tranches, selon l'avancement des travaux"}],
+  ['debutTrav',"Début des travaux après l'achat",'mois',0,120,1],
+  ['dureeTrav','Durée des travaux','mois',1,120,1]]],
+ ['Financement complémentaire',[
+  ['crowd','Financement participatif ou prêt d\'associé','€',0,50000000],
+  ['crowdTaux','Taux annuel, payé à la fin','%',0,30],
+  ['crowdFrais','Frais de plateforme, en % du montant','%',0,20]],"Repères relevés en 2026 : 8 à 12 % par an, et 4 à 7 % de frais. Il s'ajoute à votre apport et réduit le prêt bancaire."],
  ['Objectif',[
   ['cible','Marge visée avant impôt, en % du prix de revient','%',0,100],
-  ['impot','Impôt sur le bénéfice',{pme:"IS PME : 15 % jusqu'à 42 500 €, puis 25 %",is:'IS : 25 %',aucun:'Ne pas le calculer'}]]]
+  ['impot','Impôt sur le bénéfice',{pme:"IS PME : 15 % jusqu'à 42 500 €, puis 25 %",is:'IS : 25 %',aucun:'Ne pas le calculer'}]]],
+ ['Ce qui vous revient personnellement',[
+  ['tmi',"Votre tranche d'impôt sur le revenu",{'0':'0 %','11':'11 %','30':'30 %','41':'41 %','45':'45 %'}],
+  ['cotis','Cotisations sociales en entreprise individuelle, en % du bénéfice','%',0,80]],"Sert au tableau « Selon votre structure » du bilan, qui ne s'imprime pas. Les cotisations sont une estimation à faire confirmer par votre expert-comptable."]
 ];
+// Travaux rendant l'immeuble neuf (BOI-TVA-IMM-10-10-10-20).
+const NEUF=[['surelev','Surélévation'],['fondations','Fondations : la majorité'],['structure','Structure porteuse : la majorité'],['facades','Façades, hors ravalement : la majorité'],['planchers','Planchers non porteurs : 2/3 ou plus'],['huisseries','Fenêtres et portes extérieures : 2/3 ou plus'],['cloisons','Cloisons : 2/3 ou plus'],['plomberie','Sanitaires et plomberie : 2/3 ou plus'],['electricite','Électricité : 2/3 ou plus'],['chauffage','Chauffage : 2/3 ou plus']];
 const FL=F.flatMap(x=>x[1]).filter(f=>f.length>1),NUM=FL.filter(f=>typeof f[2]==='string'),SEL=FL.filter(f=>typeof f[2]!=='string');
 const TV={exo:'Exonéré de TVA',marge:'TVA sur la marge',total:'TVA sur le prix total'};
-const base={agenceAchat:0,regimeDroits:'reduit',debours:1200,imprevus:10,tvaTravaux:'10',nature:'legere',cle:'surface',agence:5,taux:5.5,fraisBanque:2,vendeur:'particulier',occupe:'non',cible:15,impot:'pme'};
+// Valeurs prises quand un lien ou une opération gardée ne contient pas le champ.
+const FAC={valeur:0,copro:0,raccord:0,divers:0,doPct:0,ta:0,loyers:0,debutTrav:1,dureeTrav:3,crowd:0,crowdTaux:10,crowdFrais:5,cotis:45,tmi:'30'};
+const base={...FAC,agenceAchat:0,regimeDroits:'reduit',dept:'5',deblocage:'total',debours:1200,imprevus:10,tvaTravaux:'10',neuf:[],cle:'surface',agence:5,taux:5.5,fraisBanque:2,vendeur:'particulier',occupe:'non',cible:15,impot:'pme'};
 const P={
- appart:['Appartement à rénover',{...base,prix:120000,travaux:32000,annexes:1500,duree:10,tf:900,charges:120,apport:40000,lots:[{nom:'Appartement T3',surface:62,prix:215000,tva:'exo'}]}],
- immeuble:['Immeuble à découper',{...base,prix:380000,travaux:110000,annexes:14000,duree:18,tf:3200,charges:350,apport:130000,lots:[{nom:'Lot 1 · T2',surface:45,prix:165000,tva:'exo'},{nom:'Lot 2 · T3',surface:64,prix:220000,tva:'exo'},{nom:'Lot 3 · T3',surface:64,prix:225000,tva:'exo'},{nom:'Lot 4 · T2',surface:42,prix:158000,tva:'exo'}]}],
- terrain:['Maison et terrain à diviser',{...base,prix:290000,travaux:18000,annexes:16000,duree:14,tf:1800,charges:150,apport:90000,cle:'prix',lots:[{nom:'Maison',surface:110,prix:275000,tva:'exo'},{nom:'Terrain à bâtir',surface:500,prix:145000,tva:'total'}]}]
+ appart:['Appartement à rénover',{...base,prix:120000,travaux:32000,annexes:1500,dureeTrav:4,duree:10,tf:900,charges:120,apport:40000,lots:[{nom:'Appartement T3',surface:62,prix:215000,tva:'exo'}]}],
+ immeuble:['Immeuble à découper',{...base,prix:380000,travaux:110000,annexes:6000,copro:8000,debutTrav:2,dureeTrav:9,duree:18,tf:3200,charges:350,apport:130000,lots:[{nom:'Lot 1 · T2',surface:45,prix:165000,tva:'exo'},{nom:'Lot 2 · T3',surface:64,prix:220000,tva:'exo'},{nom:'Lot 3 · T3',surface:64,prix:225000,tva:'exo'},{nom:'Lot 4 · T2',surface:42,prix:158000,tva:'exo'}]}],
+ terrain:['Maison et terrain à diviser',{...base,prix:290000,travaux:18000,annexes:6000,copro:5000,raccord:5000,duree:14,tf:1800,charges:150,apport:90000,cle:'prix',lots:[{nom:'Maison',surface:110,prix:275000,tva:'exo'},{nom:'Terrain à bâtir',surface:500,prix:145000,tva:'total'}]}]
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nf=(n,o)=>n.toLocaleString('fr-FR',o);
@@ -434,16 +502,20 @@ function parse(s){s=String(s).replace(/[\s\u00a0\u202f]/g,'').replace(',','.');r
 const show=n=>String(n).replace('.',',');
 
 const opt=(o,v)=>Object.entries(o).map(([k,t])=>'<option value="'+k+'"'+(k===v?' selected':'')+'>'+esc(t)+'</option>').join('');
-$('form').innerHTML=F.map(([g,fs])=>'<fieldset><legend>'+g+'</legend>'+fs.map(([id,l,u])=>
+const champ=([id,l,u])=>
  id==='lots'?'<div id="lots"></div><button class="link" type="button" id="addlot">Ajouter un lot</button>'
+ :id==='neuf'?'<div id="neuf">'+NEUF.map(([k,t],i)=>(i===0?'<p class="small">Un seul de ces points suffit :</p>':i===4?'<p class="small">Ou les six ensemble :</p>':'')+'<label class="ck"><input type="checkbox" value="'+k+'"> '+t+'</label>').join('')+'</div><p class="ckres" id="neufres" role="status"></p>'
  :typeof u==='string'?'<div class="f"><label for="'+id+'">'+l+'</label><div class="in"><input id="'+id+'" type="text" inputmode="decimal" aria-describedby="e-'+id+'"><span class="u">'+u+'</span></div><span class="err" id="e-'+id+'"></span></div>'
- :'<div class="f wide"><label for="'+id+'">'+l+'</label><select id="'+id+'">'+opt(u)+'</select></div>').join('')+'</fieldset>').join('');
+ :'<div class="f wide"><label for="'+id+'">'+l+'</label><select id="'+id+'">'+opt(u)+'</select></div>';
+// Un groupe avec une note (3e élément) est facultatif : il est replié.
+$('form').innerHTML=F.map(([g,fs,note])=>note?'<details class="plus"><summary>'+g+'<span class="opt"> · facultatif</span></summary><p class="small">'+note+'</p>'+fs.map(champ).join('')+'</details>':'<fieldset><legend>'+g+'</legend>'+fs.map(champ).join('')+'</fieldset>').join('');
 $('presets').innerHTML=Object.entries(P).map(([k,[n]])=>'<button type="button" data-k="'+k+'" aria-pressed="false">'+n+'</button>').join('');
 
 function drawLots(lots){
  $('lots').innerHTML=lots.map((l,i)=>'<div class="lot"><label class="full">Lot '+(i+1)+'<input data-l="nom" maxlength="60" value="'+esc(l.nom)+'"></label>'+
   '<label>Prix de vente TTC (€)<input data-l="prix" inputmode="decimal" value="'+esc(show(l.prix))+'"></label>'+
   '<label>Surface (m²)<input data-l="surface" inputmode="decimal" value="'+esc(show(l.surface))+'"></label>'+
+  '<label class="full">Mois de la vente, si avant la fin<input data-l="mois" inputmode="numeric" placeholder="à la fin" value="'+esc(show(l.mois))+'"></label>'+
   '<label class="full">Régime de TVA<select data-l="tva">'+opt(TV,l.tva)+'</select></label><span class="err full" style="font-size:13px;color:var(--neg);font-weight:600"></span>'+
   (lots.length>1?'<button class="link del" type="button" data-del="'+i+'">Retirer ce lot</button>':'')+'</div>').join('');
  $('addlot').hidden=lots.length>=MAXLOTS;
@@ -456,41 +528,56 @@ function read(){
  for(const [id,,u,mi,ma,ent] of NUM){
   const el=$(id),x=parse(el.value);
   const m=el.value.trim()===''?'Champ à remplir':!isFinite(x)?'Nombre non reconnu':x<mi||x>ma?'Entre '+nf(mi)+' et '+nf(ma)+' '+u:ent&&x%1?'Nombre entier attendu':'';
-  el.setAttribute('aria-invalid',!!m);$('e-'+id).textContent=m;if(m)bad++;d[id]=x;
+  el.setAttribute('aria-invalid',!!m);$('e-'+id).textContent=m;if(m){bad++;const t=el.closest('details');if(t)t.open=true}d[id]=x;
  }
  for(const [id] of SEL)d[id]=$(id).value;
- d.tvaTravaux=parseFloat(d.tvaTravaux);
+ for(const k of ['tvaTravaux','dept','tmi'])d[k]=parseFloat(d[k]);
+ d.neuf=[...$('neuf').querySelectorAll('input:checked')].map(e=>e.value);
+ const N=MDB.rendNeuf(d.neuf);$('neufres').textContent=N?"Oui : l'immeuble est rendu neuf.":"Non : l'immeuble reste ancien.";$('neufres').className='ckres '+(N?'neg':'pos');
  d.lots=[...$('lots').children].map((b,i)=>{
-  const q=k=>b.querySelector('[data-l='+k+']'),prix=parse(q('prix').value),s=q('surface').value.trim(),surface=s===''?0:parse(s);
-  const eP=!(prix>0&&prix<=5e7),eS=!(surface>=0&&surface<=1e6);
-  q('prix').setAttribute('aria-invalid',eP);q('surface').setAttribute('aria-invalid',eS);
-  b.querySelector('.err').textContent=eP?'Indiquez un prix de vente valide':eS?'Surface non reconnue':'';
-  if(eP||eS)bad++;
-  return {nom:q('nom').value.trim()||'Lot '+(i+1),surface,prix,tva:q('tva').value};
+  const q=k=>b.querySelector('[data-l='+k+']'),prix=parse(q('prix').value),s=q('surface').value.trim(),surface=s===''?0:parse(s),mo=q('mois').value.trim(),mois=mo===''?0:parse(mo);
+  const eP=!(prix>0&&prix<=5e7),eS=!(surface>=0&&surface<=1e6),eM=!(mois===0&&mo===''||mois>=1&&mois%1===0&&!(mois>d.duree));
+  q('prix').setAttribute('aria-invalid',eP);q('surface').setAttribute('aria-invalid',eS);q('mois').setAttribute('aria-invalid',eM);
+  b.querySelector('.err').textContent=eP?'Indiquez un prix de vente valide':eS?'Surface non reconnue':eM?"Le mois de vente doit être un nombre entier, dans la durée de l'opération":'';
+  if(eP||eS||eM)bad++;
+  return {nom:q('nom').value.trim()||'Lot '+(i+1),surface,prix,mois,tva:q('tva').value};
  });
  return bad?null:d;
 }
 // Remplit le formulaire. Les valeurs peuvent venir d'un lien : seules les options connues sont acceptées.
 function fill(v){
- for(const [id] of NUM)$(id).value=v[id]===undefined?'':show(v[id]);
- for(const [id,,o] of SEL)$(id).value=Object.hasOwn(o,String(v[id]))?String(v[id]):Object.keys(o)[0];
+ for(const [id] of NUM){const x=v[id]??FAC[id];$(id).value=x===undefined?'':show(x)}
+ for(const [id,,o] of SEL){const x=String(v[id]??FAC[id]);$(id).value=Object.hasOwn(o,x)?x:Object.keys(o)[0]}
+ $('neuf').querySelectorAll('input').forEach(e=>{e.checked=Array.isArray(v.neuf)&&v.neuf.includes(e.value)});
  const ls=(Array.isArray(v.lots)&&v.lots.length?v.lots:[{}]).slice(0,MAXLOTS);
- drawLots(ls.map(l=>({nom:String(l?.nom??'').slice(0,60),prix:l?.prix??'',surface:l?.surface||'',tva:Object.hasOwn(TV,l?.tva)?l.tva:'exo'})));
+ drawLots(ls.map(l=>({nom:String(l?.nom??'').slice(0,60),prix:l?.prix??'',surface:l?.surface||'',mois:l?.mois||'',tva:Object.hasOwn(TV,l?.tva)?l.tva:'exo'})));
  calc();
 }
 function press(k){$('presets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
 
 function alertes(d,r){
  const a=[];
- const lim=d.occupe==='oui'&&d.lots.length>1?24:60;
- if(d.regimeDroits==='reduit'&&d.duree>lim)a.push('Durée supérieure à '+lim/12+" ans : l'engagement de revendre ne serait pas tenu. Rappel de droits d'environ "+eur(MDB.rappel(d))+', plus les intérêts de retard. Il n\'est pas compté dans la marge.');
- else if(d.regimeDroits==='reduit'&&d.duree+6>lim)a.push("Un retard de 6 mois ferait dépasser le délai de l'engagement de revendre ("+lim/12+' ans).');
+ const neuf=MDB.rendNeuf(d.neuf),constr=d.regimeDroits==='construire';
+ if(d.regimeDroits!=='commun'){
+  const lim=constr?48:d.occupe==='oui'&&d.lots.length>1?24:60,nom=constr?"l'engagement de construire":"l'engagement de revendre",p=MDB.rappel(d,lim);
+  // Construire : ce sont les travaux qui doivent finir à temps, pas la vente.
+  const fin=constr?R.finTrav:R.fin;
+  if(fin>lim)a.push((constr?'Travaux finis':'Dernière vente')+' après '+lim/12+' ans : '+nom+" ne serait pas tenu. Droits à payer d'environ "+eur(p.droits)+', plus '+eur(p.interets)+" d'intérêts de retard. Ils ne sont pas comptés dans la marge.");
+  else if(fin+6>lim)a.push('Un retard de 6 mois ferait dépasser le délai de '+nom+' ('+lim/12+' ans).');
+  if(constr&&!neuf)a.push("L'engagement de construire suppose de produire un immeuble neuf. Avec les travaux cochés, l'immeuble reste ancien : prenez l'engagement de revendre, ou cochez les travaux prévus.");
+ }
+ if(d.valeur>0&&d.prix<d.valeur*5/12)a.push("Prix inférieur à 5/12 de la valeur de marché : le vendeur pourrait demander l'annulation de la vente pour lésion pendant 2 ans (Code civil, art. 1674 et suivants).");
+ if(d.travaux>0&&d.lots.some(l=>l.mois>0&&l.mois<R.finTrav))a.push("Un lot est vendu avant la fin des travaux. Si vous encaissez de l'argent avant de les terminer, la vente peut relever de la vente d'immeuble à rénover : contrat spécial et garantie financière d'achèvement, non chiffrée ici.");
+ if(d.duree<d.debutTrav+d.dureeTrav&&d.travaux>0)a.push("Les travaux finiraient après la dernière vente : vérifiez le calendrier.");
+ if(d.neuf.some(k=>MDB.GROS.includes(k))&&d.doPct===0)a.push("Travaux sur le gros œuvre sans assurance dommages-ouvrage : elle est en principe obligatoire. Chiffrez-la dans les coûts souvent oubliés.");
+ if(d.lots.length>1&&d.copro===0)a.push("Vente en plusieurs lots sans frais de géomètre ni de division : vérifiez les coûts souvent oubliés.");
  if(d.vendeur==='tva'&&d.lots.some(l=>l.tva==='marge'))a.push("Achat avec TVA déductible : la TVA sur la marge ne s'applique en principe pas. Saisissez le prix d'achat hors taxes si vous récupérez cette TVA, et vérifiez le régime des lots.");
- if(d.nature==='lourde'&&d.lots.some(l=>l.tva!=='total'))a.push("Travaux lourds : si l'immeuble est rendu neuf, la TVA porte en principe sur le prix total. Vérifiez le régime de chaque lot.");
- if(d.nature==='lourde'&&d.tvaTravaux!==20)a.push("Travaux rendant l'immeuble neuf : la TVA à 20 % s'applique en principe aux travaux.");
+ if(neuf&&d.lots.some(l=>l.tva!=='total'))a.push("Immeuble rendu neuf par les travaux : la TVA porte en principe sur le prix total. Vérifiez le régime de chaque lot.");
+ if(neuf&&d.tvaTravaux!==20)a.push("Travaux rendant l'immeuble neuf : la TVA à 20 % s'applique en principe aux travaux.");
  if(r.lots.some(l=>l.tva==='marge'&&l.prix<=l.achat))a.push("Un lot se revend sous sa part du prix d'achat : la TVA sur la marge y est nulle. Vérifiez la répartition entre les lots.");
  if(d.cle==='surface'&&!r.parSurface)a.push("Surface manquante sur un lot : la répartition se fait selon le prix de vente.");
  if(r.perdue>0.02*r.revient)a.push(eur(r.perdue)+' de TVA ne sont pas récupérables sur les lots exonérés. Comparez les régimes dans le bilan.');
+ if(R.creuxMois&&r.cash>1.25*r.apport)a.push('Prévoyez de la réserve : au mois '+r.creuxMois+', vous aurez sorti '+eur(r.cash)+', soit '+eur(r.cash-r.apport)+' de plus que votre apport.');
  if(r.apportPct<10)a.push("Apport inférieur à 10 % du besoin : le financement bancaire sera difficile à obtenir.");
  return a;
 }
@@ -549,20 +636,44 @@ function bilan(S,sv){
  '<div class="avis"><div class="l"><span class="k">Lecture automatique</span><span class="v">'+avis[0]+'</span><p>'+avis[1]+'</p></div><div class="r"><span class="k">Solidité</span><span class="score">'+score+'<span>/10</span></span></div></div>'+
  '<div><h3>Les cinq critères</h3>'+C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]][0]+'">'+TAG[c[1]][1]+'</div></div>').join('')+'</div>'+
  '<div><h3>Compte de l\'opération</h3><table class="tbl">'+
-  L('Ventes TTC',eur(R.ventes))+L('TVA collectée',eur(-R.collectee))+L('Recettes hors TVA',eur(R.caHT),'sub')+
-  L('Prix d\'achat',eur(D.prix))+li("Honoraires d'agence à l'achat",D.agenceAchat)+L('Frais de notaire HT',eur(R.not.total-R.not.tva))+
-  li('Travaux HT, imprévus compris',R.travHT)+li('Frais annexes HT',R.annHT)+li('TVA non récupérable',R.perdue)+li('Honoraires de revente HT',R.agHT)+
-  li('Portage (taxe foncière, charges)',R.portage)+li('Intérêts',R.interets)+li('Frais bancaires',R.fraisBq)+
+  L('Ventes TTC',eur(R.ventes))+L('TVA collectée',eur(-R.collectee))+li('Loyers encaissés',R.loyers)+L('Recettes hors TVA',eur(R.caHT+R.loyers),'sub')+
+  L('Prix d\'achat',eur(D.prix))+li("Honoraires d'agence à l'achat HT",D.agenceAchat-R.agATVA)+L('Frais de notaire HT',eur(R.not.total-R.not.tva))+
+  li('Travaux HT, imprévus compris',R.travHT)+li('Études, division, raccordements et divers HT',R.annHT)+li("Dommages-ouvrage et taxe d'aménagement",R.sansTVA)+li('TVA non récupérable',R.perdue)+li('Honoraires de revente HT',R.agHT)+
+  li('Portage (taxe foncière, charges)',R.portage)+li('Intérêts',R.interets)+li('Frais bancaires',R.fraisBq)+li('Coût du financement complémentaire',R.crowdInt+R.crowdFrais)+
   L('Prix de revient',eur(R.revient),'sub')+L('Marge avant impôt',eur(R.marge),'tot')+
   (D.impot==='aucun'?'':L('Impôt sur les sociétés',eur(-R.is))+L('Marge nette',eur(R.net),'tot'))+'</table></div>'+
- '<div class="cols2"><div><h3>Financement</h3><table class="tbl">'+L('Besoin à l\'achat et travaux, TTC',eur(R.besoin))+L('Apport',eur(R.apport))+L('Prêt in fine',eur(R.pret),'tot')+L('Trésorerie à mobiliser',eur(R.cash))+'</table><p class="small">Trésorerie : apport, intérêts, frais bancaires et portage, payés avant les ventes.</p></div>'+
+ '<div class="cols2"><div><h3>Financement</h3><table class="tbl">'+L('Besoin à l\'achat et travaux, TTC',eur(R.besoin))+L('Apport',eur(R.apport))+li('Financement complémentaire',R.crowd)+L('Prêt in fine',eur(R.pret),'tot')+L('Trésorerie à mobiliser',eur(R.cash))+'</table><p class="small">Trésorerie : le plus que vous aurez sorti à un moment donné, apport compris.</p></div>'+
  '<div><h3>TVA</h3><table class="tbl">'+L('Collectée sur les ventes',eur(R.collectee))+L('Déductible sur les dépenses',eur(-R.deductible))+L(R.tvaNette>=0?'À reverser':'Crédit de TVA',eur(Math.abs(R.tvaNette)),'tot')+'</table></div></div>'+
- '<div><h3>Lot par lot</h3><div class="scroll"><table class="heat"><tr><th>Lot</th><th>Vente TTC</th><th>€/m²</th><th>Part d\'achat</th><th>TVA collectée</th></tr>'+R.lots.map(l=>'<tr><th style="white-space:normal">'+esc(l.nom)+'<br><span class="small" style="font-weight:400">'+TV[l.tva]+'</span></th><td>'+eur(l.prix)+'</td><td>'+(l.surface?eur(l.prix/l.surface):'–')+'</td><td>'+eur(l.achat)+'</td><td>'+eur(l.collectee)+'</td></tr>').join('')+'</table></div></div>'+
+ '<div class="cash"><h3>Votre trésorerie, mois par mois</h3><p class="small" style="margin:0 0 6px">Ce que vous avez sorti (−) ou récupéré (+), apport compris. Au plus bas : '+eur(-R.cash)+(R.creuxMois?' au mois '+R.creuxMois+', avant les ventes de ce mois':" dès l'achat")+'.</p><div id="plot"></div><p class="small tip" id="tip" aria-hidden="true">Touchez ou survolez la courbe pour lire un mois.</p><details class="noprint"><summary>Voir le tableau</summary><div class="scroll"><table class="heat"><tr><th>Mois</th><th>Votre trésorerie</th><th>Prêt restant dû</th></tr>'+R.flux.map(f=>'<tr><th>'+f.mois+'</th><td>'+eur(f.caisse)+'</td><td>'+eur(f.solde)+'</td></tr>').join('')+'</table></div></details><p class="small">Hypothèse prudente : les ventes remboursent d\'abord la banque, puis le financement complémentaire. Votre TVA récupérable et l\'impôt sont comptés à la dernière vente.</p></div>'+
+ '<div><h3>Lot par lot</h3><div class="scroll"><table class="heat"><tr><th>Lot</th><th>Vente TTC</th><th>€/m²</th><th>Part d\'achat</th><th>TVA collectée</th></tr>'+R.lots.map(l=>'<tr><th style="white-space:normal">'+esc(l.nom)+'<br><span class="small" style="font-weight:400">'+TV[l.tva]+', mois '+l.mois+'</span></th><td>'+eur(l.prix)+'</td><td>'+(l.surface?eur(l.prix/l.surface):'–')+'</td><td>'+eur(l.achat)+'</td><td>'+eur(l.collectee)+'</td></tr>').join('')+'</table></div></div>'+
  '<div><h3>Trois scénarios</h3><div class="sc">'+scHtml(S)+'</div><p class="small">'+(PP===null?'Dans le scénario prudent, aucun prix d\'achat ne donne '+pct(D.cible)+' de marge.':'Pour garder '+pct(D.cible)+' de marge même dans le scénario prudent, ne dépassez pas <strong>'+eur(PP)+'</strong> à l\'achat.')+'</p></div>'+
  '<div><h3>Marge avant impôt selon les ventes et les travaux</h3><div class="scroll"><table class="heat"><tr><th>Travaux</th>'+MDB.SV.map(v=>'<th>Ventes '+(v>0?'+':v<0?'−':'')+Math.abs(v)+' %</th>').join('')+'</tr>'+H.map(h=>'<tr><th>+'+h.travaux+' %</th>'+h.cells.map(c=>'<td class="'+(c.marge>=0?'p':'n')+'">'+eur(c.marge)+'</td>').join('')+'</tr>').join('')+'</table></div></div>'+
  '<div><h3>Si tous les lots changeaient de régime de TVA</h3><div class="scroll"><table class="heat"><tr><th>Régime</th><th>TVA nette</th><th>TVA perdue</th><th>Marge avant impôt</th></tr>'+G.map(g=>'<tr><th>'+TV[g.tva]+'</th><td>'+eur(g.r.tvaNette)+'</td><td>'+eur(g.r.perdue)+'</td><td class="'+(g.r.marge>=0?'p':'n')+(g.r.marge===best?' best':'')+'">'+eur(g.r.marge)+'</td></tr>').join('')+'</table></div><p class="small">Le régime dépend du bien, de l\'achat et des travaux. Seul un immeuble achevé depuis plus de 5 ans laisse le choix : exonération, ou TVA sur option.</p></div>'+
- '<div class="disc">Simulation indicative établie à partir des hypothèses saisies, avec un prêt in fine à '+nf(D.taux)+' % débloqué en totalité à l\'achat. Elle ne vaut ni offre de prêt, ni conseil fiscal ou juridique. Régime de TVA et droits de mutation à faire valider par votre notaire et votre expert-comptable. INVESTIMMO PRO · investimmopro.fr</div>';
+ (R.marge>0?'<div class="noprint"><h3>Selon votre structure</h3><div class="scroll"><table class="heat"><tr><th>Cas</th><th>Impôts et cotisations</th><th>Il reste</th></tr>'+MDB.structures(R.marge,D.impot,D.tmi,D.cotis).map(x=>'<tr><th style="white-space:normal">'+ST[x.k]+'</th><td>'+eur(x.prelev)+'</td><td>'+eur(x.reste)+'</td></tr>').join('')+'</table></div><p class="small">Ordres de grandeur pour cette seule opération. Dividendes au prélèvement forfaitaire de 31,4 %. Entreprise individuelle : '+nf(D.cotis)+' % de cotisations, puis '+nf(D.tmi)+' % d\'impôt sur le revenu.</p></div>':'')+
+ '<div class="disc">Simulation indicative établie à partir des hypothèses saisies, avec un prêt in fine à '+nf(D.taux)+' % débloqué '+(D.deblocage==='total'?'en totalité à l\'achat':'par tranches')+'. Elle ne vaut ni offre de prêt, ni conseil fiscal ou juridique. Régime de TVA et droits de mutation à faire valider par votre notaire et votre expert-comptable. INVESTIMMO PRO · investimmopro.fr</div>';
+ courbe();
 }
+const ST={garde:'Société à l\'IS, bénéfice gardé dans la société',dividendes:'Société à l\'IS, tout distribué en dividendes',ei:'Entreprise individuelle, à l\'impôt sur le revenu'};
+// Pas rond pour l'axe vertical : 1, 2 ou 5 × 10^n.
+function pas(x){const p=10**Math.floor(Math.log10(x)),q=x/p;return (q<=1?1:q<=2?2:q<=5?5:10)*p}
+function courbe(){
+ const X=R.flux,n=R.fin,W=Math.max(280,Math.min(760,$('plot').clientWidth||700)),H=230,g=64,dr=14,h=16,b=28;
+ const v=X.map(f=>f.caisse),st=pas((Math.max(0,...v)-Math.min(0,...v))/4||1),lo=Math.floor(Math.min(0,...v)/st)*st,hi=Math.ceil(Math.max(0,...v)/st)*st||st;
+ const x=m=>g+m/n*(W-g-dr),y=c=>h+(hi-c)/(hi-lo)*(H-h-b),k=c=>c===0?'0':(c<0?'−':'')+nf(Math.abs(c)/1000)+' k€';
+ let ax='';for(let t=lo;t<=hi+st/2;t+=st){t=Math.round(t/st)*st;ax+='<line x1="'+g+'" x2="'+(W-dr)+'" y1="'+y(t)+'" y2="'+y(t)+'" class="'+(t===0?'z':'gr')+'"/><text x="'+(g-8)+'" y="'+(y(t)+4)+'" text-anchor="end">'+k(t)+'</text>'}
+ const ps=Math.max(1,Math.ceil(n/(W<480?5:10)));
+ for(let m=0;m<=n;m+=ps)ax+='<text x="'+x(m)+'" y="'+(H-8)+'" text-anchor="middle">'+(m?m:'Achat')+'</text>';
+ const pt=X.map(f=>x(f.mois).toFixed(1)+','+y(f.caisse).toFixed(1)).join(' L');
+ $('plot').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Trésorerie mois par mois : au plus bas '+eur(-R.cash)+', à la fin '+eur(R.net)+'">'+ax+'<path class="ar" d="M'+x(0)+','+y(0)+' L'+pt+' L'+x(n)+','+y(0)+'Z"/><path class="ln" d="M'+pt+'"/><circle class="pt" cx="'+x(n)+'" cy="'+y(X[n].caisse)+'" r="5"/><g id="cur" visibility="hidden"><line class="cr" y1="'+h+'" y2="'+(H-b)+'"/><circle class="pt" r="5"/></g></svg>';
+ const svg=$('plot').firstChild,cur=$('cur');
+ const lire=e=>{
+  const q=svg.getBoundingClientRect(),m=Math.max(0,Math.min(n,Math.round(((e.clientX-q.left)/q.width*W-g)/(W-g-dr)*n))),f=X[m];
+  cur.setAttribute('visibility','visible');cur.firstChild.setAttribute('x1',x(m));cur.firstChild.setAttribute('x2',x(m));cur.lastChild.setAttribute('cx',x(m));cur.lastChild.setAttribute('cy',y(f.caisse));
+  $('tip').textContent=(m?'Mois '+m:'Achat')+' : trésorerie '+eur(f.caisse)+', prêt restant dû '+eur(f.solde)+'.';
+ };
+ svg.addEventListener('pointermove',lire);svg.addEventListener('pointerdown',lire);
+}
+let large=0;addEventListener('resize',()=>{if(R&&innerWidth!==large){large=innerWidth;courbe()}});
 
 // Comparaison : enregistrée sur l'appareil. Le stockage peut être bloqué par le navigateur.
 let saved=[];
@@ -594,7 +705,7 @@ $('print').addEventListener('click',()=>print());
 $('presets').addEventListener('click',e=>{const k=e.target.dataset.k;if(k){press(k);fill(P[k][1])}});
 $('form').addEventListener('submit',e=>e.preventDefault());
 $('form').addEventListener('input',()=>calc());
-$('addlot').addEventListener('click',()=>{const l=rawLots();l.push({nom:'Lot '+(l.length+1),surface:'',prix:'',tva:l[l.length-1].tva});drawLots(l);calc();$('lots').lastElementChild.querySelector('[data-l=prix]').focus()});
+$('addlot').addEventListener('click',()=>{const l=rawLots();l.push({nom:'Lot '+(l.length+1),surface:'',prix:'',mois:'',tva:l[l.length-1].tva});drawLots(l);calc();$('lots').lastElementChild.querySelector('[data-l=prix]').focus()});
 $('lots').addEventListener('click',e=>{const i=e.target.dataset.del;if(i!==undefined){const l=rawLots();l.splice(+i,1);drawLots(l);calc()}});
 for(const id of ['adr','soc'])$(id).addEventListener('input',()=>{if(R)bilan(MDB.scenarios(D),MDB.seuilVente(D));wa()});
 
