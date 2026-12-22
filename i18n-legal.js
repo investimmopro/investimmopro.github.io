@@ -2,18 +2,19 @@
 I18N.add({
 en:{
  'cgv.title':`Terms and conditions of sale · INVESTIMMO PRO`,
- 'cgv.desc':`Terms and conditions of sale for INVESTIMMO PRO rental investment studies.`,
+ 'cgv.desc':`Terms and conditions of sale for INVESTIMMO PRO rental investment and property development studies.`,
  'cgv.body':`<h1>Terms and conditions of sale</h1>
-<p>In force as of 5 December 2026.</p>
+<p>In force as of 22 December 2026.</p>
 <h2>1. Service provider</h2>
 <p>INVESTIMMO PRO (sole proprietorship), Saint-Étienne (Loire, France). SIREN 830 612 180. Telephone: +33 6 50 31 85 32 · Email: investimmopro@outlook.fr. Full identity of the operator: see the <a href="mentions-legales.html">legal notice</a>.</p>
 <h2>2. Service</h2>
 <p>The "full study" is a financial analysis of a rental investment project, based on the information provided by the client: viability opinion on 9 criteria, financing plan and cash flow, breaking points, 1,000 simulated cases, conditions to meet and list of documents. It is delivered as a premium report in PDF format.</p>
-<p>The simulator and the level-1 report on the website are free and without obligation.</p>
+<p>The "developer study" is a forward-looking financial analysis of a property development, based on the information provided by the client: detailed budget, month-by-month financing, scenarios, sensitivities, break-even point and stress test. It is delivered as an Excel workbook and a summary note in PDF format.</p>
+<p>The simulators and the level-1 report and verdict on the website are free and without obligation.</p>
 <h2>3. Price and payment</h2>
-<p>The price of the full study is €149 net, for one property (VAT not applicable, article 293 B of the French General Tax Code). It is payable on ordering, online by bank card or Apple Pay via the secure Revolut payment link offered on the website, or by PayPal, or by invoice. An invoice is issued for each order. The study starts upon receipt of payment and of the necessary information.</p>
+<p>The price of the full study is €149 net, for one property (VAT not applicable, article 293 B of the French General Tax Code). The price of the developer study is €149 net, for one development, on the same terms. The price is payable on ordering, online by bank card or Apple Pay via the secure Revolut payment link offered on the website, or by PayPal, or by invoice. An invoice is issued for each order. The study starts upon receipt of payment and of the necessary information.</p>
 <h2>4. Order and lead time</h2>
-<p>Orders are placed by WhatsApp, telephone or email, then confirmed in writing (email or message) with a summary of the service and the price. The report is delivered within 72 business hours of receipt of payment and of all the property information (listing, quotes, rents, loan terms). A free 20-minute call is offered to scope the project.</p>
+<p>Orders are placed by WhatsApp, telephone or email, then confirmed in writing (email or message) with a summary of the service and the price. The report is delivered within 72 business hours of receipt of payment and of all the property information (listing, quotes, rents, loan terms). For the developer study, the delivery time is stated in the order confirmation. A free 20-minute call is offered to scope the project.</p>
 <h2>5. Right of withdrawal</h2>
 <p>A consumer client has 14 days from confirmation of the order to withdraw, without giving any reason, by simple written message; they are then refunded within 14 days. If the client expressly requests that the study be carried out before the end of this period and acknowledges losing their right of withdrawal once the study has been fully delivered, this right can no longer be exercised after delivery of the report (article L221-28 of the French Consumer Code).</p>
 <h2>6. Nature of the study and liability</h2>
@@ -43,18 +44,19 @@ en:{
 },
 es:{
  'cgv.title':`Condiciones generales de venta · INVESTIMMO PRO`,
- 'cgv.desc':`Condiciones generales de venta de los estudios de inversión en alquiler de INVESTIMMO PRO.`,
+ 'cgv.desc':`Condiciones generales de venta de los estudios de inversión en alquiler y de promoción inmobiliaria de INVESTIMMO PRO.`,
  'cgv.body':`<h1>Condiciones generales de venta</h1>
-<p>Vigentes desde el 5 de diciembre de 2026.</p>
+<p>Vigentes desde el 22 de diciembre de 2026.</p>
 <h2>1. Prestador</h2>
 <p>INVESTIMMO PRO (empresa individual), Saint-Étienne (Loira, Francia). SIREN 830 612 180. Teléfono: +33 6 50 31 85 32 · Correo electrónico: investimmopro@outlook.fr. Identidad completa del titular: véase el <a href="mentions-legales.html">aviso legal</a>.</p>
 <h2>2. Prestación</h2>
 <p>El «estudio completo» es un análisis financiero de un proyecto de inversión en alquiler, elaborado a partir de la información facilitada por el cliente: opinión de viabilidad sobre 9 criterios, plan de financiación y tesorería, umbrales de ruptura, 1000 casos simulados, condiciones a reunir y lista de documentos. Se entrega en forma de informe premium en formato PDF.</p>
-<p>El simulador y el informe de primer nivel del sitio son gratuitos y sin compromiso.</p>
+<p>El «estudio para promotores» es un análisis financiero previsional de una operación de promoción inmobiliaria, elaborado a partir de la información facilitada por el cliente: balance detallado, financiación mes a mes, escenarios, sensibilidades, punto muerto y prueba de resistencia. Se entrega en forma de libro de Excel y de nota de síntesis en formato PDF.</p>
+<p>Los simuladores, el informe y el veredicto de primer nivel del sitio son gratuitos y sin compromiso.</p>
 <h2>3. Precio y pago</h2>
-<p>El precio del estudio completo es de 149 € netos, por inmueble (IVA no aplicable, artículo 293 B del Código General de Impuestos francés). Se paga al hacer el pedido, en línea con tarjeta bancaria o Apple Pay mediante el enlace de pago seguro de Revolut propuesto en el sitio, o por PayPal, o contra factura. Se emite una factura por cada pedido. El estudio se inicia al recibir el pago y la información necesaria.</p>
+<p>El precio del estudio completo es de 149 € netos, por inmueble (IVA no aplicable, artículo 293 B del Código General de Impuestos francés). El precio del estudio para promotores es de 149 € netos, por operación, en las mismas condiciones. El precio se paga al hacer el pedido, en línea con tarjeta bancaria o Apple Pay mediante el enlace de pago seguro de Revolut propuesto en el sitio, o por PayPal, o contra factura. Se emite una factura por cada pedido. El estudio se inicia al recibir el pago y la información necesaria.</p>
 <h2>4. Pedido y plazo</h2>
-<p>El pedido se realiza por WhatsApp, teléfono o correo electrónico y se confirma por escrito (correo electrónico o mensaje) con el resumen de la prestación y del precio. El informe se entrega en un plazo de 72 horas hábiles a partir de la recepción del pago y de toda la información del inmueble (anuncio, presupuestos, alquileres, condiciones del préstamo). Se ofrece una llamada gratuita de 20 minutos para definir el proyecto.</p>
+<p>El pedido se realiza por WhatsApp, teléfono o correo electrónico y se confirma por escrito (correo electrónico o mensaje) con el resumen de la prestación y del precio. El informe se entrega en un plazo de 72 horas hábiles a partir de la recepción del pago y de toda la información del inmueble (anuncio, presupuestos, alquileres, condiciones del préstamo). Para el estudio para promotores, el plazo de entrega se indica en la confirmación del pedido. Se ofrece una llamada gratuita de 20 minutos para definir el proyecto.</p>
 <h2>5. Derecho de desistimiento</h2>
 <p>El cliente consumidor dispone de un plazo de 14 días desde la confirmación del pedido para desistir, sin necesidad de justificación, mediante un simple mensaje escrito; se le reembolsa entonces en un plazo de 14 días. Si el cliente solicita expresamente que el estudio se realice antes del final de dicho plazo y reconoce perder su derecho de desistimiento una vez entregado el estudio en su totalidad, este derecho ya no puede ejercerse tras la entrega del informe (artículo L221-28 del Código de Consumo francés).</p>
 <h2>6. Naturaleza del estudio y responsabilidad</h2>
@@ -84,18 +86,19 @@ es:{
 },
 de:{
  'cgv.title':`Allgemeine Verkaufsbedingungen · INVESTIMMO PRO`,
- 'cgv.desc':`Allgemeine Verkaufsbedingungen für die Studien zu Mietimmobilien von INVESTIMMO PRO.`,
+ 'cgv.desc':`Allgemeine Verkaufsbedingungen für die Studien zu Mietimmobilien und Bauträgerprojekten von INVESTIMMO PRO.`,
  'cgv.body':`<h1>Allgemeine Verkaufsbedingungen</h1>
-<p>Gültig ab 5. Dezember 2026.</p>
+<p>Gültig ab 22. Dezember 2026.</p>
 <h2>1. Anbieter</h2>
 <p>INVESTIMMO PRO (Einzelunternehmen), Saint-Étienne (Loire, Frankreich). SIREN 830 612 180. Telefon: +33 6 50 31 85 32 · E-Mail: investimmopro@outlook.fr. Vollständige Angaben zum Betreiber: siehe <a href="mentions-legales.html">Impressum</a>.</p>
 <h2>2. Leistung</h2>
 <p>Die „vollständige Studie“ ist eine Finanzanalyse eines Mietimmobilienprojekts auf Grundlage der vom Kunden übermittelten Informationen: Tragfähigkeitsbewertung nach 9 Kriterien, Finanzierungsplan und Liquidität, Belastungsgrenzen, 1.000 simulierte Fälle, zu erfüllende Bedingungen und Liste der Unterlagen. Sie wird als Premium-Bericht im PDF-Format übergeben.</p>
-<p>Der Simulator und der Basisbericht auf der Website sind kostenlos und unverbindlich.</p>
+<p>Die „Bauträgerstudie“ ist eine vorausschauende Finanzanalyse eines Bauträgerprojekts auf Grundlage der vom Kunden übermittelten Informationen: detaillierte Kalkulation, monatliche Finanzierung, Szenarien, Sensitivitäten, Gewinnschwelle und Belastungstest. Sie wird als Excel-Arbeitsmappe mit einer Zusammenfassung im PDF-Format übergeben.</p>
+<p>Die Simulatoren, der Basisbericht und das Basisergebnis auf der Website sind kostenlos und unverbindlich.</p>
 <h2>3. Preis und Zahlung</h2>
-<p>Der Preis der vollständigen Studie beträgt 149 € netto pro Immobilie (keine Mehrwertsteuer gemäß Artikel 293 B des französischen Steuergesetzbuchs). Er ist bei Bestellung zu zahlen, online per Bankkarte oder Apple Pay über den auf der Website angebotenen sicheren Revolut-Zahlungslink, per PayPal oder auf Rechnung. Für jede Bestellung wird eine Rechnung ausgestellt. Die Studie beginnt nach Eingang der Zahlung und der erforderlichen Informationen.</p>
+<p>Der Preis der vollständigen Studie beträgt 149 € netto pro Immobilie (keine Mehrwertsteuer gemäß Artikel 293 B des französischen Steuergesetzbuchs). Der Preis der Bauträgerstudie beträgt 149 € netto pro Projekt, zu denselben Bedingungen. Der Preis ist bei Bestellung zu zahlen, online per Bankkarte oder Apple Pay über den auf der Website angebotenen sicheren Revolut-Zahlungslink, per PayPal oder auf Rechnung. Für jede Bestellung wird eine Rechnung ausgestellt. Die Studie beginnt nach Eingang der Zahlung und der erforderlichen Informationen.</p>
 <h2>4. Bestellung und Frist</h2>
-<p>Die Bestellung erfolgt per WhatsApp, Telefon oder E-Mail und wird anschließend schriftlich (E-Mail oder Nachricht) mit einer Zusammenfassung der Leistung und des Preises bestätigt. Der Bericht wird innerhalb von 72 Arbeitsstunden nach Eingang der Zahlung und aller Angaben zur Immobilie (Inserat, Kostenvoranschläge, Mieten, Kreditkonditionen) übergeben. Ein kostenloses 20-minütiges Gespräch zur Abgrenzung des Projekts wird angeboten.</p>
+<p>Die Bestellung erfolgt per WhatsApp, Telefon oder E-Mail und wird anschließend schriftlich (E-Mail oder Nachricht) mit einer Zusammenfassung der Leistung und des Preises bestätigt. Der Bericht wird innerhalb von 72 Arbeitsstunden nach Eingang der Zahlung und aller Angaben zur Immobilie (Inserat, Kostenvoranschläge, Mieten, Kreditkonditionen) übergeben. Für die Bauträgerstudie wird die Lieferfrist in der Auftragsbestätigung angegeben. Ein kostenloses 20-minütiges Gespräch zur Abgrenzung des Projekts wird angeboten.</p>
 <h2>5. Widerrufsrecht</h2>
 <p>Kunden, die Verbraucher sind, verfügen ab der Bestätigung der Bestellung über eine Frist von 14 Tagen, um ohne Angabe von Gründen durch einfache schriftliche Mitteilung zu widerrufen; sie erhalten dann innerhalb von 14 Tagen eine Rückerstattung. Verlangt der Kunde ausdrücklich, dass die Studie vor Ablauf dieser Frist erstellt wird, und nimmt er zur Kenntnis, dass er sein Widerrufsrecht verliert, sobald die Studie vollständig übergeben ist, kann dieses Recht nach Übergabe des Berichts nicht mehr ausgeübt werden (Artikel L221-28 des französischen Verbrauchergesetzbuchs).</p>
 <h2>6. Art der Studie und Haftung</h2>
@@ -125,18 +128,19 @@ de:{
 },
 it:{
  'cgv.title':`Condizioni generali di vendita · INVESTIMMO PRO`,
- 'cgv.desc':`Condizioni generali di vendita degli studi di investimento in affitto INVESTIMMO PRO.`,
+ 'cgv.desc':`Condizioni generali di vendita degli studi di investimento in affitto e di promozione immobiliare INVESTIMMO PRO.`,
  'cgv.body':`<h1>Condizioni generali di vendita</h1>
-<p>In vigore dal 5 dicembre 2026.</p>
+<p>In vigore dal 22 dicembre 2026.</p>
 <h2>1. Prestatore</h2>
 <p>INVESTIMMO PRO (impresa individuale), Saint-Étienne (Loira, Francia). SIREN 830 612 180. Telefono: +33 6 50 31 85 32 · E-mail: investimmopro@outlook.fr. Identità completa del titolare: vedere le <a href="mentions-legales.html">note legali</a>.</p>
 <h2>2. Prestazione</h2>
 <p>Lo «studio completo» è un'analisi finanziaria di un progetto di investimento in affitto, basata sulle informazioni trasmesse dal cliente: parere di sostenibilità su 9 criteri, piano di finanziamento e liquidità, soglie di rottura, 1.000 casi simulati, condizioni da soddisfare ed elenco dei documenti. Viene consegnato sotto forma di report premium in formato PDF.</p>
-<p>Il simulatore e il report di primo livello del sito sono gratuiti e senza impegno.</p>
+<p>Lo «studio per promotori» è un'analisi finanziaria previsionale di un'operazione di promozione immobiliare, basata sulle informazioni trasmesse dal cliente: bilancio dettagliato, finanziamento mese per mese, scenari, sensibilità, punto di pareggio e test di resistenza. Viene consegnato sotto forma di cartella Excel e di nota di sintesi in formato PDF.</p>
+<p>I simulatori, il report e il verdetto di primo livello del sito sono gratuiti e senza impegno.</p>
 <h2>3. Prezzo e pagamento</h2>
-<p>Il prezzo dello studio completo è di 149 € netti, per un immobile (IVA non applicabile, articolo 293 B del Codice generale delle imposte francese). È pagabile all'ordine, online con carta bancaria o Apple Pay tramite il link di pagamento sicuro Revolut proposto sul sito, tramite PayPal, oppure su fattura. Per ogni ordine viene emessa una fattura. Lo studio viene avviato al ricevimento del pagamento e delle informazioni necessarie.</p>
+<p>Il prezzo dello studio completo è di 149 € netti, per un immobile (IVA non applicabile, articolo 293 B del Codice generale delle imposte francese). Il prezzo dello studio per promotori è di 149 € netti, per un'operazione, alle stesse condizioni. Il prezzo è pagabile all'ordine, online con carta bancaria o Apple Pay tramite il link di pagamento sicuro Revolut proposto sul sito, tramite PayPal, oppure su fattura. Per ogni ordine viene emessa una fattura. Lo studio viene avviato al ricevimento del pagamento e delle informazioni necessarie.</p>
 <h2>4. Ordine e tempi</h2>
-<p>L'ordine viene effettuato tramite WhatsApp, telefono o e-mail, poi confermato per iscritto (e-mail o messaggio) con il riepilogo della prestazione e del prezzo. Il report viene consegnato entro 72 ore lavorative dal ricevimento del pagamento e di tutte le informazioni sull'immobile (annuncio, preventivi, affitti, condizioni del mutuo). È offerto un colloquio gratuito di 20 minuti per inquadrare il progetto.</p>
+<p>L'ordine viene effettuato tramite WhatsApp, telefono o e-mail, poi confermato per iscritto (e-mail o messaggio) con il riepilogo della prestazione e del prezzo. Il report viene consegnato entro 72 ore lavorative dal ricevimento del pagamento e di tutte le informazioni sull'immobile (annuncio, preventivi, affitti, condizioni del mutuo). Per lo studio per promotori, i tempi di consegna sono indicati nella conferma dell'ordine. È offerto un colloquio gratuito di 20 minuti per inquadrare il progetto.</p>
 <h2>5. Diritto di recesso</h2>
 <p>Il cliente consumatore dispone di un termine di 14 giorni dalla conferma dell'ordine per recedere, senza motivazione, con un semplice messaggio scritto; viene quindi rimborsato entro 14 giorni. Se il cliente chiede espressamente che lo studio venga realizzato prima della scadenza di tale termine e riconosce di perdere il diritto di recesso una volta consegnato integralmente lo studio, tale diritto non può più essere esercitato dopo la consegna del report (articolo L221-28 del Codice del consumo francese).</p>
 <h2>6. Natura dello studio e responsabilità</h2>
