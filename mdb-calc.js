@@ -115,7 +115,8 @@ function structures(marge,impotIS,tmi,cotis){
 const GROS=['surelev','fondations','structure','facades'],SECOND=['planchers','huisseries','cloisons','plomberie','electricite','chauffage'];
 const rendNeuf=t=>GROS.some(k=>t.includes(k))||SECOND.every(k=>t.includes(k));
 const avec=(d,o)=>Object.assign({},d,o);
-const ventesX=(d,k)=>avec(d,{lots:d.lots.map(l=>Object.assign({},l,{prix:l.prix*k}))});
+// Un lot déjà réservé garde son prix : seuls les autres subissent la baisse ou la hausse.
+const ventesX=(d,k)=>avec(d,{lots:d.lots.map(l=>l.reserve?l:Object.assign({},l,{prix:l.prix*k}))});
 function bissection(f,lo,hi){ // f croissante, f(lo)<0<=f(hi)
  for(let i=0;i<80;i++){const m=(lo+hi)/2;if(f(m)<0)lo=m;else hi=m}
  return hi;
@@ -136,8 +137,8 @@ function prixMax(d){
 function seuilVente(d){
  const f=k=>compute(ventesX(d,k)).marge;
  if(!d.lots.some(l=>l.prix>0)||f(20)<0)return null;
- const k=bissection(f,0,20),v=d.lots.reduce((s,l)=>s+l.prix,0);
- return {k,prix:v*k,coussin:(1-k)*100};
+ const k=bissection(f,0,20);
+ return {k,prix:ventesX(d,k).lots.reduce((s,l)=>s+l.prix,0),coussin:(1-k)*100};
 }
 const SCENARIOS=[
  {k:'prudent',vente:-10,travaux:15,mois:6},
@@ -155,8 +156,34 @@ function rappel(d,mois){
  return {droits,interets:droits*RETARD/100*mois};
 }
 const regimes=d=>['exo','marge','total'].map(tva=>({tva,r:compute(avec(d,{lots:d.lots.map(l=>Object.assign({},l,{tva}))}))}));
+// Chaque risque pris seul : combien de marge avant impôt il fait perdre. Du plus lourd au plus léger.
+function risques(d){
+ const m0=compute(d).marge,l=[
+  {k:'ventes',d:ventesX(d,.95)},{k:'travaux',d:avec(d,{travaux:d.travaux*1.1})},
+  {k:'retard',d:decale(avec(d,{duree:d.duree+6}),6)},{k:'taux',d:avec(d,{taux:d.taux+1.5})}];
+ if(d.regimeDroits!=='commun')l.push({k:'droits',d:avec(d,{regimeDroits:'commun'})});
+ return l.map(x=>({k:x.k,perte:m0-compute(x.d).marge})).filter(x=>x.perte>.5).sort((a,b)=>b.perte-a.perte);
+}
+// Taux de rendement interne annuel de votre trésorerie, en %. null s'il n'existe pas.
+function tri(r){
+ const c=r.flux.map((f,i)=>f.caisse-(i?r.flux[i-1].caisse:0)),van=t=>c.reduce((a,x,i)=>a+x/Math.pow(1+t,i),0);
+ let lo=-.5,hi=1;if(!(van(lo)>0&&van(hi)<0))return null;
+ for(let i=0;i<70;i++){const m=(lo+hi)/2;if(van(m)>0)lo=m;else hi=m}
+ return (Math.pow(1+hi,12)-1)*100;
+}
+// Autre sortie : revendre l'ensemble en l'état, sans travaux, division ni études. Lot unique exonéré de TVA.
+const bloc=(d,prix,mois)=>compute(avec(d,{travaux:0,annexes:0,copro:0,raccord:0,divers:0,doPct:0,ta:0,duree:mois,
+ lots:[{nom:'Ensemble',surface:d.lots.reduce((s,l)=>s+l.surface,0),prix,mois:0,tva:'exo'}]}));
+// Autre sortie : garder et louer. Mêmes formules que le simulateur locatif (mensualité constante, assurance, vacance, couverture).
+// L'engagement de revendre n'est alors pas tenu : les droits normaux sont ajoutés au coût.
+function location(d,o){
+ const R=compute(d),droits=d.regimeDroits==='reduit'?rappel(d,60).droits:0;
+ const cout=R.besoin+droits,K=Math.max(0,cout-d.apport),r=o.taux/1200,n=o.duree*12;
+ const mens=(r?K*r/(1-Math.pow(1+r,-n)):K/n)+K*o.assur/1200,fixes=d.tf/12+o.charges,enc=o.loyer*(12-o.vac)/12;
+ return {cout,droits,K,mens,fixes,enc,cf:enc-mens-fixes,couverture:mens?(enc-fixes)/mens:null,net:cout?(enc-fixes)*1200/cout:0,rdtAcheteur:R.ventes?o.loyer*1200/R.ventes:0};
+}
 const SV=[-15,-10,-5,0,5],ST=[0,10,20,30];
 const sensibilite=d=>ST.map(t=>({travaux:t,cells:SV.map(v=>({vente:v,marge:compute(stress(d,{vente:v,travaux:t,mois:0})).marge}))}));
-root.MDB={TVA,IS,PFU,GROS,SECOND,droitCommun,rendNeuf,structures,SV,emoluments,fraisNotaire,impot,compute,prixMax,prixPrudent,rappel,seuilVente,scenarios,regimes,sensibilite};
+root.MDB={risques,tri,bloc,location,TVA,IS,PFU,GROS,SECOND,droitCommun,rendNeuf,structures,SV,emoluments,fraisNotaire,impot,compute,prixMax,prixPrudent,rappel,seuilVente,scenarios,regimes,sensibilite};
 if(typeof module!=='undefined')module.exports=root.MDB;
 })(typeof window!=='undefined'?window:globalThis);

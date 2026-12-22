@@ -263,7 +263,6 @@ nav a{text-decoration:none;font-weight:500;margin-left:20px;font-size:15px}
 @media(max-width:760px){nav a:not(.btn){display:none}}
 /*m2*/@media(max-width:760px){.brand small{display:none}.brand{font-size:15px;gap:6px}.brand img{width:30px;height:30px}header.top .wrap{gap:6px;padding-top:8px;padding-bottom:8px}.lang{margin-left:0}nav .lang+.btn{margin-left:8px}nav .btn{padding:8px 12px;font-size:13px;min-height:38px}}.mnav{display:none}@media(max-width:760px){.mnav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding:9px max(5vw,16px);border-top:1px solid var(--line);-webkit-overflow-scrolling:touch}.mnav a{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink);flex:0 0 auto}.mnav a strong{font-weight:700}}
 nav .btn{padding:10px 16px;min-height:40px;font-size:14px}
-@media(min-width:761px) and (max-width:1260px){nav a:not(.btn){display:none}.mnav{display:flex;gap:20px;padding:9px max(5vw,16px);border-top:1px solid var(--line)}.mnav a{font-size:15px;font-weight:500;text-decoration:none}}
 nav{display:flex;align-items:center}
 .lang{font:600 14px Inter,sans-serif;min-height:40px;padding:6px 8px;margin-left:20px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
 nav .lang+.btn{margin-left:12px}
@@ -420,6 +419,47 @@ footer .soc{color:var(--gold2)}
 footer .soc:hover,footer .soc:focus-visible{background:var(--gold2);color:var(--navy)}
 footer{background:var(--navy);color:#D5DBE5;font-size:14px}
 footer a{color:var(--gold2)}
+/* espaces */
+.space{flex:none;display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-left:20px;background:#fff}
+.space a{margin:0;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.space a.on{background:var(--navy);color:#F7F4EC}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:24px}
+.door{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.door.pro{background:var(--navy);color:#F7F4EC;border-color:var(--navy);border-top-color:var(--gold2)}
+.door h3{font-size:24px}.door p{margin:0;color:var(--soft)}.door.pro p{color:#D5DBE5}
+.spacebar{display:none}
+.space a::before,.spacebar a::before{flex:none;content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:#0F1B2D}
+.space a.pro::before,.spacebar a.pro::before{background:#35432A;box-shadow:0 0 0 2px #DCC27A}
+.space a.inv::before,.spacebar a.inv::before{box-shadow:0 0 0 2px #D9C28F}
+.space a.on::before,.spacebar a.on::before{background:#DCC27A;box-shadow:none}
+@media(max-width:760px){
+ nav .space,nav .lang{display:none}
+ header.top .wrap{padding:8px 16px;gap:8px}
+ .brand{font-size:15px;gap:8px}.brand img{width:32px;height:32px}.brand small{display:none}
+ nav .btn{padding:8px 14px;font-size:14px;min-height:38px;margin-left:0}
+ .spacebar{display:flex;gap:8px;align-items:center;padding:8px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .spacebar a{flex:1;text-align:center;text-decoration:none;font:600 14px Inter,sans-serif;padding:9px 6px;border:1px solid var(--line);border-radius:999px;background:#fff;white-space:nowrap}
+ .spacebar a.on{background:var(--navy);color:#F7F4EC;border-color:var(--navy)}
+ .spacebar .lang{margin:0;flex:none;min-height:38px;padding:4px 6px}
+}
+.space a.on{background:var(--navy);color:#F7F4EC}
+
+.space a.pro:hover{background:#35432A;color:#F4F2E6}
+.door.pro{background:#35432A;border-color:#35432A;border-top-color:#DCC27A}.door.pro p{color:#D9DEC6}
+.door.pro .btn.gold{background:#DCC27A;color:#222B18}
+.space a{display:inline-flex;align-items:center;white-space:nowrap}
+@media(min-width:761px) and (max-width:960px){.brand small{display:none}.brand{font-size:16px}nav a{margin-left:11px;font-size:13.5px}.lang{margin-left:11px}nav .btn{padding:8px 11px;font-size:13px}}
+@media(min-width:761px) and (max-width:1560px){
+ nav .space{display:none}
+ .spacebar{display:flex;gap:8px;justify-content:center;padding:8px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .spacebar a{text-decoration:none;font:600 14px Inter,sans-serif;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:#fff}
+ .spacebar a.on{background:var(--navy);color:#F7F4EC;border-color:var(--navy)}
+ .spacebar .lang{display:none}
+}
+.space a.mdb::before,.spacebar a.mdb::before{background:#4A1F2A;box-shadow:0 0 0 2px #E0B98A}
+.space a.mdb:hover{background:#4A1F2A;color:#F9F3EC}
+@media(max-width:760px){.spacebar{flex-wrap:wrap;gap:6px}.spacebar a{flex:1 1 auto;font-size:13px;padding:9px 5px}.spacebar a::before{display:none}}
+.door.mdb{background:#4A1F2A;color:#F9F3EC;border-color:#4A1F2A;border-top-color:#E0B98A}.door.mdb p{color:#EBD9CF}.door.mdb .btn.gold{background:#E0B98A;color:#33141C}
 @media print{
  @page{size:A4;margin:12mm}
  body{background:#fff}
@@ -442,10 +482,10 @@ footer a{color:var(--gold2)}
 <header class="top"><div class="wrap">
   <a class="brand" href="#"><img src="logo/logo-96.png" alt="Logo INVESTIMMO PRO" width="40" height="40"><span>INVESTIMMO PRO<small data-i18n="tagline">Chiffrez l'avenir avant de signer le présent.</small></span></a>
   <nav>
+    <span class="space" role="group" aria-label="Espace"><a href="./" class="on inv" aria-current="page" data-i18n="sp.inv">Investisseur</a><a href="promoteur/" class="pro" data-i18n="sp.pro">Promoteur</a><a href="simulateur-marchand-de-biens.html" class="mdb" data-i18n="sp.mdb">Marchand de biens</a></span>
     <a href="#simulateur" data-i18n="nav.sim">Simulateur</a>
     <a href="#pourquoi" data-i18n="nav.why">Pourquoi</a>
     <a href="#offres" data-i18n="nav.offers">Études</a>
-    <a href="simulateur-marchand-de-biens.html">Marchand de biens</a>
     <a href="guides.html">Guides</a>
     <a href="#faq" data-i18n="nav.faq">Questions</a>
     <select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua">
@@ -453,7 +493,8 @@ footer a{color:var(--gold2)}
     </select>
     <a class="btn navy" href="#simulateur" data-i18n="nav.cta">Rapport gratuit</a>
   </nav>
-</div><div class="mnav"><a href="#simulateur">Simulateur</a><a href="#pourquoi">Pourquoi</a><a href="simulateur-marchand-de-biens.html">Marchand de biens</a><a href="#offres">Études</a><a href="guides.html"><strong>Guides</strong></a><a href="#faq">Questions</a></div></header>
+</div><div class="mnav"><a href="#simulateur">Simulateur</a><a href="#pourquoi">Pourquoi</a><a href="#offres">Études</a><a href="guides.html"><strong>Guides</strong></a><a href="#faq">Questions</a></div></header>
+<div class="spacebar"><a href="./" class="on inv" aria-current="page" data-i18n="sp.inv">Investisseur</a><a href="promoteur/" class="pro" data-i18n="sp.pro">Promoteur</a><a href="simulateur-marchand-de-biens.html" class="mdb" data-i18n="sp.mdb">Marchand de biens</a><select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua"><option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="de" lang="de">DE</option><option value="it" lang="it">IT</option></select></div>
 
 <main>
 <section class="band hero"><div class="wrap">
@@ -562,6 +603,16 @@ footer a{color:var(--gold2)}
     <div class="doc" data-i18n="recv.doc"><div class="pg">Rapport premium · 8 pages</div><h3>Le projet tient-il ?</h3><ul><li>Avis de viabilité sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture : jusqu'où le projet résiste</li><li>1 000 cas simulés et probabilité de réussite</li><li>Conditions à réunir et pièces à demander</li></ul><p>Pour décider : oui, non, ou oui à condition de…</p></div>
   </div>
   <p class="small" style="margin-top:16px" data-i18n="why.note">Simulations à faire valider par votre expert-comptable et votre banque : l'étude est une aide à la décision, pas un conseil fiscal ni une offre de prêt.</p>
+</div></section>
+
+<section class="band" id="promoteur" style="background:#EFEADD"><div class="wrap">
+  <div class="eyebrow" data-i18n="sp.eyebrow">Trois métiers, trois simulateurs</div>
+  <h2 data-i18n="sp.h2">Vous louez, vous construisez ou vous revendez ?</h2>
+  <div class="doors">
+    <div class="door"><h3 data-i18n="sp.d1h">Investisseur locatif</h3><p data-i18n="sp.d1p">Rentabilité, cash-flow, résistance aux imprévus : rapport gratuit puis étude complète à 149 €.</p><a class="btn navy" href="#simulateur" style="margin-top:auto" data-i18n="sp.d1b">Simuler un achat locatif</a></div>
+    <div class="door pro"><h3 data-i18n="sp.d2h">Promoteur immobilier</h3><p data-i18n="sp.d2p">Marge, point mort, financement et scénarios d'une opération, de quelques lots à un programme complet. Verdict gratuit puis étude à 149 €.</p><a class="btn gold" href="promoteur/" style="margin-top:auto" data-i18n="sp.d2b">Simuler une opération</a></div>
+    <div class="door mdb"><h3 data-i18n="sp.d3h">Marchand de biens</h3><p data-i18n="sp.d3p">Prix d'achat maximum, TVA lot par lot, trésorerie mois par mois et comparaison des sorties : découpe, revente en bloc ou location. Gratuit.</p><a class="btn gold" href="simulateur-marchand-de-biens.html" style="margin-top:auto" data-i18n="sp.d3b">Simuler un achat-revente</a></div>
+  </div>
 </div></section>
 
 <section class="band" id="offres" style="background:#EFEADD"><div class="wrap">
@@ -824,6 +875,12 @@ $('genbtn').addEventListener('click',()=>report(true));
 I.on(()=>{labels();paypal();document.querySelectorAll('.consent-msg').forEach(m=>{if(m.textContent)m.textContent=t('pay.msg')});calc()});
 I.init();
 load('libre');
+// Arrivée depuis le simulateur marchand de biens (#loc=…) : seuls les champs connus sont repris, puis contrôlés comme une saisie.
+if(location.hash.startsWith('#loc='))try{
+ const v=JSON.parse(decodeURIComponent(location.hash.slice(5)));
+ for(const [id] of FL)if(typeof v[id]==='number'&&isFinite(v[id]))$(id).value=String(v[id]).replace('.',I.lang()==='en'?'.':',');
+ cur=null;pr.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));calc();$('simulateur').scrollIntoView();
+}catch(e){}
 }
 </script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))}</script>
