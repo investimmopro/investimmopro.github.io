@@ -104,32 +104,9 @@ function compute(o){
   roi:cash>0?net/cash*100:null,roiAn:cash>0?net/cash*100*12/fin:null,
   coutMois:pret*d.taux/1200+crowd*d.crowdTaux/1200+d.tf/12+d.charges-d.loyers};
 }
-// Immeuble rendu neuf (CGI 257, BOI-TVA-IMM-10-10-10-20) : un seul élément de gros œuvre refait en majorité,
-// ou les six lots de second œuvre refaits aux deux tiers au moins.
-const GROS=['surelev','fondations','structure','facades'],SECOND=['planchers','huisseries','cloisons','plomberie','electricite','chauffage'];
-const rendNeuf=t=>GROS.some(k=>t.includes(k))||SECOND.every(k=>t.includes(k));
 const avec=(d,o)=>Object.assign({},d,o);
 // Un lot déjà réservé garde son prix : seuls les autres subissent la baisse ou la hausse.
 const ventesX=(d,k)=>avec(d,{lots:d.lots.map(l=>l.reserve?l:Object.assign({},l,{prix:l.prix*k}))});
-function bissection(f,lo,hi){ // f croissante, f(lo)<0<=f(hi)
- for(let i=0;i<80;i++){const m=(lo+hi)/2;if(f(m)<0)lo=m;else hi=m}
- return hi;
-}
-// Prix d'achat maximal pour atteindre la marge visée (avant impôt, en % du prix de revient). null si impossible.
-// Apport maintenu en euros : saisir ce prix dans le formulaire redonne exactement la marge visée.
-function prixMax(d){
- const f=p=>d.cible-compute(avec(d,{prix:p})).margeRev;
- if(f(0)>0)return null;
- const hi=Math.max(1,d.lots.reduce((s,l)=>s+l.prix,0)*2);
- return bissection(f,0,hi);
-}
-// Baisse des prix de vente supportable avant de perdre de l'argent (en %, négatif si l'opération est déjà en perte).
-function seuilVente(d){
- const f=k=>compute(ventesX(d,k)).marge;
- if(!d.lots.some(l=>l.prix>0)||f(20)<0)return null;
- const k=bissection(f,0,20);
- return {k,prix:ventesX(d,k).lots.reduce((s,l)=>s+l.prix,0),coussin:(1-k)*100};
-}
 const SCENARIOS=[
  {k:'prudent',vente:-10,travaux:15,mois:6},
  {k:'central',vente:0,travaux:0,mois:0},
@@ -139,11 +116,6 @@ const stress=(d,s)=>avec(ventesX(d,1+s.vente/100),{travaux:d.travaux*(1+s.travau
 // Un retard décale aussi les ventes datées.
 const decale=(d,m)=>avec(d,{lots:d.lots.map(l=>l.mois>0?Object.assign({},l,{mois:Math.max(1,l.mois+m)}):l)});
 const scenarios=d=>SCENARIOS.map(s=>Object.assign({},s,{r:compute(decale(stress(d,s),s.mois))}));
-// Droits dus si l'engagement (revendre ou construire) n'est pas tenu, et intérêts de retard au bout de `mois`.
-function rappel(d,mois){
- const n=k=>fraisNotaire(d.prix,k,0,d.dept).droits,droits=Math.max(0,n('commun')-n(d.regimeDroits));
- return {droits,interets:droits*RETARD/100*mois};
-}
-root.MDB={IS,GROS,SECOND,droitCommun,rendNeuf,emoluments,fraisNotaire,impot,compute,prixMax,rappel,seuilVente,scenarios};
+root.MDB={emoluments,fraisNotaire,impot,compute,scenarios};
 if(typeof module!=='undefined')module.exports=root.MDB;
 })(typeof window!=='undefined'?window:globalThis);

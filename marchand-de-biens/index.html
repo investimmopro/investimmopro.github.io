@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulateur marchand de biens gratuit : marge, TVA, prix maximum | INVESTIMMO PRO</title>
-<meta name="description" content="Simulateur marchand de biens gratuit et sans inscription : prix d'achat maximum, marge nette, TVA par lot et trois scénarios. Étude complète à 149 €.">
+<meta name="description" content="Simulateur marchand de biens gratuit et sans inscription : marge, score et trois scénarios. Étude complète à 149 € : prix d'achat maximum, TVA, trésorerie.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://investimmopro.fr/marchand-de-biens/">
 <link rel="icon" href="../favicon.png" type="image/png">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="INVESTIMMO PRO">
 <meta property="og:url" content="https://investimmopro.fr/marchand-de-biens/">
 <meta property="og:title" content="Simulateur marchand de biens gratuit : marge, TVA, prix maximum">
-<meta property="og:description" content="Simulateur marchand de biens gratuit et sans inscription : prix d'achat maximum, marge nette, TVA par lot et trois scénarios. Étude complète à 149 €.">
+<meta property="og:description" content="Simulateur marchand de biens gratuit et sans inscription : marge, score et trois scénarios. Étude complète à 149 € : prix d'achat maximum, TVA, trésorerie.">
 <meta property="og:image" content="https://investimmopro.fr/partage.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,7 +27,7 @@
    "@id": "https://investimmopro.fr/marchand-de-biens/",
    "name": "Simulateur marchand de biens",
    "url": "https://investimmopro.fr/marchand-de-biens/",
-   "description": "Simulateur marchand de biens gratuit et sans inscription : prix d'achat maximum, marge nette, TVA par lot et trois scénarios. Étude complète à 149 €.",
+   "description": "Simulateur marchand de biens gratuit et sans inscription : marge, score et trois scénarios. Étude complète à 149 € : prix d'achat maximum, TVA, trésorerie.",
    "applicationCategory": "FinanceApplication",
    "operatingSystem": "Web",
    "inLanguage": "fr-FR",
@@ -66,7 +66,7 @@
      "name": "Comment calculer la marge d'une opération de marchand de biens ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le simulateur la calcule avant et après impôt sur les sociétés."
+      "text": "Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le verdict gratuit la calcule avant impôt ; l'étude complète va jusqu'à la marge nette."
      }
     },
     {
@@ -106,7 +106,7 @@
      "name": "Quelle marge viser ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. Le simulateur calcule le prix d'achat maximum pour la marge que vous fixez."
+      "text": "Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. L'étude complète calcule le prix d'achat maximum pour la marge que vous fixez."
      }
     },
     {
@@ -114,7 +114,7 @@
      "name": "Que contient l'étude à 149 € ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Le compte détaillé, la trésorerie mois par mois, les risques classés, la comparaison des sorties (votre projet, revente en bloc, location), des régimes de TVA et des structures, les conditions à réunir et les pièces à fournir à la banque. Elle est remise en PDF. Un échange de 20 minutes est offert pour cadrer l'opération."
+      "text": "Le prix d'achat maximum, le compte détaillé, la TVA lot par lot, la trésorerie mois par mois, les risques classés, la comparaison des sorties (votre projet, revente en bloc, location), des régimes de TVA et des structures, les conditions à réunir et les pièces à fournir à la banque. Elle est remise en PDF. Un échange de 20 minutes est offert pour cadrer l'opération."
      }
     },
     {
@@ -122,7 +122,7 @@
      "name": "Mes données sont-elles envoyées quelque part ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Non. Le calcul se fait dans votre navigateur. Les opérations que vous gardez pour comparaison restent sur votre appareil. Vos chiffres ne sortent que si vous partagez le lien ou nous écrivez."
+      "text": "Non. Le calcul se fait dans votre navigateur. Vos chiffres ne sortent que si vous nous les envoyez sur WhatsApp."
      }
     }
    ]
@@ -335,6 +335,8 @@ footer a{color:var(--gold2)}
 .bars.risk .bar{grid-template-columns:150px minmax(0,1fr) 96px}
 .bars.risk .bar b{text-align:right;white-space:nowrap}
 .f select{width:100%;min-height:44px;font:15px Inter,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.f{grid-template-columns:minmax(0,1fr) 172px}
+.f .in input{min-width:0}
 .f.wide{grid-template-columns:minmax(0,1fr)}
 #bilan,#comparer,#simulateur{scroll-margin-top:110px}
 .lot{border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
@@ -380,7 +382,7 @@ footer a{color:var(--gold2)}
 #plot .ar{fill:var(--navy);opacity:.1}
 #plot .pt{fill:var(--navy);stroke:#fff;stroke-width:2}
 .tip{min-height:21px;margin:4px 0}
-@media(max-width:520px){.sc{grid-template-columns:1fr}.f{grid-template-columns:minmax(0,1fr) 130px}}
+@media(max-width:520px){.sc{grid-template-columns:1fr}.f{grid-template-columns:minmax(0,1fr) 150px}}
 @media print{
  @page{size:A4;margin:12mm}
  html,body{background:#fff}
@@ -420,7 +422,7 @@ footer a{color:var(--gold2)}
 <section class="band hero"><div class="wrap">
   <div class="eyebrow">Marchand de biens · Achat-revente</div>
   <h1>À quel prix acheter pour garder votre marge&nbsp;?</h1>
-  <p class="lead">Entrez l'achat, les travaux et les lots à revendre. Vous obtenez tout de suite un verdict : prix d'achat maximum, marge nette, TVA lot par lot et trois scénarios. Pour décider et convaincre votre banque, je réalise l'étude complète.</p>
+  <p class="lead">Entrez l'achat, les travaux et les lots à revendre. Vous savez tout de suite si l'opération tient la route : marge, score et trois scénarios. Le prix d'achat à ne pas dépasser, la TVA et la trésorerie sont calculés dans l'étude complète.</p>
   <div class="acts">
     <a class="btn gold" href="#simulateur">Obtenir mon verdict gratuit</a>
     <a class="btn ghost" href="#offres" style="color:#F9F3EC;border-color:#F9F3EC">Étude marchand de biens · 149 €</a>
@@ -432,59 +434,53 @@ footer a{color:var(--gold2)}
   <div class="eyebrow">Comment ça marche</div>
   <h2>De l'annonce au dossier bancaire, en trois étapes</h2>
   <div class="steps">
-    <div class="step"><b>1</b><h3>Vous simulez</h3><p>Achat, travaux, lots, TVA, durée, financement : le verdict se met à jour en direct.</p></div>
-    <div class="step"><b>2</b><h3>Vous lisez le verdict gratuit</h3><p>Prix d'achat maximum, marge, cinq critères et trois scénarios. À imprimer ou à garder en PDF.</p></div>
-    <div class="step"><b>3</b><h3>Je réalise l'étude complète</h3><p>Trésorerie mois par mois, risques classés, sorties comparées et conditions à réunir avant de signer.</p></div>
+    <div class="step"><b>1</b><h3>Vous simulez</h3><p>Achat, travaux, revente, durée, financement : neuf chiffres, et le résultat se met à jour en direct.</p></div>
+    <div class="step"><b>2</b><h3>Vous lisez le verdict gratuit</h3><p>Un avis clair, quatre critères et trois scénarios. De quoi savoir si le bien mérite d'aller plus loin.</p></div>
+    <div class="step"><b>3</b><h3>Je réalise l'étude complète</h3><p>Prix d'achat maximum, TVA lot par lot, trésorerie mois par mois, risques et conditions à réunir avant de signer.</p></div>
   </div>
 </div></section>
 
 <section class="band" id="simulateur" style="padding-top:0"><div class="wrap">
   <div class="eyebrow">Simulateur marchand de biens</div>
   <h2>Simulez votre opération</h2>
-  <p class="lead" style="margin-top:0">Partez d'un exemple fictif, puis remplacez les chiffres par les vôtres.</p>
+  <p class="lead" style="margin-top:0">Partez d'un exemple fictif ou de votre propre projet. Neuf chiffres suffisent ; le calcul reste dans votre navigateur.</p>
   <div class="grid" style="align-items:start">
     <section class="panel" aria-label="Hypothèses">
       <div class="presets" id="presets"></div>
       <form id="form" autocomplete="off"></form>
+      <p class="small">Hypothèses fixes du verdict gratuit : engagement de revendre sous 5 ans, 10 % d'imprévus sur les travaux, TVA des travaux à 10 %, 5 % d'honoraires de revente, 2 % de frais bancaires, marge visée de 15 %. L'étude complète les adapte à votre opération.</p>
     </section>
     <section class="panel res" aria-live="polite">
       <p class="verdict" id="verdict"></p>
       <p class="small" id="sub"></p>
-      <div class="max" id="max"></div>
-      <div class="kpi" id="kpi"></div>
       <div class="sc" id="sc"></div>
-      <ul class="alerts" id="alerts"></ul>
-      <div class="acts" id="acts">
-        <a class="btn navy" href="#bilan">Lire mon verdict</a>
-        <button class="btn ghost" type="button" id="keep">Garder pour comparer</button>
-        <button class="btn ghost" type="button" id="share">Copier le lien</button>
+      <div class="kpi" id="kpi"></div>
+      <div class="gen">
+        <strong>Votre verdict de 1er niveau, gratuit et immédiat</strong>
+        <label><span>Ville ou nom de l'opération</span><input id="adr" maxlength="120" autocomplete="off" placeholder="ex. Lyon 3e"></label>
+        <button class="btn navy" id="genbtn" type="button">Générer mon verdict gratuit</button>
       </div>
-      <p class="msg" id="msg" role="status"></p>
     </section>
   </div>
 </div></section>
 
-<section class="band" id="comparer" style="padding-top:0" hidden><div class="wrap">
-  <h2>Vos opérations comparées</h2>
-  <p class="small">Enregistrées sur cet appareil uniquement.</p>
-  <div class="panel scroll"><table class="heat" id="cmp"></table></div>
-</div></section>
-
-<section class="band" id="bilan" style="padding-top:0"><div class="wrap">
-  <h2 class="noprint">Votre verdict gratuit</h2>
-  <div class="panel noprint gen" style="max-width:860px;margin:0 auto 20px">
-    <div class="two">
-      <label>Adresse ou nom de l'opération<input id="adr" maxlength="120" placeholder="ex. 12 rue de la République, Lyon"></label>
-      <label>Votre société (facultatif)<input id="soc" maxlength="80" placeholder="ex. SAS Horizon"></label>
+<section class="band" id="bilan" style="padding-top:0" hidden><div class="wrap">
+  <article class="rep">
+    <div class="run"><span>Verdict de 1er niveau · marchand de biens</span><span id="repDate"></span></div>
+    <h2 id="repTitle"></h2>
+    <div class="avis"><div class="l"><span class="k">Avis</span><span class="v" id="avisV"></span><p id="avisP"></p></div><div class="r"><span class="k">Score</span><span class="score"><b id="score">0</b><span>/4</span></span></div></div>
+    <div><h3>4 critères examinés</h3><div id="crits"></div>
+      <div class="crit locked"><div class="lab">Prix d'achat maximum</div><div>Le prix à ne pas dépasser, y compris dans un scénario prudent.</div><div><span class="tag lock">Étude complète</span></div></div>
+      <div class="crit locked"><div class="lab">TVA et impôt</div><div>TVA lot par lot, régimes comparés, marge nette d'impôt.</div><div><span class="tag lock">Étude complète</span></div></div>
+      <div class="crit locked"><div class="lab">Trésorerie mois par mois</div><div>Point bas, réserve à prévoir, rendement annuel.</div><div><span class="tag lock">Étude complète</span></div></div>
+      <div class="crit locked"><div class="lab">Risques et autres sorties</div><div>Ce qui menace le plus la marge, revente en bloc, location.</div><div><span class="tag lock">Étude complète</span></div></div>
+      <div class="crit locked"><div class="lab">Conditions à réunir</div><div>Ce qu'il faut obtenir avant de signer, pièces pour la banque.</div><div><span class="tag lock">Étude complète</span></div></div>
     </div>
-    <div class="acts"><button class="btn gold" type="button" id="print">Imprimer ou enregistrer en PDF</button><a class="btn ghost" id="wa" href="https://wa.me/33650318532" target="_blank" rel="noopener">En parler sur WhatsApp</a></div>
-  </div>
-  <div class="rep" id="rep"></div>
+    <div class="upsell noprint"><strong>Ce verdict dit si l'opération tient la route. L'étude complète dit à quel prix et à quelles conditions la signer.</strong><a class="btn navy" href="#offres">Voir l'étude à 149 €</a></div>
+    <p class="disc">Verdict indicatif, avant impôt, calculé à partir des données saisies et d'hypothèses fixes. Il ne vaut ni offre de prêt, ni conseil fiscal ou juridique. À valider avec votre notaire et votre expert-comptable. INVESTIMMO PRO · investimmopro.fr</p>
+  </article>
   <div class="repbar noprint">
-      <label class="consent"><input type="checkbox" class="cgv-ok"> <span>J'ai lu les <a href="../cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
-      <p class="consent-msg" role="alert" style="margin:0"></p>
-      <div class="acts"><a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener">Payer mon étude · 149 €</a>
-      <a class="btn ghost pay" href="https://www.paypal.com/ncp/payment/W7AM4DGTJJF76" target="_blank" rel="noopener" style="margin-top:0">Payer avec PayPal · 149 €</a></div>
+    <div class="acts"><button class="btn ghost" type="button" id="print">Imprimer ou enregistrer en PDF</button><a class="btn ghost wa" href="https://wa.me/33650318532" target="_blank" rel="noopener">Envoyer ma simulation sur WhatsApp</a></div>
   </div>
 </div></section>
 
@@ -496,58 +492,35 @@ footer a{color:var(--gold2)}
     <div class="offer">
       <h3>Verdict de 1er niveau</h3>
       <div class="price">Gratuit <small>· immédiat</small></div>
-      <ul><li>Prix d'achat maximum</li><li>Marge nette et TVA lot par lot</li><li>Score sur 5 critères</li><li>Trois scénarios recalculés</li><li class="no">Trésorerie mois par mois</li><li class="no">Risques classés et grille de sensibilité</li><li class="no">Sorties comparées et conditions à réunir</li></ul>
+      <ul><li>Marge avant impôt</li><li>Score sur 4 critères</li><li>Trois scénarios</li><li class="no">Prix d'achat maximum</li><li class="no">TVA lot par lot et marge nette d'impôt</li><li class="no">Trésorerie mois par mois</li><li class="no">Risques, sorties et conditions à réunir</li></ul>
       <a class="btn navy" href="#simulateur">Faire ma simulation</a>
     </div>
     <div class="offer pro">
       <h3>Étude marchand de biens</h3>
       <div class="price">149 € <small>· sous délai annoncé</small></div>
       <p style="margin:0;color:#EBD9CF">Le dossier de chiffrage à présenter à votre banque et à vos associés.</p>
-      <ul><li>Compte détaillé de l'opération</li><li>Trésorerie mois par mois, TRI et réserve à prévoir</li><li>Risques classés et grille ventes × travaux</li><li>Trois sorties comparées : votre projet, revente en bloc, location</li><li>Régimes de TVA et structures fiscales comparés</li><li>Conditions à réunir et pièces à fournir</li><li>Étude remise en PDF</li></ul>
+      <ul><li>Prix d'achat à ne pas dépasser, même dans un scénario prudent</li><li>Compte détaillé et TVA lot par lot</li><li>Trésorerie mois par mois, TRI et réserve à prévoir</li><li>Risques classés et grille ventes × travaux</li><li>Trois sorties comparées : votre projet, revente en bloc, location</li><li>Régimes de TVA et structures fiscales comparés</li><li>Conditions à réunir et pièces à fournir</li><li>Étude remise en PDF</li></ul>
       <label class="consent"><input type="checkbox" class="cgv-ok"> <span>J'ai lu les <a href="../cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
       <p class="consent-msg" role="alert" style="margin:0"></p>
       <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener">Payer mon étude · 149 €</a>
       <a class="btn ghost pay" href="https://www.paypal.com/ncp/payment/W7AM4DGTJJF76" target="_blank" rel="noopener" style="margin-top:0">Payer avec PayPal · 149 €</a>
       <a class="btn ghost wa" href="https://wa.me/33650318532" target="_blank" rel="noopener" style="margin-top:0">Une question avant ? WhatsApp</a>
-      <span class="small">Paiement sécurisé par carte, Apple Pay ou PayPal. Ensuite, envoyez-moi le lien de votre simulation sur WhatsApp ou par e-mail : je vous confirme la commande et le délai, et vous recevez votre facture.</span>
+      <span class="small">Paiement sécurisé par carte, Apple Pay ou PayPal. Ensuite, envoyez-moi votre simulation sur WhatsApp, ou vos chiffres par e-mail : je vous confirme la commande et le délai, et vous recevez votre facture.</span>
       <span class="small">Échange de 20 minutes offert pour cadrer votre opération. <a href="../cgv.html">Conditions de vente</a></span>
     </div>
   </div>
 </div></section>
 
-<section class="band" id="methode" style="padding-top:0"><div class="wrap" style="max-width:860px">
-  <h2>Ce que le calcul suppose</h2>
-  <ul>
-    <li><strong>Frais de notaire :</strong> droits à 0,715 % avec engagement de revendre, 125 € avec engagement de construire, sinon taux du département (barème au 1<sup>er</sup> juin 2026). S'y ajoutent les émoluments, la contribution de sécurité immobilière et les débours.</li>
-    <li><strong>TVA sur la marge :</strong> (prix de vente − part du prix d'achat et des droits de mutation) × 20/120. Les travaux ne réduisent pas cette base, mais leur TVA est déduite.</li>
-    <li><strong>Terrain à bâtir :</strong> la TVA sur la marge suppose que le terrain ait été acheté comme terrain non bâti. Issu d'un bien bâti, il relève en principe de la TVA sur le prix total.</li>
-    <li><strong>Lot exonéré :</strong> aucune TVA à reverser, mais celle des dépenses reste à votre charge.</li>
-    <li><strong>Achat :</strong> considéré sans TVA récupérable. La TVA du notaire et de l'agence est récupérée pour les lots soumis à la TVA.</li>
-    <li><strong>Prêt :</strong> in fine, remboursé au fil des ventes, intérêts payés chaque mois. Les frais annexes sont payés à l'achat, les travaux répartis également sur leur durée.</li>
-    <li><strong>Impôt :</strong> calculé sur cette seule opération, sans rémunération de votre temps.</li>
-  </ul>
-  <h3>Avant de signer</h3>
-  <ul>
-    <li>Prix de revente appuyés sur des ventes réelles et récentes, pas sur des annonces.</li>
-    <li>Devis signés pour les travaux, diagnostics amiante et plomb lus.</li>
-    <li>Urbanisme, règlement de copropriété, servitudes et procès-verbaux d'assemblée vérifiés.</li>
-    <li>Situation des locataires connue : baux, congés, droits de préemption.</li>
-    <li>Régime de TVA et engagement écrits dans l'acte, validés par le notaire.</li>
-    <li>Condition suspensive de prêt dans la promesse, et réserve de trésorerie pour 6 mois de retard.</li>
-  </ul>
-  <p class="small">Sources lues en décembre 2026 : BOFiP, <a href="https://bofip.impots.gouv.fr/bofip/3290-PGP.html" rel="noopener">engagement de revendre</a>, <a href="https://bofip.impots.gouv.fr/bofip/3137-PGP.html" rel="noopener">engagement de construire</a>, <a href="https://bofip.impots.gouv.fr/bofip/2480-PGP.html" rel="noopener">immeuble rendu neuf</a>, <a href="https://bofip.impots.gouv.fr/bofip/2487-PGP.html" rel="noopener">base de la TVA</a> ; impots.gouv.fr, <a href="https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/dmto/dmto_2026-06.pdf" rel="noopener">droits par département</a> ; Service Public, <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23575" rel="noopener">impôt sur les sociétés</a> et <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F32963" rel="noopener">dividendes</a>. Les règles de TVA sont en cours de transfert vers le Code des impositions sur les biens et services : faites confirmer le texte applicable à la date de votre vente.</p>
-</div></section>
-
-<section class="band" id="faq" style="padding-top:0"><div class="wrap" style="max-width:860px">
+<section class="band" id="faq"><div class="wrap" style="max-width:860px">
   <h2>Questions fréquentes</h2>
-  <details><summary>Comment calculer la marge d'une opération de marchand de biens ?</summary><p>Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le simulateur la calcule avant et après impôt sur les sociétés.</p></details>
+  <details><summary>Comment calculer la marge d'une opération de marchand de biens ?</summary><p>Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le verdict gratuit la calcule avant impôt ; l'étude complète va jusqu'à la marge nette.</p></details>
   <details><summary>Quels frais de notaire pour un marchand de biens ?</summary><p>Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Le délai tombe à 2 ans pour une vente par lots ouvrant un droit de préemption aux locataires. Sans revente dans le délai, les droits normaux deviennent exigibles, avec des intérêts de retard.</p></details>
   <details><summary>TVA sur la marge, sur le prix total ou exonération ?</summary><p>Cela dépend du bien, de son achat et des travaux. Un immeuble achevé depuis plus de 5 ans est en principe exonéré, avec option possible pour la TVA, calculée sur la marge si l'achat n'a pas ouvert droit à déduction. Un immeuble rendu neuf par les travaux relève en principe de la TVA sur le prix total. Faites valider le régime avant de signer.</p></details>
   <details><summary>Quand une rénovation rend-elle l'immeuble neuf pour la TVA ?</summary><p>Quand les travaux refont la majorité des fondations, de la structure porteuse ou des façades hors ravalement, ou au moins les deux tiers de chacun des six lots de second œuvre : planchers non porteurs, menuiseries extérieures, cloisons, plomberie, électricité, chauffage. Une surélévation compte aussi. La revente dans les 5 ans relève alors en principe de la TVA sur le prix total.</p></details>
   <details><summary>Quel apport et quel taux pour un prêt de marchand de biens ?</summary><p>Les professionnels du financement citaient en 2026 un apport de 20 à 30 %, davantage pour un premier projet, un taux d'environ 5,5 à 7,5 % et une durée de 12 à 24 mois. Ce sont des repères : seule l'offre de votre banque compte.</p></details>
-  <details><summary>Quelle marge viser ?</summary><p>Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. Le simulateur calcule le prix d'achat maximum pour la marge que vous fixez.</p></details>
-  <details><summary>Que contient l'étude à 149 € ?</summary><p>Le compte détaillé, la trésorerie mois par mois, les risques classés, la comparaison des sorties (votre projet, revente en bloc, location), des régimes de TVA et des structures, les conditions à réunir et les pièces à fournir à la banque. Elle est remise en PDF. Un échange de 20 minutes est offert pour cadrer l'opération.</p></details>
-  <details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Le calcul se fait dans votre navigateur. Les opérations que vous gardez pour comparaison restent sur votre appareil. Vos chiffres ne sortent que si vous partagez le lien ou nous écrivez.</p></details>
+  <details><summary>Quelle marge viser ?</summary><p>Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. L'étude complète calcule le prix d'achat maximum pour la marge que vous fixez.</p></details>
+  <details><summary>Que contient l'étude à 149 € ?</summary><p>Le prix d'achat maximum, le compte détaillé, la TVA lot par lot, la trésorerie mois par mois, les risques classés, la comparaison des sorties (votre projet, revente en bloc, location), des régimes de TVA et des structures, les conditions à réunir et les pièces à fournir à la banque. Elle est remise en PDF. Un échange de 20 minutes est offert pour cadrer l'opération.</p></details>
+  <details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Le calcul se fait dans votre navigateur. Vos chiffres ne sortent que si vous nous les envoyez sur WhatsApp.</p></details>
 </div></section>
 </main>
 
@@ -560,275 +533,81 @@ footer a{color:var(--gold2)}
 
 <script src="moteur.js"></script>
 <script>
-{
-const $=id=>document.getElementById(id);
-const TEL='33650318532',KEY='ip-mdb-comparaison',MAXLOTS=20;
-// Champs : [id, libellé, unité, min, max, entier ?] ou [id, libellé, {valeur: texte}] pour une liste.
-const F=[
- ['Achat',[
-  ['prix',"Prix d'achat net vendeur",'€',1000,50000000],
-  ['agenceAchat',"Honoraires d'agence à votre charge (TTC)",'€',0,5000000],
-  ['regimeDroits','Droits de mutation',{reduit:'Engagement de revendre sous 5 ans (0,715 %)',construire:'Engagement de construire sous 4 ans (125 €)',commun:'Droit commun, sans engagement'}],
-  ['dept','Taux voté par le département',{'5':'5 % : la plupart des départements','4.5':'4,50 % : 05, 06, 07, 16, 26, 48, 60, 65, 71, 971, 976','3.8':'3,80 % : 36 Indre'}],
-  ['valeur',"Valeur de marché actuelle, si connue",'€',0,50000000],
-  ['vendeur','Acheté à',{particulier:'Un particulier',tva:'Un professionnel, avec TVA'}],
-  ['debours','Débours et formalités du notaire','€',0,50000]]],
- ['Travaux',[
-  ['travaux','Travaux hors taxes','€',0,50000000],
-  ['imprevus','Marge pour imprévus','%',0,100],
-  ['tvaTravaux','TVA sur les travaux',{'10':'10 % (rénovation de logement)','20':'20 % (taux normal)','5.5':'5,5 % (rénovation énergétique)'}],
-  ['annexes','Architecte, études, diagnostics (HT)','€',0,5000000]]],
- ['Coûts souvent oubliés',[
-  ['copro','Géomètre, division, règlement de copropriété (HT)','€',0,1000000],
-  ['raccord','Compteurs et raccordements (HT)','€',0,1000000],
-  ['divers','Désamiantage, éviction, comptable, autres (HT)','€',0,5000000],
-  ['doPct','Assurance dommages-ouvrage, en % des travaux','%',0,20],
-  ['ta',"Taxe d'aménagement",'€',0,5000000]],"Repères relevés chez des professionnels, à confirmer par devis : division 3 000 à 8 000 €, règlement de copropriété 2 000 à 3 000 €, dommages-ouvrage 2 à 4 % des travaux avec un minimum de 2 500 à 3 500 €, désamiantage 5 000 à 30 000 €."],
- ["L'immeuble devient-il neuf ?",[['neuf']],"Si oui, la TVA porte en principe sur le prix total de vente. Cochez ce que les travaux refont, à l'échelle de l'immeuble entier."],
- ['Revente',[
-  ['lots'],
-  ['occupe','Vente par lots avec locataires en place',{non:'Non',oui:'Oui : ils ont un droit de préemption'}],
-  ['cle',"Répartir l'achat et les travaux selon",{surface:'la surface des lots',prix:'le prix de vente des lots'}],
-  ['agence','Honoraires de revente (TTC)','%',0,20]]],
- ['Durée et portage',[
-  ['duree',"Durée, de l'achat à la dernière vente",'mois',1,120,1],
-  ['tf','Taxe foncière','€/an',0,500000],
-  ['charges','Assurance, copropriété, énergie','€/mois',0,100000],
-  ['loyers',"Loyers encaissés jusqu'à la vente",'€/mois',0,1000000]]],
- ['Financement',[
-  ['apport','Apport','€',0,50000000],
-  ['taux','Taux du prêt','%',0,20],
-  ['fraisBanque','Dossier, garantie et commission d\'engagement, en % du prêt','%',0,10],
-  ['deblocage','Déblocage du prêt',{total:"En totalité à l'achat (prudent)",progressif:"Par tranches, selon l'avancement des travaux"}],
-  ['debutTrav',"Début des travaux après l'achat",'mois',0,120,1],
-  ['dureeTrav','Durée des travaux','mois',1,120,1]]],
- ['Financement complémentaire',[
-  ['crowd','Financement participatif ou prêt d\'associé','€',0,50000000],
-  ['crowdTaux','Taux annuel, payé à la fin','%',0,30],
-  ['crowdFrais','Frais de plateforme, en % du montant','%',0,20]],"Repères relevés en 2026 : 8 à 12 % par an, et 4 à 7 % de frais. Il s'ajoute à votre apport et réduit le prêt bancaire."],
- ['Objectif',[
-  ['cible','Marge visée avant impôt, en % du prix de revient','%',0,100],
-  ['impot','Impôt sur le bénéfice',{pme:"IS PME : 15 % jusqu'à 42 500 €, puis 25 %",is:'IS : 25 %',aucun:'Ne pas le calculer'}]]]
-];
-// Travaux rendant l'immeuble neuf (BOI-TVA-IMM-10-10-10-20).
-const NEUF=[['surelev','Surélévation'],['fondations','Fondations : la majorité'],['structure','Structure porteuse : la majorité'],['facades','Façades, hors ravalement : la majorité'],['planchers','Planchers non porteurs : 2/3 ou plus'],['huisseries','Fenêtres et portes extérieures : 2/3 ou plus'],['cloisons','Cloisons : 2/3 ou plus'],['plomberie','Sanitaires et plomberie : 2/3 ou plus'],['electricite','Électricité : 2/3 ou plus'],['chauffage','Chauffage : 2/3 ou plus']];
-const FL=F.flatMap(x=>x[1]).filter(f=>f.length>1),NUM=FL.filter(f=>typeof f[2]==='string'),SEL=FL.filter(f=>typeof f[2]!=='string');
-const TV={exo:'Exonéré de TVA',marge:'TVA sur la marge',total:'TVA sur le prix total'};
-// Valeurs prises quand un lien ou une opération gardée ne contient pas le champ.
-const FAC={valeur:0,copro:0,raccord:0,divers:0,doPct:0,ta:0,loyers:0,debutTrav:1,dureeTrav:3,crowd:0,crowdTaux:10,crowdFrais:5,cotis:45,tmi:'30',blocPrix:0,blocMois:6,loyerPlan:0,locCharges:0,locVac:1,locTaux:3.9,locDuree:20,locAssur:.3};
-const base={...FAC,agenceAchat:0,regimeDroits:'reduit',dept:'5',deblocage:'total',debours:1200,imprevus:10,tvaTravaux:'10',neuf:[],cle:'surface',agence:5,taux:5.5,fraisBanque:2,vendeur:'particulier',occupe:'non',cible:15,impot:'pme'};
-const P={
- appart:['Appartement à rénover',{...base,prix:120000,travaux:32000,annexes:1500,dureeTrav:4,duree:10,tf:900,charges:120,apport:40000,loyerPlan:690,locCharges:95,lots:[{nom:'Appartement T3',surface:62,prix:215000,tva:'exo'}]}],
- immeuble:['Immeuble à découper',{...base,prix:380000,travaux:110000,annexes:6000,copro:8000,debutTrav:2,dureeTrav:9,duree:18,tf:3200,charges:350,apport:130000,blocPrix:470000,blocMois:8,loyerPlan:2450,locCharges:260,lots:[{nom:'Lot 1 · T2',surface:45,prix:165000,tva:'exo'},{nom:'Lot 2 · T3',surface:64,prix:220000,tva:'exo'},{nom:'Lot 3 · T3',surface:64,prix:225000,tva:'exo'},{nom:'Lot 4 · T2',surface:42,prix:158000,tva:'exo'}]}],
- terrain:['Maison et terrain à diviser',{...base,prix:290000,travaux:18000,annexes:6000,copro:5000,raccord:5000,duree:14,tf:1800,charges:150,apport:90000,cle:'prix',lots:[{nom:'Maison',surface:110,prix:275000,tva:'exo'},{nom:'Terrain à bâtir',surface:500,prix:145000,tva:'total'}]}]
-};
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const nf=(n,o)=>n.toLocaleString('fr-FR',o);
-const eur=n=>(Math.round(n)<0?'−':'')+nf(Math.abs(Math.round(n)))+' €';
-const sgn=n=>(Math.round(n)>0?'+':'')+eur(n);
+'use strict';
+const $=id=>document.getElementById(id),TEL='33650318532',CIBLE=15;
+// Champ : identifiant, libellé, unité (ou liste de choix), min, max.
+const F=[['Achat et travaux',[['prix',"Prix d'achat",'€',1000,5e7],['travaux','Travaux hors taxes','€',0,5e7],['annexes','Études, division et divers HT','€',0,5e6]]],
+ ['Revente',[['vente','Total des ventes TTC','€',1000,1e8],['tva','TVA sur les ventes',{exo:'Exonérées',marge:'TVA sur la marge',total:'TVA sur le prix total'}]]],
+ ['Durée et financement',[['duree',"De l'achat à la dernière vente",'mois',1,120],['portage','Taxe foncière et charges','€/mois',0,1e5],['apport','Apport','€',0,5e7],['taux','Taux du prêt','%',0,20]]]];
+const FL=F.flatMap(g=>g[1]),NUM=FL.filter(f=>typeof f[2]==='string');
+const P={appart:['Appartement à rénover',{prix:120000,travaux:30000,annexes:1500,vente:215000,tva:'exo',duree:10,portage:200,apport:40000,taux:5.5}],
+ immeuble:['Immeuble à découper',{prix:380000,travaux:110000,annexes:14000,vente:768000,tva:'exo',duree:18,portage:620,apport:130000,taux:5.5}],
+ serre:['Achat trop cher',{prix:260000,travaux:60000,annexes:4000,vente:390000,tva:'exo',duree:14,portage:300,apport:60000,taux:5.5}]};
+const nf=(n,o)=>n.toLocaleString('fr-FR',o),eur=n=>(Math.round(n)<0?'−':'')+nf(Math.abs(Math.round(n)))+' €',sgn=n=>(Math.round(n)>0?'+':'')+eur(n);
 const pct=n=>(n<0?'−':'')+nf(Math.abs(n),{minimumFractionDigits:1,maximumFractionDigits:1})+' %';
-const cls=n=>n>=0?'pos':'neg';
 // Accepte la virgule ou le point, ignore les espaces. NaN si vide ou invalide.
 function parse(s){s=String(s).replace(/[\s\u00a0\u202f]/g,'').replace(',','.');return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN}
-const show=n=>String(n).replace('.',',');
-
-const opt=(o,v)=>Object.entries(o).map(([k,t])=>'<option value="'+k+'"'+(k===v?' selected':'')+'>'+esc(t)+'</option>').join('');
-const champ=([id,l,u])=>
- id==='lots'?'<div id="lots"></div><button class="link" type="button" id="addlot">Ajouter un lot</button>'
- :id==='neuf'?'<div id="neuf">'+NEUF.map(([k,t],i)=>(i===0?'<p class="small">Un seul de ces points suffit :</p>':i===4?'<p class="small">Ou les six ensemble :</p>':'')+'<label class="ck"><input type="checkbox" value="'+k+'"> '+t+'</label>').join('')+'</div><p class="ckres" id="neufres" role="status"></p>'
- :typeof u==='string'?'<div class="f"><label for="'+id+'">'+l+'</label><div class="in"><input id="'+id+'" type="text" inputmode="decimal" aria-describedby="e-'+id+'"><span class="u">'+u+'</span></div><span class="err" id="e-'+id+'"></span></div>'
- :'<div class="f wide"><label for="'+id+'">'+l+'</label><select id="'+id+'">'+opt(u)+'</select></div>';
-// Un groupe avec une note (3e élément) est facultatif : il est replié.
-$('form').innerHTML=F.map(([g,fs,note])=>note?'<details class="plus"><summary>'+g+'<span class="opt"> · facultatif</span></summary><p class="small">'+note+'</p>'+fs.map(champ).join('')+'</details>':'<fieldset><legend>'+g+'</legend>'+fs.map(champ).join('')+'</fieldset>').join('');
+$('form').innerHTML=F.map(([g,fs])=>'<fieldset><legend>'+g+'</legend>'+fs.map(([id,l,u])=>typeof u==='string'
+ ?'<div class="f"><label for="'+id+'">'+l+'</label><div class="in"><input id="'+id+'" type="text" inputmode="decimal" aria-describedby="e-'+id+'"><span class="u">'+u+'</span></div><span class="err" id="e-'+id+'"></span></div>'
+ :'<div class="f wide"><label for="'+id+'">'+l+'</label><select id="'+id+'">'+Object.entries(u).map(([k,t])=>'<option value="'+k+'">'+t+'</option>').join('')+'</select></div>').join('')+'</fieldset>').join('');
 $('presets').innerHTML=Object.entries(P).map(([k,[n]])=>'<button type="button" data-k="'+k+'" aria-pressed="false">'+n+'</button>').join('');
-
-function drawLots(lots){
- $('lots').innerHTML=lots.map((l,i)=>'<div class="lot"><label class="full">Lot '+(i+1)+'<input data-l="nom" maxlength="60" value="'+esc(l.nom)+'"></label>'+
-  '<label>Prix de vente TTC (€)<input data-l="prix" inputmode="decimal" value="'+esc(show(l.prix))+'"></label>'+
-  '<label>Surface (m²)<input data-l="surface" inputmode="decimal" value="'+esc(show(l.surface))+'"></label>'+
-  '<label class="full">Mois de la vente, si avant la fin<input data-l="mois" inputmode="numeric" placeholder="à la fin" value="'+esc(show(l.mois))+'"></label>'+
-  '<label class="full">Régime de TVA<select data-l="tva">'+opt(TV,l.tva)+'</select></label><label class="full ck"><input type="checkbox" data-l="reserve"'+(l.reserve?' checked':'')+'> Déjà réservé (compromis signé)</label><span class="err full" style="font-size:13px;color:var(--neg);font-weight:600"></span>'+
-  (lots.length>1?'<button class="link del" type="button" data-del="'+i+'">Retirer ce lot</button>':'')+'</div>').join('');
- $('addlot').hidden=lots.length>=MAXLOTS;
-}
-// Valeurs brutes des lots, telles que saisies.
-const rawLots=()=>[...$('lots').children].map(b=>Object.fromEntries([...b.querySelectorAll('[data-l]')].map(e=>[e.dataset.l,e.type==='checkbox'?e.checked:e.value])));
-// Lit et contrôle le formulaire. Renvoie null s'il y a une erreur (affichée sous le champ).
+const press=k=>$('presets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+let D=null,R=null,S=null;
 function read(){
- let bad=0;const d={};
- for(const [id,,u,mi,ma,ent] of NUM){
-  const el=$(id),x=parse(el.value);
-  const m=el.value.trim()===''?'Champ à remplir':!isFinite(x)?'Nombre non reconnu':x<mi||x>ma?'Entre '+nf(mi)+' et '+nf(ma)+' '+u:ent&&x%1?'Nombre entier attendu':'';
-  el.setAttribute('aria-invalid',!!m);$('e-'+id).textContent=m;if(m){bad++;const t=el.closest('details');if(t)t.open=true}d[id]=x;
+ let ok=true;const v={tva:$('tva').value};
+ for(const [id,,u,mi,ma] of NUM){
+  const x=parse($(id).value),m=$(id).value.trim()===''?'Champ à remplir':!isFinite(x)?'Nombre non reconnu':x<mi||x>ma?'Entre '+nf(mi)+' et '+nf(ma)+' '+u:id==='duree'&&x%1?'Nombre entier attendu':'';
+  $(id).setAttribute('aria-invalid',!!m);$('e-'+id).textContent=m;if(m)ok=false;v[id]=x;
  }
- for(const [id] of SEL)d[id]=$(id).value;
- for(const k of ['tvaTravaux','dept'])d[k]=parseFloat(d[k]);
- d.neuf=[...$('neuf').querySelectorAll('input:checked')].map(e=>e.value);
- const N=MDB.rendNeuf(d.neuf);$('neufres').textContent=N?"Oui : l'immeuble est rendu neuf.":"Non : l'immeuble reste ancien.";$('neufres').className='ckres '+(N?'neg':'pos');
- d.lots=[...$('lots').children].map((b,i)=>{
-  const q=k=>b.querySelector('[data-l='+k+']'),prix=parse(q('prix').value),s=q('surface').value.trim(),surface=s===''?0:parse(s),mo=q('mois').value.trim(),mois=mo===''?0:parse(mo);
-  const eP=!(prix>0&&prix<=5e7),eS=!(surface>=0&&surface<=1e6),eM=!(mois===0&&mo===''||mois>=1&&mois%1===0&&!(mois>d.duree));
-  q('prix').setAttribute('aria-invalid',eP);q('surface').setAttribute('aria-invalid',eS);q('mois').setAttribute('aria-invalid',eM);
-  b.querySelector('.err').textContent=eP?'Indiquez un prix de vente valide':eS?'Surface non reconnue':eM?"Le mois de vente doit être un nombre entier, dans la durée de l'opération":'';
-  if(eP||eS||eM)bad++;
-  return {nom:q('nom').value.trim()||'Lot '+(i+1),surface,prix,mois,reserve:q('reserve').checked,tva:q('tva').value};
- });
- return bad?null:d;
+ return ok?v:null;
 }
-// Remplit le formulaire. Les valeurs peuvent venir d'un lien : seules les options connues sont acceptées.
-function fill(v){
- for(const [id] of NUM){const x=v[id]??FAC[id];$(id).value=x===undefined?'':show(x)}
- for(const [id,,o] of SEL){const x=String(v[id]??FAC[id]);$(id).value=Object.hasOwn(o,x)?x:Object.keys(o)[0]}
- $('neuf').querySelectorAll('input').forEach(e=>{e.checked=Array.isArray(v.neuf)&&v.neuf.includes(e.value)});
- const ls=(Array.isArray(v.lots)&&v.lots.length?v.lots:[{}]).slice(0,MAXLOTS);
- drawLots(ls.map(l=>({nom:String(l?.nom??'').slice(0,60),prix:l?.prix??'',surface:l?.surface||'',mois:l?.mois||'',reserve:l?.reserve===true,tva:Object.hasOwn(TV,l?.tva)?l.tva:'exo'})));
- calc();
-}
-function press(k){$('presets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
-
-function alertes(d,r){
- const a=[];
- const neuf=MDB.rendNeuf(d.neuf),constr=d.regimeDroits==='construire';
- if(d.regimeDroits!=='commun'){
-  const lim=constr?48:d.occupe==='oui'&&d.lots.length>1?24:60,nom=constr?"l'engagement de construire":"l'engagement de revendre",p=MDB.rappel(d,lim);
-  // Construire : ce sont les travaux qui doivent finir à temps, pas la vente.
-  const fin=constr?R.finTrav:R.fin;
-  if(fin>lim)a.push((constr?'Travaux finis':'Dernière vente')+' après '+lim/12+' ans : '+nom+" ne serait pas tenu. Droits à payer d'environ "+eur(p.droits)+', plus '+eur(p.interets)+" d'intérêts de retard. Ils ne sont pas comptés dans la marge.");
-  else if(fin+6>lim)a.push('Un retard de 6 mois ferait dépasser le délai de '+nom+' ('+lim/12+' ans).');
-  if(constr&&!neuf)a.push("L'engagement de construire suppose de produire un immeuble neuf. Avec les travaux cochés, l'immeuble reste ancien : prenez l'engagement de revendre, ou cochez les travaux prévus.");
- }
- if(d.valeur>0&&d.prix<d.valeur*5/12)a.push("Prix inférieur à 5/12 de la valeur de marché : le vendeur pourrait demander l'annulation de la vente pour lésion pendant 2 ans (Code civil, art. 1674 et suivants).");
- if(d.travaux>0&&d.lots.some(l=>l.mois>0&&l.mois<R.finTrav))a.push("Un lot est vendu avant la fin des travaux. Si vous encaissez de l'argent avant de les terminer, la vente peut relever de la vente d'immeuble à rénover : contrat spécial et garantie financière d'achèvement, non chiffrée ici.");
- if(d.duree<d.debutTrav+d.dureeTrav&&d.travaux>0)a.push("Les travaux finiraient après la dernière vente : vérifiez le calendrier.");
- if(d.neuf.some(k=>MDB.GROS.includes(k))&&d.doPct===0)a.push("Travaux sur le gros œuvre sans assurance dommages-ouvrage : elle est en principe obligatoire. Chiffrez-la dans les coûts souvent oubliés.");
- if(d.lots.length>1&&d.copro===0)a.push("Vente en plusieurs lots sans frais de géomètre ni de division : vérifiez les coûts souvent oubliés.");
- if(d.vendeur==='tva'&&d.lots.some(l=>l.tva==='marge'))a.push("Achat avec TVA déductible : la TVA sur la marge ne s'applique en principe pas. Saisissez le prix d'achat hors taxes si vous récupérez cette TVA, et vérifiez le régime des lots.");
- if(neuf&&d.lots.some(l=>l.tva!=='total'))a.push("Immeuble rendu neuf par les travaux : la TVA porte en principe sur le prix total. Vérifiez le régime de chaque lot.");
- if(neuf&&d.tvaTravaux!==20)a.push("Travaux rendant l'immeuble neuf : la TVA à 20 % s'applique en principe aux travaux.");
- if(r.lots.some(l=>l.tva==='marge'&&l.prix<=l.achat))a.push("Un lot se revend sous sa part du prix d'achat : la TVA sur la marge y est nulle. Vérifiez la répartition entre les lots.");
- if(d.cle==='surface'&&!r.parSurface)a.push("Surface manquante sur un lot : la répartition se fait selon le prix de vente.");
- if(r.perdue>0.02*r.revient)a.push(eur(r.perdue)+' de TVA ne sont pas récupérables sur les lots exonérés. L\'étude complète compare les régimes possibles.');
- if(R.creuxMois&&r.cash>1.25*r.apport)a.push('Prévoyez de la réserve : au mois '+r.creuxMois+', vous aurez sorti '+eur(r.cash)+', soit '+eur(r.cash-r.apport)+' de plus que votre apport.');
- if(r.apportPct<10)a.push("Apport inférieur à 10 % du besoin : le financement bancaire sera difficile à obtenir.");
- return a;
-}
-const NOM={prudent:'Prudent',central:'Central',optimiste:'Optimiste'};
-const HINT={prudent:'Ventes −10 % hors lots réservés, travaux +15 %, 6 mois de plus',central:'Vos hypothèses',optimiste:'Ventes +5 %, 2 mois de moins'};
-const scHtml=S=>S.map(s=>'<div class="col'+(s.k==='central'?' base':'')+'"><h3>'+NOM[s.k]+'</h3><div class="big '+cls(s.r.net)+'">'+sgn(s.r.net)+'</div><div class="hint">'+(D.impot==='aucun'?'avant impôt':'après impôt')+' · '+HINT[s.k]+'</div></div>').join('');
-let D=null,R=null,PM=null;
+// Les hypothèses fixes complètent la saisie : le lien envoyé sur WhatsApp ouvre ainsi une opération entière.
+const operation=v=>({prix:v.prix,travaux:v.travaux,annexes:v.annexes,duree:v.duree,tf:0,charges:v.portage,apport:v.apport,taux:v.taux,agenceAchat:0,regimeDroits:'reduit',dept:5,deblocage:'total',debours:1200,imprevus:10,tvaTravaux:10,cle:'prix',agence:5,fraisBanque:2,vendeur:'particulier',occupe:'non',cible:CIBLE,impot:'pme',lots:[{nom:'Ensemble des ventes',surface:0,prix:v.vente,tva:v.tva}]});
 function calc(){
- D=read();
- const ok=!!D;
- for(const id of ['keep','share','print'])$(id).disabled=!ok;
- $('rep').hidden=$('max').hidden=$('sc').hidden=!ok;
- $('msg').textContent='';
- if(!ok){
-  R=null;$('verdict').textContent='Un champ est à corriger';$('verdict').className='verdict';$('sub').textContent='Le résultat revient dès que toutes les valeurs sont valides.';
-  $('kpi').innerHTML=$('alerts').innerHTML='';wa();return;
- }
- R=MDB.compute(D);PM=MDB.prixMax(D);
- const S=MDB.scenarios(D),sv=MDB.seuilVente(D),ecart=PM===null?null:PM-D.prix;
- const etat=R.marge<0?0:R.margeRev<D.cible?1:2;
- $('verdict').className='verdict '+(etat===2?'pos':etat===0?'neg':'');
- $('verdict').textContent=etat===2?'Marge visée atteinte':etat===1?'Rentable, mais sous votre objectif':"L'opération perd de l'argent";
- $('sub').textContent='Marge avant impôt : '+eur(R.marge)+', soit '+pct(R.margeRev)+' du prix de revient ('+eur(R.revient)+').';
- $('max').innerHTML=PM===null
-  ?'<span>Prix d\'achat maximum pour '+pct(D.cible)+' de marge</span><strong>Hors d\'atteinte</strong><span>Même avec un achat gratuit, vos hypothèses ne donnent pas cette marge.</span>'
-  :'<span>Prix d\'achat maximum pour '+pct(D.cible)+' de marge</span><strong>'+eur(PM)+'</strong><span>'+(ecart>=0?'Vous avez '+eur(ecart)+' de latitude.':'À négocier : '+eur(-ecart)+' de moins, soit '+pct(-ecart/D.prix*100)+'.')+'</span>';
- $('kpi').innerHTML=[[eur(R.net),D.impot==='aucun'?'marge (impôt non calculé)':"marge nette d'impôt"],[eur(R.tvaNette),R.tvaNette>=0?'TVA à reverser':'crédit de TVA'],[eur(R.cash),'trésorerie à mobiliser'],[R.roiAn===null?'–':pct(R.roiAn),'rendement annuel de cette trésorerie'],[sv?pct(sv.coussin):'–','baisse des ventes supportable'],[eur(R.coutMois),'coût de chaque mois de retard']].map(([a,b])=>'<div><strong>'+a+'</strong><span>'+b+'</span></div>').join('');
- $('sc').innerHTML=scHtml(S);
- $('alerts').innerHTML=alertes(D,R).map(x=>'<li>'+x+'</li>').join('');
- bilan(S,sv);wa();
+ const v=read();D=v&&operation(v);
+ $('sc').hidden=$('kpi').hidden=!D;$('genbtn').disabled=!D;
+ if(!D){R=null;$('bilan').hidden=true;$('verdict').className='verdict';$('verdict').textContent='Un champ est à corriger';$('sub').textContent='Le résultat revient dès que toutes les valeurs sont valides.';wa();return}
+ R=MDB.compute(D);S=MDB.scenarios(D);
+ const e=R.marge<0?0:R.margeRev<CIBLE?1:2;
+ $('verdict').className='verdict '+['neg','','pos'][e];
+ $('verdict').textContent=["L'opération perd de l'argent",'Rentable, mais marge insuffisante','Marge visée atteinte'][e];
+ $('sub').textContent=["À ce prix d'achat, vos ventes ne couvrent pas vos coûts.","La marge est sous les "+CIBLE+" % souvent visés : le prix d'achat est à renégocier.","La marge dépasse les "+CIBLE+" % souvent visés, avec vos hypothèses."][e];
+ const T={prudent:['Prudent','Ventes −10 %, travaux +15 %, 6 mois de plus'],central:['Central','Vos hypothèses'],optimiste:['Optimiste','Ventes +5 %, 2 mois de moins']};
+ $('sc').innerHTML=S.map(s=>'<div class="col'+(s.k==='central'?' base':'')+'"><h3>'+T[s.k][0]+'</h3><div class="big '+(s.r.marge>=0?'pos':'neg')+'">'+sgn(s.r.marge)+'</div><div class="hint">avant impôt · '+T[s.k][1]+'</div></div>').join('');
+ $('kpi').innerHTML=[[eur(R.marge),'marge avant impôt'],[pct(R.margeRev),'du prix de revient']].map(([a,b])=>'<div><strong>'+a+'</strong><span>'+b+'</span></div>').join('');
+ verdict();wa();
+}
+const TAG=[['ko','Insuffisant'],['wa','À surveiller'],['ok','Solide']],grade=(v,a,b)=>v>=a?2:v>=b?1:0;
+function verdict(){
+ const pr=S[0].r.marge,C=[
+  ['Marge',R.marge<0?0:grade(R.margeRev,CIBLE,9),pct(R.margeRev)+' du prix de revient · repère du métier : 15 à 20 %'],
+  ['Scénario prudent',pr>=0?2:pr>=-0.03*R.revient?1:0,pr>=0?"L'opération reste rentable":"L'opération devient perdante"],
+  ['Apport',grade(R.apportPct,20,10),pct(R.apportPct)+' du besoin · souvent demandé : 20 à 30 %'],
+  ['Durée',D.duree<=18?2:D.duree<=36?1:0,D.duree+' mois · au-delà de 18 mois, le risque augmente']];
+ const n=C.filter(c=>c[1]===2).length,ko=C.some(c=>c[1]===0);
+ const a=R.marge<0?["À écarter en l'état","L'opération perd de l'argent avec vos propres hypothèses."]:n===4?['Opération prometteuse',"Les quatre critères tiennent. Reste à vérifier la TVA, les devis et les prix de vente avant de signer."]:n>=2&&!(ko&&C[0][1]===0)?['À renégocier ou à sécuriser','Au moins un critère est fragile. Ne signez pas avant de savoir lequel peut emporter la marge.']:['Opération trop fragile',"Trop de critères sont insuffisants pour s'engager à ce prix."];
+ $('avisV').textContent=a[0];$('avisP').textContent=a[1];$('score').textContent=n;
+ $('repTitle').textContent=$('adr').value.trim()||'Opération à préciser';$('repDate').textContent=new Date().toLocaleDateString('fr-FR');
+ $('crits').innerHTML=C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]][0]+'">'+TAG[c[1]][1]+'</div></div>').join('');
 }
 function wa(){
- const t=R?'Bonjour INVESTIMMO PRO, je souhaite parler de mon opération de marchand de biens'+($('adr').value.trim()?' ('+$('adr').value.trim()+')':'')+' : achat '+eur(D.prix)+', travaux '+eur(D.travaux)+' HT, revente '+eur(R.ventes)+', marge avant impôt '+eur(R.marge)+'.':'Bonjour INVESTIMMO PRO, je souhaite parler de mon opération de marchand de biens.';
- document.querySelectorAll('#wa,a.wa').forEach(a=>a.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(t));
+ const n=$('adr').value.trim(),t='Bonjour INVESTIMMO PRO, je souhaite une étude marchand de biens'+(n?' ('+n+')':'')+'.'+(D?' Achat '+eur(D.prix)+', travaux '+eur(D.travaux)+' HT, ventes '+eur(D.lots[0].prix)+". Ma simulation : https://investimmopro.fr/marchand-de-biens/#op="+encodeURIComponent(JSON.stringify(D)):'');
+ document.querySelectorAll('a.wa').forEach(a=>a.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(t));
 }
-const TAG=[['ko','Insuffisant'],['wa','À surveiller'],['ok','Solide']];
-const grade=(v,a,b)=>v>=a?2:v>=b?1:0;
-function bilan(S,sv){
- const pr=S[0].r.marge,co=sv?sv.coussin:-1;
- const C=[
-  ['Marge',grade(R.margeRev,D.cible,D.cible*0.6),pct(R.margeRev)+' du prix de revient, pour '+pct(D.cible)+' visés.'],
-  ['Scénario prudent',pr>=0?2:pr>=-0.03*R.revient?1:0,'Ventes −10 %, travaux +15 %, 6 mois de plus : '+sgn(pr)+' avant impôt.'],
-  ['Coussin sur les ventes',grade(co,10,5),sv?(co>=100?'Les lots réservés suffisent à couvrir tous les coûts.':co>=0?'Les prix de vente'+(D.lots.some(l=>l.reserve)?' des lots non réservés':'')+' peuvent baisser de '+pct(co)+' avant la perte.':'Il faudrait vendre '+pct(-co)+' plus cher pour ne rien perdre.'):'Aucun prix de vente réaliste ne couvre les coûts.'],
-  ['Apport',grade(R.apportPct,20,10),pct(R.apportPct)+' du besoin à financer. Les banques demandent souvent 20 à 30 %.'],
-  ['Durée',D.duree<=18?2:D.duree<=36?1:0,D.duree+' mois. Chaque mois de retard coûte '+eur(R.coutMois)+'.']
- ];
- if(R.marge<0)C[0][1]=0;
- const score=C.reduce((s,c)=>s+c[1],0),ko=C.some(c=>c[1]===0);
- const avis=R.marge<0?["À écarter en l'état","L'opération perd de l'argent avec vos propres hypothèses."]:score>=8&&!ko?['Opération solide',"Les cinq critères tiennent. Reste à prouver les prix de vente et les devis."]:score>=5?['À renégocier ou à sécuriser','Un ou plusieurs critères sont fragiles. Travaillez le prix, les travaux ou la durée.']:['Opération trop fragile',"Trop de critères sont insuffisants pour s'engager à ce prix."];
- const L=(a,b,c)=>'<tr'+(c?' class="'+c+'"':'')+'><td>'+a+'</td><td>'+b+'</td></tr>';
- const li=(a,v)=>v?L(a,eur(v)):'';
- $('rep').innerHTML=
- '<div class="run"><span>Verdict de 1er niveau · marchand de biens</span><span>'+new Date().toLocaleDateString('fr-FR')+'</span></div>'+
- '<div><h2>'+esc($('adr').value.trim()||'Opération à préciser')+'</h2><p class="small" style="margin:6px 0 0">'+(esc($('soc').value.trim())||'Marchand de biens')+' · achat '+eur(D.prix)+', '+D.lots.length+(D.lots.length>1?' lots':' lot')+', '+D.duree+' mois</p></div>'+
- '<div class="avis"><div class="l"><span class="k">Lecture automatique</span><span class="v">'+avis[0]+'</span><p>'+avis[1]+'</p></div><div class="r"><span class="k">Solidité</span><span class="score">'+score+'<span>/10</span></span></div></div>'+
- '<div><h3>Les cinq critères</h3>'+C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]][0]+'">'+TAG[c[1]][1]+'</div></div>').join('')+'</div>'+
- '<div><h3>Compte de l\'opération</h3><table class="tbl">'+
-  L('Ventes TTC',eur(R.ventes))+L('TVA collectée',eur(-R.collectee))+li('Loyers encaissés',R.loyers)+L('Recettes hors TVA',eur(R.caHT+R.loyers),'sub')+
-  L('Prix de revient',eur(R.revient),'sub')+L('Marge avant impôt',eur(R.marge),'tot')+
-  (D.impot==='aucun'?'':L('Impôt sur les sociétés',eur(-R.is))+L('Marge nette',eur(R.net),'tot'))+'</table></div>'+
- '<div class="cols2"><div><h3>Financement</h3><table class="tbl">'+L('Besoin à l\'achat et travaux, TTC',eur(R.besoin))+L('Apport',eur(R.apport))+li('Financement complémentaire',R.crowd)+L('Prêt in fine',eur(R.pret),'tot')+L('Trésorerie à mobiliser',eur(R.cash))+'</table><p class="small">Trésorerie : le plus que vous aurez sorti à un moment donné, apport compris.</p></div>'+
- '<div><h3>TVA</h3><table class="tbl">'+L('Collectée sur les ventes',eur(R.collectee))+L('Déductible sur les dépenses',eur(-R.deductible))+L(R.tvaNette>=0?'À reverser':'Crédit de TVA',eur(Math.abs(R.tvaNette)),'tot')+'</table></div></div>'+
- '<div><h3>Lot par lot</h3><div class="scroll"><table class="heat"><tr><th>Lot</th><th>Vente TTC</th><th>€/m²</th><th>Part d\'achat</th><th>TVA collectée</th></tr>'+R.lots.map(l=>'<tr><th style="white-space:normal">'+esc(l.nom)+'<br><span class="small" style="font-weight:400">'+TV[l.tva]+', mois '+l.mois+'</span></th><td>'+eur(l.prix)+'</td><td>'+(l.surface?eur(l.prix/l.surface):'–')+'</td><td>'+eur(l.achat)+'</td><td>'+eur(l.collectee)+'</td></tr>').join('')+'</table></div></div>'+
- '<div><h3>Trois scénarios</h3><div class="sc">'+scHtml(S)+'</div>'+'</div>'+
- '<div class="noprint"><h3>Dans l\'étude complète</h3><div class="crit locked"><div class="lab">Trésorerie et compte détaillé</div><div>Chaque poste, chaque mois, réserve à prévoir et TRI.</div><div><span class="tag lock">Étude complète</span></div></div><div class="crit locked"><div class="lab">Résistance aux imprévus</div><div>Risques classés, grille ventes × travaux, prix d\'achat prudent.</div><div><span class="tag lock">Étude complète</span></div></div><div class="crit locked"><div class="lab">Autres sorties</div><div>Revente en bloc, location, régimes de TVA et structures comparés.</div><div><span class="tag lock">Étude complète</span></div></div><div class="crit locked"><div class="lab">Conditions à réunir</div><div>Ce qu\'il faut obtenir avant de signer et pièces pour la banque.</div><div><span class="tag lock">Étude complète</span></div></div></div>'+
- '<div class="upsell noprint"><strong>Ce verdict dit si l\'opération tient la route. L\'étude complète dit à quelles conditions la signer.</strong><a class="btn navy" href="#offres">Voir l\'étude à 149 €</a></div>'+
-
- '<div class="disc">Simulation indicative établie à partir des hypothèses saisies, avec un prêt in fine à '+nf(D.taux)+' % débloqué '+(D.deblocage==='total'?'en totalité à l\'achat':'par tranches')+'. Elle ne vaut ni offre de prêt, ni conseil fiscal ou juridique. Régime de TVA et droits de mutation à faire valider par votre notaire et votre expert-comptable. INVESTIMMO PRO · investimmopro.fr</div>';
-
-}
-
-// Comparaison : enregistrée sur l'appareil. Le stockage peut être bloqué par le navigateur.
-let saved=[];
-try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s))saved=s.filter(o=>o&&typeof o==='object'&&o.d).slice(0,8)}catch(e){}
-function store(){try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}
-function drawCmp(){
- $('comparer').hidden=!saved.length;
- const c=saved.map(o=>{try{const r=MDB.compute(o.d);return {o,r,pm:MDB.prixMax(o.d),pr:MDB.scenarios(o.d)[0].r}}catch(e){return null}});
- $('cmp').innerHTML='<tr><th>Opération</th><th>Achat</th><th>Prix maximum</th><th>Marge avant impôt</th><th>% du revient</th><th>Scénario prudent</th><th>Durée</th><th></th></tr>'+c.map((x,i)=>x?'<tr><th style="white-space:normal">'+esc(x.o.nom)+'</th><td>'+eur(x.o.d.prix)+'</td><td>'+(x.pm===null?'–':eur(x.pm))+'</td><td class="'+(x.r.marge>=0?'p':'n')+'">'+eur(x.r.marge)+'</td><td>'+pct(x.r.margeRev)+'</td><td class="'+(x.pr.marge>=0?'p':'n')+'">'+eur(x.pr.marge)+'</td><td>'+esc(x.o.d.duree)+' mois</td><td><button class="link" type="button" data-open="'+i+'">Ouvrir</button><button class="link" type="button" data-rm="'+i+'">Retirer</button></td></tr>':'').join('');
-}
-$('keep').addEventListener('click',()=>{
- if(!D)return;
- if(saved.length>=8){$('msg').textContent='8 opérations au maximum : retirez-en une.';return}
- saved.push({nom:$('adr').value.trim()||D.lots[0].nom+' · '+eur(D.prix),d:D});store();drawCmp();$('msg').textContent='Ajoutée au tableau de comparaison, plus bas.';
-});
-$('cmp').addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return;
- if(b.dataset.rm){saved.splice(+b.dataset.rm,1);store();drawCmp()}
- else{press('');fill(saved[+b.dataset.open].d);$('simulateur').scrollIntoView()}
-});
-// Lien partageable : les hypothèses sont dans l'adresse, après le #, donc jamais envoyées au serveur.
-$('share').addEventListener('click',async()=>{
- if(!D)return;
- const u=location.href.split('#')[0]+'#op='+encodeURIComponent(JSON.stringify(D));
- try{await navigator.clipboard.writeText(u);$('msg').textContent='Lien copié. Il contient vos hypothèses.'}
- catch(e){prompt('Copiez ce lien :',u)}
-});
-// Paiement : accord exprès demandé avant (CGV, article 5).
-const oks=[...document.querySelectorAll('.cgv-ok')],msgs=document.querySelectorAll('.consent-msg');
-oks.forEach(c=>c.addEventListener('change',()=>{oks.forEach(o=>o.checked=c.checked);if(c.checked)msgs.forEach(m=>m.textContent='')}));
-document.querySelectorAll('a.pay').forEach(a=>a.addEventListener('click',e=>{
- if(oks.some(c=>c.checked))return;
- e.preventDefault();
- const box=a.closest('.repbar,.offer'),c=box.querySelector('.cgv-ok');
- box.querySelector('.consent-msg').textContent='Cochez la case ci-dessus pour accéder au paiement.';
- c.scrollIntoView({block:'center'});c.focus();
-}));
-$('print').addEventListener('click',()=>print());
-$('presets').addEventListener('click',e=>{const k=e.target.dataset.k;if(k){press(k);fill(P[k][1])}});
+function fill(v){for(const [id] of NUM)$(id).value=Number.isFinite(v[id])?String(v[id]).replace('.',','):'';$('tva').value=['exo','marge','total'].includes(v.tva)?v.tva:'exo';calc()}
+$('form').addEventListener('input',()=>{press('');calc()});
 $('form').addEventListener('submit',e=>e.preventDefault());
-$('form').addEventListener('input',()=>calc());
-$('addlot').addEventListener('click',()=>{const l=rawLots();l.push({nom:'Lot '+(l.length+1),surface:'',prix:'',mois:'',reserve:false,tva:l[l.length-1].tva});drawLots(l);calc();$('lots').lastElementChild.querySelector('[data-l=prix]').focus()});
-$('lots').addEventListener('click',e=>{const i=e.target.dataset.del;if(i!==undefined){const l=rawLots();l.splice(+i,1);drawLots(l);calc()}});
-for(const id of ['adr','soc'])$(id).addEventListener('input',()=>{if(R)bilan(MDB.scenarios(D),MDB.seuilVente(D));wa()});
-
-let v=null;
-if(location.hash.startsWith('#op='))try{v=JSON.parse(decodeURIComponent(location.hash.slice(4)))}catch(e){}
-if(v&&typeof v==='object')fill(v);else{press('appart');fill(P.appart[1])}
-drawCmp();
-}
+$('adr').addEventListener('input',()=>{if(D)verdict();wa()});
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(b){press(b.dataset.k);fill(P[b.dataset.k][1])}});
+$('genbtn').addEventListener('click',()=>{$('bilan').hidden=false;$('bilan').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+$('print').addEventListener('click',()=>print());
+// Paiement : accord exprès demandé avant (CGV, article 5).
+const ok=document.querySelector('.cgv-ok'),msg=document.querySelector('.consent-msg');
+ok.addEventListener('change',()=>{if(ok.checked)msg.textContent=''});
+document.querySelectorAll('a.pay').forEach(a=>a.addEventListener('click',e=>{if(ok.checked)return;e.preventDefault();msg.textContent='Cochez la case ci-dessus pour accéder au paiement.';ok.scrollIntoView({block:'center'});ok.focus()}));
+// Lien reçu : seuls les nombres et choix connus sont repris.
+let lu=null;try{if(location.hash.startsWith('#op=')){const o=JSON.parse(decodeURIComponent(location.hash.slice(4)));if(o&&typeof o==='object'&&Array.isArray(o.lots))lu={...o,portage:o.charges,vente:o.lots.reduce((s,l)=>s+l.prix,0),tva:o.lots[0]?.tva}}}catch(e){}
+if(lu)fill(lu);else{press('appart');fill(P.appart[1])}
 </script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('../sw.js'))}</script>
 </body>
