@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulateur marchand de biens gratuit : marge, TVA, prix maximum | INVESTIMMO PRO</title>
+<meta name="description" content="Simulateur marchand de biens gratuit et sans inscription : marge nette, TVA par lot, prix d'achat maximum, scénarios et bilan d'opération à imprimer.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://investimmopro.fr/simulateur-marchand-de-biens.html">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="INVESTIMMO PRO">
+<meta property="og:url" content="https://investimmopro.fr/simulateur-marchand-de-biens.html">
+<meta property="og:title" content="Simulateur marchand de biens gratuit : marge, TVA, prix maximum">
+<meta property="og:description" content="Simulateur marchand de biens gratuit et sans inscription : marge nette, TVA par lot, prix d'achat maximum, scénarios et bilan d'opération à imprimer.">
+<meta property="og:image" content="https://investimmopro.fr/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://investimmopro.fr/simulateur-marchand-de-biens.html",
+   "name": "Simulateur marchand de biens",
+   "url": "https://investimmopro.fr/simulateur-marchand-de-biens.html",
+   "description": "Simulateur marchand de biens gratuit et sans inscription : marge nette, TVA par lot, prix d'achat maximum, scénarios et bilan d'opération à imprimer.",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Web",
+   "inLanguage": "fr-FR",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   },
+   "publisher": {
+    "@id": "https://investimmopro.fr/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Accueil",
+     "item": "https://investimmopro.fr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Simulateur marchand de biens",
+     "item": "https://investimmopro.fr/simulateur-marchand-de-biens.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Comment calculer la marge d'une opération de marchand de biens ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le simulateur la calcule avant et après impôt sur les sociétés."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quels frais de notaire pour un marchand de biens ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Sans revente dans le délai, les droits normaux deviennent exigibles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "TVA sur la marge, sur le prix total ou exonération ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cela dépend du bien, de son achat et des travaux. Un immeuble achevé depuis plus de 5 ans est en principe exonéré, avec option possible pour la TVA, calculée sur la marge si l'achat n'a pas ouvert droit à déduction. Un immeuble rendu neuf par les travaux relève en principe de la TVA sur le prix total. Faites valider le régime avant de signer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle marge viser ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. Le simulateur calcule le prix d'achat maximum pour la marge que vous fixez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mes données sont-elles envoyées quelque part ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Le calcul se fait dans votre navigateur. Les opérations que vous gardez pour comparaison restent sur votre appareil. Vos chiffres ne sortent que si vous partagez le lien ou nous écrivez."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#F7F4EC;--card:#fff;--ink:#0F1B2D;--soft:#3A4250;--line:#CFC8B6;--gold:#7A5C22;--gold2:#D9C28F;--navy:#0F1B2D;--pos:#1d6b45;--neg:#a3271c;--warn:#7A4B0C}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;max-width:18ch}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin-bottom:12px}
+.lead{color:var(--soft);font-size:clamp(17px,1.6vw,19px);max-width:60ch;margin:16px 0 0}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 16px Inter,sans-serif;padding:14px 22px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;min-height:48px}
+.btn.gold{background:var(--gold2);color:var(--navy)}
+.btn.navy{background:var(--navy);color:#F7F4EC}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+/* nav */
+header.top{position:sticky;top:0;z-index:10;background:rgba(247,244,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);max-width:none}
+.brand{font:600 18px Fraunces,serif;text-decoration:none;display:flex;align-items:center;gap:10px}.brand img{border-radius:8px}.brand,nav .btn{white-space:nowrap}@media(max-width:420px){.brand small{display:none}.brand{font-size:16px;gap:8px}.brand img{width:34px;height:34px}nav .btn{padding:8px 12px;font-size:13px;min-height:36px}header.top .wrap{gap:8px}}@media(max-width:350px){.brand span{display:none}}
+.brand small{display:block;font:500 12px Inter,sans-serif;color:var(--soft)}
+nav a{text-decoration:none;font-weight:500;margin-left:20px;font-size:15px}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+/*m2*/@media(max-width:760px){.brand small{display:none}.brand{font-size:15px;gap:6px}.brand img{width:30px;height:30px}header.top .wrap{gap:6px;padding-top:8px;padding-bottom:8px}.lang{margin-left:0}nav .lang+.btn{margin-left:8px}nav .btn{padding:8px 12px;font-size:13px;min-height:38px}}.mnav{display:none}@media(max-width:760px){.mnav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding:9px max(5vw,16px);border-top:1px solid var(--line);-webkit-overflow-scrolling:touch}.mnav a{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink);flex:0 0 auto}.mnav a strong{font-weight:700}}
+nav .btn{padding:10px 16px;min-height:40px;font-size:14px}
+@media(min-width:761px) and (max-width:1080px){nav a:not(.btn){display:none}.mnav{display:flex;gap:20px;padding:9px max(5vw,16px);border-top:1px solid var(--line)}.mnav a{font-size:15px;font-weight:500;text-decoration:none}}
+nav{display:flex;align-items:center}
+.lang{font:600 14px Inter,sans-serif;min-height:40px;padding:6px 8px;margin-left:20px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+nav .lang+.btn{margin-left:12px}
+@media(max-width:420px){.lang{margin-left:0;min-height:36px;padding:4px 6px;font-size:13px}nav .lang+.btn{margin-left:6px}}
+/* hero */
+.hero{background:var(--navy);color:#F7F4EC}
+.hero .lead{color:#D5DBE5}
+.hero .eyebrow{color:var(--gold2)}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* simulator */
+.grid{display:grid;gap:24px;margin-top:24px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.res{position:sticky;top:84px;align-self:start}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.presets button{font:500 14px Inter,sans-serif;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
+.presets button[aria-pressed=true]{background:var(--navy);color:#F7F4EC;border-color:var(--navy)}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font:600 15px Inter,sans-serif;color:var(--gold);margin-bottom:8px}
+.f{display:grid;grid-template-columns:minmax(0,1fr) 140px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.f label{font-size:15px}
+.f .in{display:flex;align-items:center;gap:6px}
+.f input{width:100%;min-height:44px;font:16px Inter,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);text-align:right}
+.f input[aria-invalid=true]{border:2px solid var(--neg);background:#FDF1EF}
+.f .err{grid-column:1/-1;font-size:13px;color:var(--neg);font-weight:600}
+.f .err:empty{display:none}
+.f span.u{font-size:13px;color:var(--soft);white-space:nowrap}
+#genbtn:disabled{opacity:.55;cursor:not-allowed}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;text-align:left;cursor:pointer}
+.consent input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:var(--gold)}
+.consent a{color:inherit;text-decoration:underline}
+.consent-msg{font-size:13px;font-weight:700;color:var(--neg)}
+.offer.pro .consent-msg{color:#F3B4AA}
+.consent-msg:empty{display:none}
+.repbar .consent,.repbar .consent-msg{flex-basis:100%;max-width:640px}
+.repbar{flex-direction:column;align-items:center}
+.repbar .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.verdict{font:600 clamp(22px,2.6vw,28px)/1.2 Fraunces,Georgia,serif;margin:0 0 4px}
+.sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.col{border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.col.base{border:2px solid var(--gold)}
+.col h3{font:600 14px Inter,sans-serif;margin:0;color:var(--soft)}
+.col .big{font:600 clamp(22px,2.8vw,32px)/1 Fraunces,Georgia,serif;white-space:nowrap}
+.col .hint{font-size:13px;color:var(--soft)}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.bars{display:grid;gap:8px;margin:8px 0 16px}
+.bar{display:grid;grid-template-columns:140px minmax(0,1fr) 84px;gap:10px;align-items:center;font-size:14px}
+.bar .t{height:14px;background:#ebe6d8;border-radius:3px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--navy)}
+.bar .t i.out{background:var(--gold)}
+.bar b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-bottom:16px}
+.kpi div{border-top:2px solid var(--navy);padding-top:6px}
+.kpi strong{display:block;font:600 22px Fraunces,Georgia,serif;white-space:nowrap}
+.kpi span{font-size:13px;color:var(--soft)}
+.small{font-size:13px;color:var(--soft)}
+.gen{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px}
+.gen .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.gen label{font-size:14px;font-weight:500;display:grid;gap:4px}
+.gen input{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+/* report */
+#rapport[hidden]{display:none}
+.btn[hidden],.pp-txt[hidden]{display:none}
+#rapport,#simulateur,#offres,#faq,#pourquoi{scroll-margin-top:80px}
+.rep{background:#fff;border:1px solid var(--line);border-radius:10px;max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px);display:grid;gap:26px}
+.rep .run{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B5320;border-bottom:1px solid var(--navy);padding-bottom:10px}
+.rep h2{font-size:clamp(24px,3vw,32px);margin:0}
+.rep h3{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6B5320;margin-bottom:8px}
+.avis{display:grid;grid-template-columns:minmax(0,1fr) auto;background:var(--navy);color:#F7F4EC;border-radius:6px;overflow:hidden}
+.avis>div{padding:22px 24px}
+.avis .l{display:grid;gap:8px}
+.avis .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.avis .v{font:600 28px/1.15 Fraunces,serif}
+.avis p{margin:0;color:#D5DBE5;font-size:14px}
+.avis .r{border-left:1px solid #3A4A63;display:grid;align-content:center;gap:4px;min-width:190px}
+.avis .score{font:600 52px/1 Fraunces,serif}
+.avis .score span{font-size:22px;color:#B8C2D1}
+@media(max-width:600px){.avis{grid-template-columns:1fr}.avis .r{border-left:0;border-top:1px solid #3A4A63}}
+.crit{display:grid;grid-template-columns:200px minmax(0,1fr) 130px;gap:14px;align-items:start;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+@media(max-width:640px){.crit{grid-template-columns:1fr auto}.crit>div:nth-child(2){grid-column:1/-1;order:3}}
+.crit .lab{font-weight:600}
+.tag{font-size:12px;font-weight:600;text-align:center;padding:4px 6px;border:1px solid;border-radius:3px;white-space:nowrap}
+.ok{color:#1F5A44;border-color:#1F5A44;background:#E4EFE8}
+.wa{color:var(--warn);border-color:var(--warn);background:#F6E8CF}
+.ko{color:var(--neg);border-color:var(--neg);background:#F8E1DD}
+.lock{color:#5A5F68;border-color:#B8B2A2;background:#F1EEE6}
+.crit.locked>div:nth-child(2){filter:blur(5px);user-select:none}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl td{padding:8px 0;border-bottom:1px solid var(--line)}
+.tbl td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl tr.tot td{font-weight:700;border-bottom:2px solid var(--navy)}
+.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.upsell{overflow-wrap:anywhere;background:var(--bg);border:2px solid var(--gold);border-radius:8px;padding:20px;display:grid;gap:12px}
+.upsell ul{margin:0;padding-left:20px}
+.disc{font-size:12px;line-height:1.5;color:#3A4250;border-top:1px solid var(--navy);padding-top:12px}
+.repbar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+/* about/faq */
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:start}
+.social a{font-weight:600;color:var(--gold)}.me{margin-bottom:18px}.me img,.me .ini{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--gold2);display:grid;place-items:center;background:var(--navy);color:var(--gold2);font:600 40px Fraunces,serif}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{font-weight:600;cursor:pointer;font-size:17px;padding:10px 0;min-height:44px}
+details[open]{padding-bottom:14px}
+details p{color:var(--soft);margin:10px 0 0}
+.social{display:flex;gap:12px;flex-wrap:wrap}
+.soc{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid currentColor;color:var(--navy);transition:background .2s,color .2s}
+.soc svg{width:20px;height:20px;fill:currentColor}
+.soc:hover,.soc:focus-visible{background:var(--navy);color:#F7F4EC}
+footer .soc{color:var(--gold2)}
+footer .soc:hover,footer .soc:focus-visible{background:var(--gold2);color:var(--navy)}
+footer{background:var(--navy);color:#D5DBE5;font-size:14px}
+footer a{color:var(--gold2)}
+/* marchand de biens */
+.f select{width:100%;min-height:44px;font:15px Inter,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.f.wide{grid-template-columns:minmax(0,1fr)}
+#bilan,#comparer,#simulateur{scroll-margin-top:110px}
+.lot{border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.lot label{font-size:13px;color:var(--soft);display:grid;gap:3px}
+.lot .full{grid-column:1/-1}
+.lot input,.lot select{width:100%;min-height:44px;font:16px Inter,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.lot input[aria-invalid=true]{border:2px solid var(--neg);background:#FDF1EF}
+.lot .del{grid-column:1/-1;justify-self:end}
+.link{font:600 14px Inter,sans-serif;background:none;border:0;color:var(--gold);text-decoration:underline;cursor:pointer;min-height:44px;padding:4px 8px}
+.max{background:var(--navy);color:#F7F4EC;border-radius:8px;padding:16px 18px;margin:0 0 16px}
+.max span{font-size:14px;color:#D5DBE5}
+.max strong{display:block;font:600 clamp(26px,3vw,34px)/1.2 Fraunces,Georgia,serif;color:var(--gold2)}
+.alerts{display:grid;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.alerts li{font-size:14px;border-left:4px solid var(--warn);background:#F6E8CF;color:#4d2f07;padding:9px 12px;border-radius:4px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.scroll{overflow-x:auto}
+.heat{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.heat th,.heat td{padding:8px 6px;border:1px solid var(--line);text-align:right;white-space:nowrap}
+.heat th{background:var(--bg);font-weight:600}
+.heat th:first-child{text-align:left}
+.heat .p{background:#E4EFE8;color:#1F5A44}.heat .n{background:#F8E1DD;color:var(--neg)}
+.heat .best{outline:2px solid var(--gold);outline-offset:-2px}
+.tbl tr.sub td{font-weight:600;background:var(--bg)}
+.tbl td{overflow-wrap:anywhere}
+.msg{font-size:14px;font-weight:600;color:var(--gold);min-height:21px;margin:0}
+.rep>*{min-width:0}
+.rep .sc{margin:0}
+@media(max-width:520px){.sc{grid-template-columns:1fr}.f{grid-template-columns:minmax(0,1fr) 130px}}
+@media print{
+ @page{size:A4;margin:12mm}
+ html,body{background:#fff}
+ body>*:not(main),main>*:not(#bilan),#bilan .noprint{display:none!important}
+ #bilan{padding:0}
+ .rep{border:0;padding:0;max-width:none;gap:18px}
+ .avis,.tag,.heat td,.heat th,.tbl tr.sub td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .crit,.tbl tr,.heat,.sc,.avis{break-inside:avoid}
+ .rep h3{break-after:avoid}
+ .sc{grid-template-columns:repeat(3,1fr)}
+}
+.lot .err:empty{display:none}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="logo/logo-96.png" alt="Logo INVESTIMMO PRO" width="40" height="40"><span>INVESTIMMO PRO<small>Chiffrez l'avenir avant de signer le présent.</small></span></a>
+  <nav>
+    <a href="/#simulateur">Simulateur locatif</a>
+    <a href="guides.html">Guides</a>
+    <a href="#faq">Questions</a>
+    <a class="btn navy" href="#simulateur">Simuler</a>
+  </nav>
+</div><div class="mnav"><a href="/#simulateur">Simulateur locatif</a><a href="guides.html">Guides</a><a href="#faq">Questions</a></div></header>
+
+<main>
+<section class="band hero" style="padding-top:clamp(32px,4vw,56px);padding-bottom:clamp(32px,4vw,56px)"><div class="wrap">
+  <div class="eyebrow">Marchand de biens · Achat-revente</div>
+  <h1>À quel prix acheter pour garder votre marge&nbsp;?</h1>
+  <p class="lead">Marge nette, TVA lot par lot, prix d'achat maximum et résistance aux imprévus. Gratuit, sans inscription, bilan d'opération à imprimer pour votre banque.</p>
+</div></section>
+
+<section class="band" id="simulateur"><div class="wrap">
+  <h2>Simulez votre opération</h2>
+  <p class="lead" style="margin-top:0">Partez d'un exemple fictif, puis remplacez les chiffres par les vôtres.</p>
+  <div class="grid" style="align-items:start">
+    <section class="panel" aria-label="Hypothèses">
+      <div class="presets" id="presets"></div>
+      <form id="form" autocomplete="off"></form>
+    </section>
+    <section class="panel res" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="small" id="sub"></p>
+      <div class="max" id="max"></div>
+      <div class="kpi" id="kpi"></div>
+      <div class="sc" id="sc"></div>
+      <ul class="alerts" id="alerts"></ul>
+      <div class="acts" id="acts">
+        <a class="btn navy" href="#bilan">Voir le bilan complet</a>
+        <button class="btn ghost" type="button" id="keep">Garder pour comparer</button>
+        <button class="btn ghost" type="button" id="share">Copier le lien</button>
+      </div>
+      <p class="msg" id="msg" role="status"></p>
+    </section>
+  </div>
+</div></section>
+
+<section class="band" id="comparer" style="padding-top:0" hidden><div class="wrap">
+  <h2>Vos opérations comparées</h2>
+  <p class="small">Enregistrées sur cet appareil uniquement.</p>
+  <div class="panel scroll"><table class="heat" id="cmp"></table></div>
+</div></section>
+
+<section class="band" id="bilan" style="padding-top:0"><div class="wrap">
+  <h2 class="noprint">Le bilan d'opération</h2>
+  <div class="panel noprint gen" style="max-width:860px;margin:0 auto 20px">
+    <div class="two">
+      <label>Adresse ou nom de l'opération<input id="adr" maxlength="120" placeholder="ex. 12 rue de la République, Lyon"></label>
+      <label>Votre société (facultatif)<input id="soc" maxlength="80" placeholder="ex. SAS Horizon"></label>
+    </div>
+    <div class="acts"><button class="btn gold" type="button" id="print">Imprimer ou enregistrer en PDF</button><a class="btn ghost" id="wa" href="https://wa.me/33650318532" target="_blank" rel="noopener">En parler sur WhatsApp</a></div>
+  </div>
+  <div class="rep" id="rep"></div>
+</div></section>
+
+<section class="band" id="methode" style="padding-top:0"><div class="wrap" style="max-width:860px">
+  <h2>Ce que le calcul suppose</h2>
+  <ul>
+    <li><strong>Frais de notaire :</strong> droits à 0,715 % avec engagement de revendre, 6,32 % sinon (taux global maximal, parfois plus bas selon le département), plus émoluments au barème, contribution de sécurité immobilière et débours.</li>
+    <li><strong>TVA sur la marge :</strong> (prix de vente − part du prix d'achat) × 20/120. Les travaux ne réduisent pas cette base, mais leur TVA est déduite.</li>
+    <li><strong>Lot exonéré :</strong> aucune TVA à reverser, mais celle des travaux, des frais annexes et des honoraires reste à votre charge.</li>
+    <li><strong>Achat :</strong> considéré sans TVA récupérable. La TVA sur les émoluments du notaire est comptée comme un coût, par prudence.</li>
+    <li><strong>Prêt :</strong> in fine, débloqué en totalité à l'achat. Un déblocage par tranches réduirait les intérêts.</li>
+    <li><strong>Impôt :</strong> impôt sur les sociétés calculé sur cette seule opération, sans rémunération, dividendes ni frais de structure.</li>
+  </ul>
+  <p class="small">Sources : CGI, articles 268 et 1115 ; BOFiP, <a href="https://bofip.impots.gouv.fr/bofip/3290-PGP.html/identifiant=BOI-ENR-DMTOI-10-50-20140429" rel="noopener">BOI-ENR-DMTOI-10-50</a>. Les règles de TVA sont en cours de transfert vers le Code des impositions sur les biens et services : faites confirmer le texte applicable à la date de votre vente.</p>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="wrap" style="max-width:860px">
+  <h2>Questions fréquentes</h2>
+  <details><summary>Comment calculer la marge d'une opération de marchand de biens ?</summary><p>Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le simulateur la calcule avant et après impôt sur les sociétés.</p></details>
+  <details><summary>Quels frais de notaire pour un marchand de biens ?</summary><p>Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Sans revente dans le délai, les droits normaux deviennent exigibles.</p></details>
+  <details><summary>TVA sur la marge, sur le prix total ou exonération ?</summary><p>Cela dépend du bien, de son achat et des travaux. Un immeuble achevé depuis plus de 5 ans est en principe exonéré, avec option possible pour la TVA, calculée sur la marge si l'achat n'a pas ouvert droit à déduction. Un immeuble rendu neuf par les travaux relève en principe de la TVA sur le prix total. Faites valider le régime avant de signer.</p></details>
+  <details><summary>Quelle marge viser ?</summary><p>Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. Le simulateur calcule le prix d'achat maximum pour la marge que vous fixez.</p></details>
+  <details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Le calcul se fait dans votre navigateur. Les opérations que vous gardez pour comparaison restent sur votre appareil. Vos chiffres ne sortent que si vous partagez le lien ou nous écrivez.</p></details>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <p><strong style="color:#F7F4EC">INVESTIMMO PRO</strong> · <em>Chiffrez l'avenir avant de signer le présent.</em><br>
+  <a href="tel:+33650318532">06 50 31 85 32</a> · <a href="mailto:investimmopro@outlook.fr">investimmopro@outlook.fr</a><br><a href="mentions-legales.html">Mentions légales</a> · <a href="cgv.html">Conditions de vente</a></p>
+  <p class="social"><a class="soc" href="https://www.facebook.com/profile.php?id=61596877756540" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a><a class="soc" href="https://www.instagram.com/investimmopro/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/investimmopro/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></p>
+  <p class="small" style="color:#B8C2D1">Simulations indicatives, qui ne valent ni offre de prêt, ni conseil en investissement, juridique ou fiscal. À faire valider par votre notaire, votre expert-comptable et votre banque.</p>
+</div></footer>
+
+<script src="mdb-calc.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const TEL='33650318532',KEY='ip-mdb-comparaison',MAXLOTS=20;
+// Champs : [id, libellé, unité, min, max, entier ?] ou [id, libellé, {valeur: texte}] pour une liste.
+const F=[
+ ['Achat',[
+  ['prix',"Prix d'achat net vendeur",'€',1000,50000000],
+  ['agenceAchat',"Honoraires d'agence à votre charge (TTC)",'€',0,5000000],
+  ['regimeDroits','Droits de mutation',{reduit:'Réduits : engagement de revendre sous 5 ans (0,715 %)',normal:'Droit commun (6,32 %)'}],
+  ['debours','Débours et formalités du notaire','€',0,50000]]],
+ ['Travaux',[
+  ['travaux','Travaux hors taxes','€',0,50000000],
+  ['imprevus','Marge pour imprévus','%',0,100],
+  ['tvaTravaux','TVA sur les travaux',{'10':'10 % (rénovation de logement)','20':'20 % (taux normal)','5.5':'5,5 % (rénovation énergétique)'}],
+  ['nature','Ampleur des travaux',{legere:'Rénovation : le bâtiment reste ancien',lourde:"Lourde : l'immeuble est rendu neuf"}],
+  ['annexes','Architecte, géomètre, diagnostics (HT)','€',0,5000000]]],
+ ['Revente',[
+  ['lots'],
+  ['cle',"Répartir l'achat et les travaux selon",{surface:'la surface des lots',prix:'le prix de vente des lots'}],
+  ['agence','Honoraires de revente (TTC)','%',0,20]]],
+ ['Durée et portage',[
+  ['duree',"Durée, de l'achat à la dernière vente",'mois',1,120,1],
+  ['tf','Taxe foncière','€/an',0,500000],
+  ['charges','Assurance, copropriété, énergie','€/mois',0,100000]]],
+ ['Financement',[
+  ['apport','Apport','€',0,50000000],
+  ['taux','Taux du prêt','%',0,20],
+  ['fraisBanque','Frais de dossier et garantie, en % du prêt','%',0,10]]],
+ ['Objectif',[
+  ['cible','Marge visée avant impôt, en % du prix de revient','%',0,100],
+  ['impot','Impôt sur le bénéfice',{pme:"IS PME : 15 % jusqu'à 42 500 €, puis 25 %",is:'IS : 25 %',aucun:'Ne pas le calculer'}]]]
+];
+const FL=F.flatMap(x=>x[1]).filter(f=>f.length>1),NUM=FL.filter(f=>typeof f[2]==='string'),SEL=FL.filter(f=>typeof f[2]!=='string');
+const TV={exo:'Exonéré de TVA',marge:'TVA sur la marge',total:'TVA sur le prix total'};
+const base={agenceAchat:0,regimeDroits:'reduit',debours:1200,imprevus:10,tvaTravaux:'10',nature:'legere',cle:'surface',agence:5,taux:5,fraisBanque:1.5,cible:15,impot:'pme'};
+const P={
+ appart:['Appartement à rénover',{...base,prix:120000,travaux:32000,annexes:1500,duree:10,tf:900,charges:120,apport:40000,lots:[{nom:'Appartement T3',surface:62,prix:215000,tva:'exo'}]}],
+ immeuble:['Immeuble à découper',{...base,prix:380000,travaux:110000,annexes:14000,duree:18,tf:3200,charges:350,apport:130000,lots:[{nom:'Lot 1 · T2',surface:45,prix:165000,tva:'exo'},{nom:'Lot 2 · T3',surface:64,prix:220000,tva:'exo'},{nom:'Lot 3 · T3',surface:64,prix:225000,tva:'exo'},{nom:'Lot 4 · T2',surface:42,prix:158000,tva:'exo'}]}],
+ terrain:['Maison et terrain à diviser',{...base,prix:290000,travaux:18000,annexes:16000,duree:14,tf:1800,charges:150,apport:90000,cle:'prix',lots:[{nom:'Maison',surface:110,prix:275000,tva:'exo'},{nom:'Terrain à bâtir',surface:500,prix:145000,tva:'total'}]}]
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=(n,o)=>n.toLocaleString('fr-FR',o);
+const eur=n=>(Math.round(n)<0?'−':'')+nf(Math.abs(Math.round(n)))+' €';
+const sgn=n=>(Math.round(n)>0?'+':'')+eur(n);
+const pct=n=>(n<0?'−':'')+nf(Math.abs(n),{minimumFractionDigits:1,maximumFractionDigits:1})+' %';
+const cls=n=>n>=0?'pos':'neg';
+// Accepte la virgule ou le point, ignore les espaces. NaN si vide ou invalide.
+function parse(s){s=String(s).replace(/[\s\u00a0\u202f]/g,'').replace(',','.');return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN}
+const show=n=>String(n).replace('.',',');
+
+const opt=(o,v)=>Object.entries(o).map(([k,t])=>'<option value="'+k+'"'+(k===v?' selected':'')+'>'+esc(t)+'</option>').join('');
+$('form').innerHTML=F.map(([g,fs])=>'<fieldset><legend>'+g+'</legend>'+fs.map(([id,l,u])=>
+ id==='lots'?'<div id="lots"></div><button class="link" type="button" id="addlot">Ajouter un lot</button>'
+ :typeof u==='string'?'<div class="f"><label for="'+id+'">'+l+'</label><div class="in"><input id="'+id+'" type="text" inputmode="decimal" aria-describedby="e-'+id+'"><span class="u">'+u+'</span></div><span class="err" id="e-'+id+'"></span></div>'
+ :'<div class="f wide"><label for="'+id+'">'+l+'</label><select id="'+id+'">'+opt(u)+'</select></div>').join('')+'</fieldset>').join('');
+$('presets').innerHTML=Object.entries(P).map(([k,[n]])=>'<button type="button" data-k="'+k+'" aria-pressed="false">'+n+'</button>').join('');
+
+function drawLots(lots){
+ $('lots').innerHTML=lots.map((l,i)=>'<div class="lot"><label class="full">Lot '+(i+1)+'<input data-l="nom" maxlength="60" value="'+esc(l.nom)+'"></label>'+
+  '<label>Prix de vente TTC (€)<input data-l="prix" inputmode="decimal" value="'+esc(show(l.prix))+'"></label>'+
+  '<label>Surface (m²)<input data-l="surface" inputmode="decimal" value="'+esc(show(l.surface))+'"></label>'+
+  '<label class="full">Régime de TVA<select data-l="tva">'+opt(TV,l.tva)+'</select></label><span class="err full" style="font-size:13px;color:var(--neg);font-weight:600"></span>'+
+  (lots.length>1?'<button class="link del" type="button" data-del="'+i+'">Retirer ce lot</button>':'')+'</div>').join('');
+ $('addlot').hidden=lots.length>=MAXLOTS;
+}
+// Valeurs brutes des lots, telles que saisies.
+const rawLots=()=>[...$('lots').children].map(b=>Object.fromEntries([...b.querySelectorAll('[data-l]')].map(e=>[e.dataset.l,e.value])));
+// Lit et contrôle le formulaire. Renvoie null s'il y a une erreur (affichée sous le champ).
+function read(){
+ let bad=0;const d={};
+ for(const [id,,u,mi,ma,ent] of NUM){
+  const el=$(id),x=parse(el.value);
+  const m=el.value.trim()===''?'Champ à remplir':!isFinite(x)?'Nombre non reconnu':x<mi||x>ma?'Entre '+nf(mi)+' et '+nf(ma)+' '+u:ent&&x%1?'Nombre entier attendu':'';
+  el.setAttribute('aria-invalid',!!m);$('e-'+id).textContent=m;if(m)bad++;d[id]=x;
+ }
+ for(const [id] of SEL)d[id]=$(id).value;
+ d.tvaTravaux=parseFloat(d.tvaTravaux);
+ d.lots=[...$('lots').children].map((b,i)=>{
+  const q=k=>b.querySelector('[data-l='+k+']'),prix=parse(q('prix').value),s=q('surface').value.trim(),surface=s===''?0:parse(s);
+  const eP=!(prix>0&&prix<=5e7),eS=!(surface>=0&&surface<=1e6);
+  q('prix').setAttribute('aria-invalid',eP);q('surface').setAttribute('aria-invalid',eS);
+  b.querySelector('.err').textContent=eP?'Indiquez un prix de vente valide':eS?'Surface non reconnue':'';
+  if(eP||eS)bad++;
+  return {nom:q('nom').value.trim()||'Lot '+(i+1),surface,prix,tva:q('tva').value};
+ });
+ return bad?null:d;
+}
+// Remplit le formulaire. Les valeurs peuvent venir d'un lien : seules les options connues sont acceptées.
+function fill(v){
+ for(const [id] of NUM)$(id).value=v[id]===undefined?'':show(v[id]);
+ for(const [id,,o] of SEL)$(id).value=Object.hasOwn(o,String(v[id]))?String(v[id]):Object.keys(o)[0];
+ const ls=(Array.isArray(v.lots)&&v.lots.length?v.lots:[{}]).slice(0,MAXLOTS);
+ drawLots(ls.map(l=>({nom:String(l?.nom??'').slice(0,60),prix:l?.prix??'',surface:l?.surface||'',tva:Object.hasOwn(TV,l?.tva)?l.tva:'exo'})));
+ calc();
+}
+function press(k){$('presets').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+
+function alertes(d,r){
+ const a=[];
+ if(d.regimeDroits==='reduit'&&d.duree>60)a.push("Durée supérieure à 5 ans : l'engagement de revendre ne serait pas tenu et les droits normaux deviendraient exigibles.");
+ else if(d.regimeDroits==='reduit'&&d.duree>48)a.push("Il reste moins d'un an de sécurité avant la fin de l'engagement de revendre (5 ans).");
+ if(d.nature==='lourde'&&d.lots.some(l=>l.tva!=='total'))a.push("Travaux lourds : si l'immeuble est rendu neuf, la TVA porte en principe sur le prix total. Vérifiez le régime de chaque lot.");
+ if(d.nature==='lourde'&&d.tvaTravaux!==20)a.push("Travaux rendant l'immeuble neuf : la TVA à 20 % s'applique en principe aux travaux.");
+ if(r.lots.some(l=>l.tva==='marge'&&l.prix<=l.achat))a.push("Un lot se revend sous sa part du prix d'achat : la TVA sur la marge y est nulle. Vérifiez la répartition entre les lots.");
+ if(d.cle==='surface'&&!r.parSurface)a.push("Surface manquante sur un lot : la répartition se fait selon le prix de vente.");
+ if(r.perdue>0.02*r.revient)a.push(eur(r.perdue)+' de TVA ne sont pas récupérables sur les lots exonérés. Comparez les régimes dans le bilan.');
+ if(r.apportPct<10)a.push("Apport inférieur à 10 % du besoin : le financement bancaire sera difficile à obtenir.");
+ return a;
+}
+const NOM={prudent:'Prudent',central:'Central',optimiste:'Optimiste'};
+const HINT={prudent:'Ventes −10 %, travaux +15 %, 6 mois de plus',central:'Vos hypothèses',optimiste:'Ventes +5 %, 2 mois de moins'};
+const scHtml=S=>S.map(s=>'<div class="col'+(s.k==='central'?' base':'')+'"><h3>'+NOM[s.k]+'</h3><div class="big '+cls(s.r.net)+'">'+sgn(s.r.net)+'</div><div class="hint">'+(D.impot==='aucun'?'avant impôt':'après impôt')+' · '+HINT[s.k]+'</div></div>').join('');
+let D=null,R=null,PM=null;
+function calc(){
+ D=read();
+ const ok=!!D;
+ for(const id of ['keep','share','print'])$(id).disabled=!ok;
+ $('rep').hidden=$('max').hidden=$('sc').hidden=!ok;
+ $('msg').textContent='';
+ if(!ok){
+  R=null;$('verdict').textContent='Un champ est à corriger';$('verdict').className='verdict';$('sub').textContent='Le résultat revient dès que toutes les valeurs sont valides.';
+  $('kpi').innerHTML=$('alerts').innerHTML='';wa();return;
+ }
+ R=MDB.compute(D);PM=MDB.prixMax(D);
+ const S=MDB.scenarios(D),sv=MDB.seuilVente(D),ecart=PM===null?null:PM-D.prix;
+ const etat=R.marge<0?0:R.margeRev<D.cible?1:2;
+ $('verdict').className='verdict '+(etat===2?'pos':etat===0?'neg':'');
+ $('verdict').textContent=etat===2?'Marge visée atteinte':etat===1?'Rentable, mais sous votre objectif':"L'opération perd de l'argent";
+ $('sub').textContent='Marge avant impôt : '+eur(R.marge)+', soit '+pct(R.margeRev)+' du prix de revient ('+eur(R.revient)+').';
+ $('max').innerHTML=PM===null
+  ?'<span>Prix d\'achat maximum pour '+pct(D.cible)+' de marge</span><strong>Hors d\'atteinte</strong><span>Même avec un achat gratuit, vos hypothèses ne donnent pas cette marge.</span>'
+  :'<span>Prix d\'achat maximum pour '+pct(D.cible)+' de marge</span><strong>'+eur(PM)+'</strong><span>'+(ecart>=0?'Vous avez '+eur(ecart)+' de latitude.':'À négocier : '+eur(-ecart)+' de moins, soit '+pct(-ecart/D.prix*100)+'.')+'</span>';
+ $('kpi').innerHTML=[[eur(R.net),D.impot==='aucun'?'marge (impôt non calculé)':"marge nette d'impôt"],[eur(R.tvaNette),R.tvaNette>=0?'TVA à reverser':'crédit de TVA'],[eur(R.cash),'trésorerie à mobiliser'],[R.roiAn===null?'–':pct(R.roiAn),'rendement annuel de cette trésorerie'],[sv?pct(sv.coussin):'–','baisse des ventes supportable'],[eur(R.coutMois),'coût de chaque mois de retard']].map(([a,b])=>'<div><strong>'+a+'</strong><span>'+b+'</span></div>').join('');
+ $('sc').innerHTML=scHtml(S);
+ $('alerts').innerHTML=alertes(D,R).map(x=>'<li>'+x+'</li>').join('');
+ bilan(S,sv);wa();
+}
+function wa(){
+ const t=R?'Bonjour INVESTIMMO PRO, je souhaite parler de mon opération de marchand de biens'+($('adr').value.trim()?' ('+$('adr').value.trim()+')':'')+' : achat '+eur(D.prix)+', travaux '+eur(D.travaux)+' HT, revente '+eur(R.ventes)+', marge avant impôt '+eur(R.marge)+'.':'Bonjour INVESTIMMO PRO, je souhaite parler de mon opération de marchand de biens.';
+ $('wa').href='https://wa.me/'+TEL+'?text='+encodeURIComponent(t);
+}
+const TAG=[['ko','Insuffisant'],['wa','À surveiller'],['ok','Solide']];
+const grade=(v,a,b)=>v>=a?2:v>=b?1:0;
+function bilan(S,sv){
+ const pr=S[0].r.marge,co=sv?sv.coussin:-1;
+ const C=[
+  ['Marge',grade(R.margeRev,D.cible,D.cible*0.6),pct(R.margeRev)+' du prix de revient, pour '+pct(D.cible)+' visés.'],
+  ['Scénario prudent',pr>=0?2:pr>=-0.03*R.revient?1:0,'Ventes −10 %, travaux +15 %, 6 mois de plus : '+sgn(pr)+' avant impôt.'],
+  ['Coussin sur les ventes',grade(co,10,5),sv?(co>=0?'Les prix de vente peuvent baisser de '+pct(co)+' avant la perte.':'Il faudrait vendre '+pct(-co)+' plus cher pour ne rien perdre.'):'Aucun prix de vente réaliste ne couvre les coûts.'],
+  ['Apport',grade(R.apportPct,20,10),pct(R.apportPct)+' du besoin à financer. Les banques demandent souvent 20 à 30 %.'],
+  ['Durée',D.duree<=18?2:D.duree<=36?1:0,D.duree+' mois. Chaque mois de retard coûte '+eur(R.coutMois)+'.']
+ ];
+ if(R.marge<0)C[0][1]=0;
+ const score=C.reduce((s,c)=>s+c[1],0),ko=C.some(c=>c[1]===0);
+ const avis=R.marge<0?["À écarter en l'état","L'opération perd de l'argent avec vos propres hypothèses."]:score>=8&&!ko?['Opération solide',"Les cinq critères tiennent. Reste à prouver les prix de vente et les devis."]:score>=5?['À renégocier ou à sécuriser','Un ou plusieurs critères sont fragiles. Travaillez le prix, les travaux ou la durée.']:['Opération trop fragile',"Trop de critères sont insuffisants pour s'engager à ce prix."];
+ const L=(a,b,c)=>'<tr'+(c?' class="'+c+'"':'')+'><td>'+a+'</td><td>'+b+'</td></tr>';
+ const li=(a,v)=>v?L(a,eur(v)):'';
+ const G=MDB.regimes(D),best=Math.max(...G.map(g=>g.r.marge)),H=MDB.sensibilite(D);
+ $('rep').innerHTML=
+ '<div class="run"><span>Bilan d\'opération prévisionnel</span><span>'+new Date().toLocaleDateString('fr-FR')+'</span></div>'+
+ '<div><h2>'+esc($('adr').value.trim()||'Opération à préciser')+'</h2><p class="small" style="margin:6px 0 0">'+(esc($('soc').value.trim())||'Marchand de biens')+' · achat '+eur(D.prix)+', '+D.lots.length+(D.lots.length>1?' lots':' lot')+', '+D.duree+' mois</p></div>'+
+ '<div class="avis"><div class="l"><span class="k">Lecture automatique</span><span class="v">'+avis[0]+'</span><p>'+avis[1]+'</p></div><div class="r"><span class="k">Solidité</span><span class="score">'+score+'<span>/10</span></span></div></div>'+
+ '<div><h3>Les cinq critères</h3>'+C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]][0]+'">'+TAG[c[1]][1]+'</div></div>').join('')+'</div>'+
+ '<div><h3>Compte de l\'opération</h3><table class="tbl">'+
+  L('Ventes TTC',eur(R.ventes))+L('TVA collectée',eur(-R.collectee))+L('Recettes hors TVA',eur(R.caHT),'sub')+
+  L('Prix d\'achat',eur(D.prix))+li("Honoraires d'agence à l'achat",D.agenceAchat)+L('Frais de notaire',eur(R.not.total))+
+  li('Travaux HT, imprévus compris',R.travHT)+li('Frais annexes HT',R.annHT)+li('TVA non récupérable',R.perdue)+li('Honoraires de revente HT',R.agHT)+
+  li('Portage (taxe foncière, charges)',R.portage)+li('Intérêts',R.interets)+li('Frais bancaires',R.fraisBq)+
+  L('Prix de revient',eur(R.revient),'sub')+L('Marge avant impôt',eur(R.marge),'tot')+
+  (D.impot==='aucun'?'':L('Impôt sur les sociétés',eur(-R.is))+L('Marge nette',eur(R.net),'tot'))+'</table></div>'+
+ '<div class="cols2"><div><h3>Financement</h3><table class="tbl">'+L('Besoin à l\'achat et travaux, TTC',eur(R.besoin))+L('Apport',eur(R.apport))+L('Prêt in fine',eur(R.pret),'tot')+L('Trésorerie à mobiliser',eur(R.cash))+'</table><p class="small">Trésorerie : apport, intérêts, frais bancaires et portage, payés avant les ventes.</p></div>'+
+ '<div><h3>TVA</h3><table class="tbl">'+L('Collectée sur les ventes',eur(R.collectee))+L('Déductible sur les dépenses',eur(-R.deductible))+L(R.tvaNette>=0?'À reverser':'Crédit de TVA',eur(Math.abs(R.tvaNette)),'tot')+'</table></div></div>'+
+ '<div><h3>Lot par lot</h3><div class="scroll"><table class="heat"><tr><th>Lot</th><th>Vente TTC</th><th>€/m²</th><th>Part d\'achat</th><th>TVA collectée</th></tr>'+R.lots.map(l=>'<tr><th style="white-space:normal">'+esc(l.nom)+'<br><span class="small" style="font-weight:400">'+TV[l.tva]+'</span></th><td>'+eur(l.prix)+'</td><td>'+(l.surface?eur(l.prix/l.surface):'–')+'</td><td>'+eur(l.achat)+'</td><td>'+eur(l.collectee)+'</td></tr>').join('')+'</table></div></div>'+
+ '<div><h3>Trois scénarios</h3><div class="sc">'+scHtml(S)+'</div></div>'+
+ '<div><h3>Marge avant impôt selon les ventes et les travaux</h3><div class="scroll"><table class="heat"><tr><th>Travaux</th>'+MDB.SV.map(v=>'<th>Ventes '+(v>0?'+':v<0?'−':'')+Math.abs(v)+' %</th>').join('')+'</tr>'+H.map(h=>'<tr><th>+'+h.travaux+' %</th>'+h.cells.map(c=>'<td class="'+(c.marge>=0?'p':'n')+'">'+eur(c.marge)+'</td>').join('')+'</tr>').join('')+'</table></div></div>'+
+ '<div><h3>Si tous les lots changeaient de régime de TVA</h3><div class="scroll"><table class="heat"><tr><th>Régime</th><th>TVA nette</th><th>TVA perdue</th><th>Marge avant impôt</th></tr>'+G.map(g=>'<tr><th>'+TV[g.tva]+'</th><td>'+eur(g.r.tvaNette)+'</td><td>'+eur(g.r.perdue)+'</td><td class="'+(g.r.marge>=0?'p':'n')+(g.r.marge===best?' best':'')+'">'+eur(g.r.marge)+'</td></tr>').join('')+'</table></div><p class="small">Le régime dépend du bien, de l\'achat et des travaux. Seul un immeuble achevé depuis plus de 5 ans laisse le choix : exonération, ou TVA sur option.</p></div>'+
+ '<div class="disc">Simulation indicative établie à partir des hypothèses saisies, avec un prêt in fine à '+nf(D.taux)+' % débloqué en totalité à l\'achat. Elle ne vaut ni offre de prêt, ni conseil fiscal ou juridique. Régime de TVA et droits de mutation à faire valider par votre notaire et votre expert-comptable. INVESTIMMO PRO · investimmopro.fr</div>';
+}
+
+// Comparaison : enregistrée sur l'appareil. Le stockage peut être bloqué par le navigateur.
+let saved=[];
+try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s))saved=s.filter(o=>o&&typeof o==='object'&&o.d).slice(0,8)}catch(e){}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}
+function drawCmp(){
+ $('comparer').hidden=!saved.length;
+ const c=saved.map(o=>{try{const r=MDB.compute(o.d);return {o,r,pm:MDB.prixMax(o.d),pr:MDB.scenarios(o.d)[0].r}}catch(e){return null}});
+ $('cmp').innerHTML='<tr><th>Opération</th><th>Achat</th><th>Prix maximum</th><th>Marge avant impôt</th><th>% du revient</th><th>Scénario prudent</th><th>Durée</th><th></th></tr>'+c.map((x,i)=>x?'<tr><th style="white-space:normal">'+esc(x.o.nom)+'</th><td>'+eur(x.o.d.prix)+'</td><td>'+(x.pm===null?'–':eur(x.pm))+'</td><td class="'+(x.r.marge>=0?'p':'n')+'">'+eur(x.r.marge)+'</td><td>'+pct(x.r.margeRev)+'</td><td class="'+(x.pr.marge>=0?'p':'n')+'">'+eur(x.pr.marge)+'</td><td>'+esc(x.o.d.duree)+' mois</td><td><button class="link" type="button" data-open="'+i+'">Ouvrir</button><button class="link" type="button" data-rm="'+i+'">Retirer</button></td></tr>':'').join('');
+}
+$('keep').addEventListener('click',()=>{
+ if(!D)return;
+ if(saved.length>=8){$('msg').textContent='8 opérations au maximum : retirez-en une.';return}
+ saved.push({nom:$('adr').value.trim()||D.lots[0].nom+' · '+eur(D.prix),d:D});store();drawCmp();$('msg').textContent='Ajoutée au tableau de comparaison, plus bas.';
+});
+$('cmp').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.rm){saved.splice(+b.dataset.rm,1);store();drawCmp()}
+ else{press('');fill(saved[+b.dataset.open].d);$('simulateur').scrollIntoView()}
+});
+// Lien partageable : les hypothèses sont dans l'adresse, après le #, donc jamais envoyées au serveur.
+$('share').addEventListener('click',async()=>{
+ if(!D)return;
+ const u=location.href.split('#')[0]+'#op='+encodeURIComponent(JSON.stringify(D));
+ try{await navigator.clipboard.writeText(u);$('msg').textContent='Lien copié. Il contient vos hypothèses.'}
+ catch(e){prompt('Copiez ce lien :',u)}
+});
+$('print').addEventListener('click',()=>print());
+$('presets').addEventListener('click',e=>{const k=e.target.dataset.k;if(k){press(k);fill(P[k][1])}});
+$('form').addEventListener('submit',e=>e.preventDefault());
+$('form').addEventListener('input',()=>calc());
+$('addlot').addEventListener('click',()=>{const l=rawLots();l.push({nom:'Lot '+(l.length+1),surface:'',prix:'',tva:l[l.length-1].tva});drawLots(l);calc();$('lots').lastElementChild.querySelector('[data-l=prix]').focus()});
+$('lots').addEventListener('click',e=>{const i=e.target.dataset.del;if(i!==undefined){const l=rawLots();l.splice(+i,1);drawLots(l);calc()}});
+for(const id of ['adr','soc'])$(id).addEventListener('input',()=>{if(R)bilan(MDB.scenarios(D),MDB.seuilVente(D));wa()});
+
+let v=null;
+if(location.hash.startsWith('#op='))try{v=JSON.parse(decodeURIComponent(location.hash.slice(4)))}catch(e){}
+if(v&&typeof v==='object')fill(v);else{press('appart');fill(P.appart[1])}
+drawCmp();
+}
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))}</script>
+</body>
+</html>
