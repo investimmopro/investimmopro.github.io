@@ -74,7 +74,7 @@
      "name": "Quels frais de notaire pour un marchand de biens ?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Sans revente dans le délai, les droits normaux deviennent exigibles."
+      "text": "Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Le délai tombe à 2 ans pour une vente par lots ouvrant un droit de préemption aux locataires. Sans revente dans le délai, les droits normaux deviennent exigibles, avec des intérêts de retard."
      }
     },
     {
@@ -132,7 +132,7 @@ nav a{text-decoration:none;font-weight:500;margin-left:20px;font-size:15px}
 @media(max-width:760px){nav a:not(.btn){display:none}}
 /*m2*/@media(max-width:760px){.brand small{display:none}.brand{font-size:15px;gap:6px}.brand img{width:30px;height:30px}header.top .wrap{gap:6px;padding-top:8px;padding-bottom:8px}.lang{margin-left:0}nav .lang+.btn{margin-left:8px}nav .btn{padding:8px 12px;font-size:13px;min-height:38px}}.mnav{display:none}@media(max-width:760px){.mnav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding:9px max(5vw,16px);border-top:1px solid var(--line);-webkit-overflow-scrolling:touch}.mnav a{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink);flex:0 0 auto}.mnav a strong{font-weight:700}}
 nav .btn{padding:10px 16px;min-height:40px;font-size:14px}
-@media(min-width:761px) and (max-width:1080px){nav a:not(.btn){display:none}.mnav{display:flex;gap:20px;padding:9px max(5vw,16px);border-top:1px solid var(--line)}.mnav a{font-size:15px;font-weight:500;text-decoration:none}}
+@media(min-width:761px) and (max-width:1260px){nav a:not(.btn){display:none}.mnav{display:flex;gap:20px;padding:9px max(5vw,16px);border-top:1px solid var(--line)}.mnav a{font-size:15px;font-weight:500;text-decoration:none}}
 nav{display:flex;align-items:center}
 .lang{font:600 14px Inter,sans-serif;min-height:40px;padding:6px 8px;margin-left:20px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
 nav .lang+.btn{margin-left:12px}
@@ -352,10 +352,10 @@ footer a{color:var(--gold2)}
 <section class="band" id="methode" style="padding-top:0"><div class="wrap" style="max-width:860px">
   <h2>Ce que le calcul suppose</h2>
   <ul>
-    <li><strong>Frais de notaire :</strong> droits à 0,715 % avec engagement de revendre, 6,32 % sinon (taux global maximal, parfois plus bas selon le département), plus émoluments au barème, contribution de sécurité immobilière et débours.</li>
+    <li><strong>Frais de notaire :</strong> droits à 0,715 % avec engagement de revendre, sinon 6,32 % ou 5,81 % selon le département, plus émoluments au barème, contribution de sécurité immobilière et débours.</li>
     <li><strong>TVA sur la marge :</strong> (prix de vente − part du prix d'achat) × 20/120. Les travaux ne réduisent pas cette base, mais leur TVA est déduite.</li>
-    <li><strong>Lot exonéré :</strong> aucune TVA à reverser, mais celle des travaux, des frais annexes et des honoraires reste à votre charge.</li>
-    <li><strong>Achat :</strong> considéré sans TVA récupérable. La TVA sur les émoluments du notaire est comptée comme un coût, par prudence.</li>
+    <li><strong>Lot exonéré :</strong> aucune TVA à reverser, mais celle des travaux, du notaire, des frais annexes et des honoraires reste à votre charge.</li>
+    <li><strong>Achat :</strong> considéré sans TVA récupérable. La TVA sur les émoluments du notaire est récupérée pour les lots soumis à la TVA.</li>
     <li><strong>Prêt :</strong> in fine, débloqué en totalité à l'achat. Un déblocage par tranches réduirait les intérêts.</li>
     <li><strong>Impôt :</strong> impôt sur les sociétés calculé sur cette seule opération, sans rémunération, dividendes ni frais de structure.</li>
   </ul>
@@ -365,7 +365,7 @@ footer a{color:var(--gold2)}
 <section class="band" id="faq" style="padding-top:0"><div class="wrap" style="max-width:860px">
   <h2>Questions fréquentes</h2>
   <details><summary>Comment calculer la marge d'une opération de marchand de biens ?</summary><p>Marge = prix de vente hors TVA, moins le prix de revient : achat, frais de notaire, travaux, TVA non récupérable, honoraires de revente, portage et financement. Le simulateur la calcule avant et après impôt sur les sociétés.</p></details>
-  <details><summary>Quels frais de notaire pour un marchand de biens ?</summary><p>Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Sans revente dans le délai, les droits normaux deviennent exigibles.</p></details>
+  <details><summary>Quels frais de notaire pour un marchand de biens ?</summary><p>Avec l'engagement de revendre dans les 5 ans (article 1115 du CGI, acheteur assujetti à la TVA), les droits de mutation tombent à 0,715 %. S'y ajoutent les émoluments du notaire, la contribution de sécurité immobilière et les débours. Le délai tombe à 2 ans pour une vente par lots ouvrant un droit de préemption aux locataires. Sans revente dans le délai, les droits normaux deviennent exigibles, avec des intérêts de retard.</p></details>
   <details><summary>TVA sur la marge, sur le prix total ou exonération ?</summary><p>Cela dépend du bien, de son achat et des travaux. Un immeuble achevé depuis plus de 5 ans est en principe exonéré, avec option possible pour la TVA, calculée sur la marge si l'achat n'a pas ouvert droit à déduction. Un immeuble rendu neuf par les travaux relève en principe de la TVA sur le prix total. Faites valider le régime avant de signer.</p></details>
   <details><summary>Quelle marge viser ?</summary><p>Les professionnels citent souvent 15 à 20 % du prix de revient, avant impôt. C'est un repère d'usage, pas une règle : une opération longue ou risquée demande davantage. Le simulateur calcule le prix d'achat maximum pour la marge que vous fixez.</p></details>
   <details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Le calcul se fait dans votre navigateur. Les opérations que vous gardez pour comparaison restent sur votre appareil. Vos chiffres ne sortent que si vous partagez le lien ou nous écrivez.</p></details>
@@ -389,7 +389,8 @@ const F=[
  ['Achat',[
   ['prix',"Prix d'achat net vendeur",'€',1000,50000000],
   ['agenceAchat',"Honoraires d'agence à votre charge (TTC)",'€',0,5000000],
-  ['regimeDroits','Droits de mutation',{reduit:'Réduits : engagement de revendre sous 5 ans (0,715 %)',normal:'Droit commun (6,32 %)'}],
+  ['regimeDroits','Droits de mutation',{reduit:'Réduits, engagement de revendre (0,715 %)',normal:'Droit commun (6,32 %)',ancien:'Droit commun sans hausse locale (5,81 %)'}],
+  ['vendeur','Acheté à',{particulier:'Un particulier',tva:'Un professionnel, avec TVA'}],
   ['debours','Débours et formalités du notaire','€',0,50000]]],
  ['Travaux',[
   ['travaux','Travaux hors taxes','€',0,50000000],
@@ -399,6 +400,7 @@ const F=[
   ['annexes','Architecte, géomètre, diagnostics (HT)','€',0,5000000]]],
  ['Revente',[
   ['lots'],
+  ['occupe','Vente par lots avec locataires en place',{non:'Non',oui:'Oui : ils ont un droit de préemption'}],
   ['cle',"Répartir l'achat et les travaux selon",{surface:'la surface des lots',prix:'le prix de vente des lots'}],
   ['agence','Honoraires de revente (TTC)','%',0,20]]],
  ['Durée et portage',[
@@ -408,14 +410,14 @@ const F=[
  ['Financement',[
   ['apport','Apport','€',0,50000000],
   ['taux','Taux du prêt','%',0,20],
-  ['fraisBanque','Frais de dossier et garantie, en % du prêt','%',0,10]]],
+  ['fraisBanque','Dossier, garantie et commission d\'engagement, en % du prêt','%',0,10]]],
  ['Objectif',[
   ['cible','Marge visée avant impôt, en % du prix de revient','%',0,100],
   ['impot','Impôt sur le bénéfice',{pme:"IS PME : 15 % jusqu'à 42 500 €, puis 25 %",is:'IS : 25 %',aucun:'Ne pas le calculer'}]]]
 ];
 const FL=F.flatMap(x=>x[1]).filter(f=>f.length>1),NUM=FL.filter(f=>typeof f[2]==='string'),SEL=FL.filter(f=>typeof f[2]!=='string');
 const TV={exo:'Exonéré de TVA',marge:'TVA sur la marge',total:'TVA sur le prix total'};
-const base={agenceAchat:0,regimeDroits:'reduit',debours:1200,imprevus:10,tvaTravaux:'10',nature:'legere',cle:'surface',agence:5,taux:5,fraisBanque:1.5,cible:15,impot:'pme'};
+const base={agenceAchat:0,regimeDroits:'reduit',debours:1200,imprevus:10,tvaTravaux:'10',nature:'legere',cle:'surface',agence:5,taux:5.5,fraisBanque:2,vendeur:'particulier',occupe:'non',cible:15,impot:'pme'};
 const P={
  appart:['Appartement à rénover',{...base,prix:120000,travaux:32000,annexes:1500,duree:10,tf:900,charges:120,apport:40000,lots:[{nom:'Appartement T3',surface:62,prix:215000,tva:'exo'}]}],
  immeuble:['Immeuble à découper',{...base,prix:380000,travaux:110000,annexes:14000,duree:18,tf:3200,charges:350,apport:130000,lots:[{nom:'Lot 1 · T2',surface:45,prix:165000,tva:'exo'},{nom:'Lot 2 · T3',surface:64,prix:220000,tva:'exo'},{nom:'Lot 3 · T3',surface:64,prix:225000,tva:'exo'},{nom:'Lot 4 · T2',surface:42,prix:158000,tva:'exo'}]}],
@@ -480,8 +482,10 @@ function press(k){$('presets').querySelectorAll('button').forEach(b=>b.setAttrib
 
 function alertes(d,r){
  const a=[];
- if(d.regimeDroits==='reduit'&&d.duree>60)a.push("Durée supérieure à 5 ans : l'engagement de revendre ne serait pas tenu et les droits normaux deviendraient exigibles.");
- else if(d.regimeDroits==='reduit'&&d.duree>48)a.push("Il reste moins d'un an de sécurité avant la fin de l'engagement de revendre (5 ans).");
+ const lim=d.occupe==='oui'&&d.lots.length>1?24:60;
+ if(d.regimeDroits==='reduit'&&d.duree>lim)a.push('Durée supérieure à '+lim/12+" ans : l'engagement de revendre ne serait pas tenu. Rappel de droits d'environ "+eur(MDB.rappel(d))+', plus les intérêts de retard. Il n\'est pas compté dans la marge.');
+ else if(d.regimeDroits==='reduit'&&d.duree+6>lim)a.push("Un retard de 6 mois ferait dépasser le délai de l'engagement de revendre ("+lim/12+' ans).');
+ if(d.vendeur==='tva'&&d.lots.some(l=>l.tva==='marge'))a.push("Achat avec TVA déductible : la TVA sur la marge ne s'applique en principe pas. Saisissez le prix d'achat hors taxes si vous récupérez cette TVA, et vérifiez le régime des lots.");
  if(d.nature==='lourde'&&d.lots.some(l=>l.tva!=='total'))a.push("Travaux lourds : si l'immeuble est rendu neuf, la TVA porte en principe sur le prix total. Vérifiez le régime de chaque lot.");
  if(d.nature==='lourde'&&d.tvaTravaux!==20)a.push("Travaux rendant l'immeuble neuf : la TVA à 20 % s'applique en principe aux travaux.");
  if(r.lots.some(l=>l.tva==='marge'&&l.prix<=l.achat))a.push("Un lot se revend sous sa part du prix d'achat : la TVA sur la marge y est nulle. Vérifiez la répartition entre les lots.");
@@ -525,7 +529,7 @@ function wa(){
 const TAG=[['ko','Insuffisant'],['wa','À surveiller'],['ok','Solide']];
 const grade=(v,a,b)=>v>=a?2:v>=b?1:0;
 function bilan(S,sv){
- const pr=S[0].r.marge,co=sv?sv.coussin:-1;
+ const PP=MDB.prixPrudent(D),pr=S[0].r.marge,co=sv?sv.coussin:-1;
  const C=[
   ['Marge',grade(R.margeRev,D.cible,D.cible*0.6),pct(R.margeRev)+' du prix de revient, pour '+pct(D.cible)+' visés.'],
   ['Scénario prudent',pr>=0?2:pr>=-0.03*R.revient?1:0,'Ventes −10 %, travaux +15 %, 6 mois de plus : '+sgn(pr)+' avant impôt.'],
@@ -546,7 +550,7 @@ function bilan(S,sv){
  '<div><h3>Les cinq critères</h3>'+C.map(c=>'<div class="crit"><div class="lab">'+c[0]+'</div><div>'+c[2]+'</div><div class="tag '+TAG[c[1]][0]+'">'+TAG[c[1]][1]+'</div></div>').join('')+'</div>'+
  '<div><h3>Compte de l\'opération</h3><table class="tbl">'+
   L('Ventes TTC',eur(R.ventes))+L('TVA collectée',eur(-R.collectee))+L('Recettes hors TVA',eur(R.caHT),'sub')+
-  L('Prix d\'achat',eur(D.prix))+li("Honoraires d'agence à l'achat",D.agenceAchat)+L('Frais de notaire',eur(R.not.total))+
+  L('Prix d\'achat',eur(D.prix))+li("Honoraires d'agence à l'achat",D.agenceAchat)+L('Frais de notaire HT',eur(R.not.total-R.not.tva))+
   li('Travaux HT, imprévus compris',R.travHT)+li('Frais annexes HT',R.annHT)+li('TVA non récupérable',R.perdue)+li('Honoraires de revente HT',R.agHT)+
   li('Portage (taxe foncière, charges)',R.portage)+li('Intérêts',R.interets)+li('Frais bancaires',R.fraisBq)+
   L('Prix de revient',eur(R.revient),'sub')+L('Marge avant impôt',eur(R.marge),'tot')+
@@ -554,7 +558,7 @@ function bilan(S,sv){
  '<div class="cols2"><div><h3>Financement</h3><table class="tbl">'+L('Besoin à l\'achat et travaux, TTC',eur(R.besoin))+L('Apport',eur(R.apport))+L('Prêt in fine',eur(R.pret),'tot')+L('Trésorerie à mobiliser',eur(R.cash))+'</table><p class="small">Trésorerie : apport, intérêts, frais bancaires et portage, payés avant les ventes.</p></div>'+
  '<div><h3>TVA</h3><table class="tbl">'+L('Collectée sur les ventes',eur(R.collectee))+L('Déductible sur les dépenses',eur(-R.deductible))+L(R.tvaNette>=0?'À reverser':'Crédit de TVA',eur(Math.abs(R.tvaNette)),'tot')+'</table></div></div>'+
  '<div><h3>Lot par lot</h3><div class="scroll"><table class="heat"><tr><th>Lot</th><th>Vente TTC</th><th>€/m²</th><th>Part d\'achat</th><th>TVA collectée</th></tr>'+R.lots.map(l=>'<tr><th style="white-space:normal">'+esc(l.nom)+'<br><span class="small" style="font-weight:400">'+TV[l.tva]+'</span></th><td>'+eur(l.prix)+'</td><td>'+(l.surface?eur(l.prix/l.surface):'–')+'</td><td>'+eur(l.achat)+'</td><td>'+eur(l.collectee)+'</td></tr>').join('')+'</table></div></div>'+
- '<div><h3>Trois scénarios</h3><div class="sc">'+scHtml(S)+'</div></div>'+
+ '<div><h3>Trois scénarios</h3><div class="sc">'+scHtml(S)+'</div><p class="small">'+(PP===null?'Dans le scénario prudent, aucun prix d\'achat ne donne '+pct(D.cible)+' de marge.':'Pour garder '+pct(D.cible)+' de marge même dans le scénario prudent, ne dépassez pas <strong>'+eur(PP)+'</strong> à l\'achat.')+'</p></div>'+
  '<div><h3>Marge avant impôt selon les ventes et les travaux</h3><div class="scroll"><table class="heat"><tr><th>Travaux</th>'+MDB.SV.map(v=>'<th>Ventes '+(v>0?'+':v<0?'−':'')+Math.abs(v)+' %</th>').join('')+'</tr>'+H.map(h=>'<tr><th>+'+h.travaux+' %</th>'+h.cells.map(c=>'<td class="'+(c.marge>=0?'p':'n')+'">'+eur(c.marge)+'</td>').join('')+'</tr>').join('')+'</table></div></div>'+
  '<div><h3>Si tous les lots changeaient de régime de TVA</h3><div class="scroll"><table class="heat"><tr><th>Régime</th><th>TVA nette</th><th>TVA perdue</th><th>Marge avant impôt</th></tr>'+G.map(g=>'<tr><th>'+TV[g.tva]+'</th><td>'+eur(g.r.tvaNette)+'</td><td>'+eur(g.r.perdue)+'</td><td class="'+(g.r.marge>=0?'p':'n')+(g.r.marge===best?' best':'')+'">'+eur(g.r.marge)+'</td></tr>').join('')+'</table></div><p class="small">Le régime dépend du bien, de l\'achat et des travaux. Seul un immeuble achevé depuis plus de 5 ans laisse le choix : exonération, ou TVA sur option.</p></div>'+
  '<div class="disc">Simulation indicative établie à partir des hypothèses saisies, avec un prêt in fine à '+nf(D.taux)+' % débloqué en totalité à l\'achat. Elle ne vaut ni offre de prêt, ni conseil fiscal ou juridique. Régime de TVA et droits de mutation à faire valider par votre notaire et votre expert-comptable. INVESTIMMO PRO · investimmopro.fr</div>';

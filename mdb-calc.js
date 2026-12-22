@@ -3,7 +3,8 @@
 (function(root){
 'use strict';
 const TVA=20;                       // taux normal, appliqué aux ventes, honoraires et frais annexes
-const DMTO={reduit:0.715,normal:6.32}; // droits de mutation : engagement de revendre (CGI 1115) / taux global maximal
+// Droits de mutation : engagement de revendre (CGI 1115), droit commun majoré (la plupart des départements) ou non.
+const DMTO={reduit:0.715,normal:6.32,ancien:5.81};
 const CSI=0.10;                     // contribution de sécurité immobilière
 const IS={taux:25,reduit:15,plafond:42500};
 // Émoluments de vente du notaire, barème par tranches (HT).
@@ -14,9 +15,9 @@ function emoluments(prix){
  return s;
 }
 function fraisNotaire(prix,regime,debours){
- if(!(prix>0))return {droits:0,csi:0,emol:0,debours:0,total:0};
- const droits=prix*DMTO[regime]/100,csi=Math.max(15,prix*CSI/100),emol=emoluments(prix)*(1+TVA/100);
- return {droits,csi,emol,debours,total:droits+csi+emol+debours};
+ if(!(prix>0))return {droits:0,csi:0,emol:0,tva:0,debours:0,total:0};
+ const droits=prix*DMTO[regime]/100,csi=Math.max(15,prix*CSI/100),emol=emoluments(prix),tva=emol*TVA/100;
+ return {droits,csi,emol,tva,debours,total:droits+csi+emol+tva+debours}; // émoluments HT, total TTC
 }
 function impot(benef,mode){
  if(mode==='aucun'||benef<=0)return 0;
@@ -40,17 +41,17 @@ function compute(d){
   const achat=d.prix*cles[i],marge=l.prix-achat;
   const col=l.tva==='total'?l.prix*TVA/(100+TVA):l.tva==='marge'?Math.max(0,marge)*TVA/(100+TVA):0;
   const agTTC=l.prix*d.agence/100,aHT=agTTC/(1+TVA/100),aTVA=agTTC-aHT;
-  const amont=(travTVA+annTVA)*cles[i]+aTVA,ded=l.tva==='exo'?0:amont;
+  const amont=(travTVA+annTVA+not.tva)*cles[i]+aTVA,ded=l.tva==='exo'?0:amont;
   collectee+=col;deductible+=ded;ventes+=l.prix;agHT+=aHT;agTVA+=aTVA;
   return {nom:l.nom,surface:l.surface,prix:l.prix,tva:l.tva,part:cles[i],achat,collectee:col,deductible:ded,perdue:amont-ded};
  });
- const perdue=travTVA+annTVA+agTVA-deductible;
+ const perdue=travTVA+annTVA+not.tva+agTVA-deductible;
  // Financement : prêt in fine, débloqué en totalité dès l'achat (hypothèse prudente), intérêts payés chaque mois.
  const besoin=d.prix+d.agenceAchat+not.total+travHT+travTVA+annHT+annTVA;
  const apport=Math.min(d.apport,besoin),pret=besoin-apport;
  const interets=pret*d.taux/100*d.duree/12,fraisBq=pret*d.fraisBanque/100;
  const portage=d.tf*d.duree/12+d.charges*d.duree;
- const achat=d.prix+d.agenceAchat+not.total;
+ const achat=d.prix+d.agenceAchat+not.total-not.tva;
  const revient=achat+travHT+annHT+perdue+agHT+portage+interets+fraisBq;
  const caHT=ventes-collectee;
  const marge=caHT-revient,is=impot(marge,d.impot),net=marge-is;
@@ -94,9 +95,12 @@ const SCENARIOS=[
 ];
 const stress=(d,s)=>avec(ventesX(d,1+s.vente/100),{travaux:d.travaux*(1+s.travaux/100),duree:Math.max(1,d.duree+s.mois)});
 const scenarios=d=>SCENARIOS.map(s=>Object.assign({},s,{r:compute(stress(d,s))}));
+const prixPrudent=d=>prixMax(stress(d,SCENARIOS[0]));
+// Supplément de droits dû si l'engagement de revendre n'est pas tenu, hors intérêts de retard.
+const rappel=d=>d.prix*(DMTO.normal-DMTO.reduit)/100;
 const regimes=d=>['exo','marge','total'].map(tva=>({tva,r:compute(avec(d,{lots:d.lots.map(l=>Object.assign({},l,{tva}))}))}));
 const SV=[-15,-10,-5,0,5],ST=[0,10,20,30];
 const sensibilite=d=>ST.map(t=>({travaux:t,cells:SV.map(v=>({vente:v,marge:compute(stress(d,{vente:v,travaux:t,mois:0})).marge}))}));
-root.MDB={TVA,DMTO,IS,SV,emoluments,fraisNotaire,impot,compute,prixMax,seuilVente,scenarios,regimes,sensibilite};
+root.MDB={TVA,DMTO,IS,SV,emoluments,fraisNotaire,impot,compute,prixMax,prixPrudent,rappel,seuilVente,scenarios,regimes,sensibilite};
 if(typeof module!=='undefined')module.exports=root.MDB;
 })(typeof window!=='undefined'?window:globalThis);
