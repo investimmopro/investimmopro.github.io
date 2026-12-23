@@ -4,7 +4,7 @@ en:{
  'cgv.title':`Terms and conditions of sale · INVESTIMMO PRO`,
  'cgv.desc':`Terms and conditions of sale for INVESTIMMO PRO rental investment, property development and property trading studies.`,
  'cgv.body':`<h1>Terms and conditions of sale</h1>
-<p>In force as of 22 December 2026.</p>
+<p>In force as of 23 December 2026.</p>
 <h2>1. Service provider</h2>
 <p>INVESTIMMO PRO (sole proprietorship), Saint-Étienne (Loire, France). SIREN 830 612 180. Telephone: +33 6 50 31 85 32 · Email: investimmopro@outlook.fr. Full identity of the operator: see the <a href="mentions-legales.html">legal notice</a>.</p>
 <h2>2. Service</h2>
@@ -50,7 +50,7 @@ es:{
  'cgv.title':`Condiciones generales de venta · INVESTIMMO PRO`,
  'cgv.desc':`Condiciones generales de venta de los estudios de inversión en alquiler, de promoción inmobiliaria y de compraventa de INVESTIMMO PRO.`,
  'cgv.body':`<h1>Condiciones generales de venta</h1>
-<p>Vigentes desde el 22 de diciembre de 2026.</p>
+<p>Vigentes desde el 23 de diciembre de 2026.</p>
 <h2>1. Prestador</h2>
 <p>INVESTIMMO PRO (empresa individual), Saint-Étienne (Loira, Francia). SIREN 830 612 180. Teléfono: +33 6 50 31 85 32 · Correo electrónico: investimmopro@outlook.fr. Identidad completa del titular: véase el <a href="mentions-legales.html">aviso legal</a>.</p>
 <h2>2. Prestación</h2>
@@ -96,7 +96,7 @@ de:{
  'cgv.title':`Allgemeine Verkaufsbedingungen · INVESTIMMO PRO`,
  'cgv.desc':`Allgemeine Verkaufsbedingungen für die Studien zu Mietimmobilien, Bauträgerprojekten und Immobilienhandel von INVESTIMMO PRO.`,
  'cgv.body':`<h1>Allgemeine Verkaufsbedingungen</h1>
-<p>Gültig ab 22. Dezember 2026.</p>
+<p>Gültig ab 23. Dezember 2026.</p>
 <h2>1. Anbieter</h2>
 <p>INVESTIMMO PRO (Einzelunternehmen), Saint-Étienne (Loire, Frankreich). SIREN 830 612 180. Telefon: +33 6 50 31 85 32 · E-Mail: investimmopro@outlook.fr. Vollständige Angaben zum Betreiber: siehe <a href="mentions-legales.html">Impressum</a>.</p>
 <h2>2. Leistung</h2>
@@ -142,7 +142,7 @@ it:{
  'cgv.title':`Condizioni generali di vendita · INVESTIMMO PRO`,
  'cgv.desc':`Condizioni generali di vendita degli studi di investimento in affitto, di promozione immobiliare e di compravendita INVESTIMMO PRO.`,
  'cgv.body':`<h1>Condizioni generali di vendita</h1>
-<p>In vigore dal 22 dicembre 2026.</p>
+<p>In vigore dal 23 dicembre 2026.</p>
 <h2>1. Prestatore</h2>
 <p>INVESTIMMO PRO (impresa individuale), Saint-Étienne (Loira, Francia). SIREN 830 612 180. Telefono: +33 6 50 31 85 32 · E-mail: investimmopro@outlook.fr. Identità completa del titolare: vedere le <a href="mentions-legales.html">note legali</a>.</p>
 <h2>2. Prestazione</h2>
