@@ -1,4 +1,4 @@
-// Moteur de calcul du simulateur promoteur. Mêmes formules que le classeur Excel de l'étude :
+// Moteur de calcul du simulateur promoteur. Mêmes formules que l'étude promoteur :
 // bilan HT, échéancier sur 48 mois (travaux en courbe en S, appels de fonds VEFA), intérêts sur la dette réelle.
 // p : hypothèses (taux en décimal) · s : écarts du scénario (prix, coûts, retard, taux, ventes).
 const NM=48;
