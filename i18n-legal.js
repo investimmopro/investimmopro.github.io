@@ -169,3 +169,4 @@ it:{
 <p>Le simulazioni e i report sono indicativi e basati sulle ipotesi inserite. Non costituiscono né una consulenza in materia di investimenti, né una consulenza legale o fiscale, né un'offerta di finanziamento. Falli validare dai professionisti competenti (banca, commercialista, notaio) prima di qualsiasi impegno.</p>`
 }
 });
+I18N.init();

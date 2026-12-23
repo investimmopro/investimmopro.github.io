@@ -1,7 +1,7 @@
 // Service worker : permet l'installation et l'usage hors ligne des simulateurs.
-const CACHE = 'ip-v5';
+const CACHE = 'ip-v7';
 const ASSETS = [
-  './', 'index.html', 'cgv.html', 'mentions-legales.html', 'i18n.js', 'i18n-legal.js',
+  './', 'index.html', 'cgv.html', 'mentions-legales.html', 'i18n.js', 'i18n-legal.js', 'simulateur.js', 'pwa.js',
   'promoteur/', 'promoteur/promoteur.css', 'promoteur/moteur.js', 'promoteur/promoteur.js', 'logo/logo-96.png',
   'fonts/fonts.css', 'fonts/inter.woff2', 'fonts/fraunces.woff2',
   'favicon.png', 'apple-touch-icon.png',

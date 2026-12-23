@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulateur promoteur immobilier gratuit : bilan et marge | INVESTIMMO PRO</title>
 <meta name="description" content="Bilan de promotion immobilière gratuit : marge nette, point mort, fonds propres et trois scénarios en 2 minutes. Étude promoteur complète à 149 €.">
@@ -308,6 +310,6 @@
 </div></footer>
 <script src="moteur.js"></script>
 <script src="promoteur.js"></script>
-<script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('../sw.js'))}</script>
+<script src="../pwa.js"></script>
 </body>
 </html>

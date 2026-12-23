@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Charge foncière : calculer le prix maximum du terrain | INVESTIMMO PRO</title>
 <meta name="description" content="Charge foncière : méthode du compte à rebours pour calculer le prix maximum d'un terrain à bâtir, avec un exemple chiffré complet.">
@@ -143,6 +145,6 @@
 <p style="font-size:14px;color:#46503A">Contenu informatif, avec des chiffres indicatifs : il ne constitue ni un conseil financier, ni un conseil fiscal ou juridique. Faites valider votre opération par votre banque, votre notaire et votre expert-comptable.</p>
 </main>
 <footer><a href="../">Accueil</a> · <a href="./">Espace promoteur</a> · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../cgv.html">Conditions de vente</a></footer>
-<script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('../sw.js'))}</script>
+<script src="../pwa.js"></script>
 </body>
 </html>

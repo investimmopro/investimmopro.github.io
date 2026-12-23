@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title data-i18n="ml.title">Mentions légales · INVESTIMMO PRO</title>
 <meta name="description" data-i18n-attr="content=ml.desc" content="Mentions légales du site INVESTIMMO PRO, investissement immobilier partout en France.">
@@ -40,7 +42,6 @@
 </main>
 <script src="i18n.js"></script>
 <script src="i18n-legal.js"></script>
-<script>I18N.init()</script>
-<script>if('serviceWorker' in navigator&&location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js'))}</script>
+<script src="pwa.js"></script>
 </body>
 </html>
