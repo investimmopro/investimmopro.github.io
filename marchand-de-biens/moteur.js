@@ -96,6 +96,8 @@ function compute(o){
  // Solde final : prêt et complément soldés, intérêts du complément, TVA récupérée, impôt.
  caisse+=deductible-du-dette-crowdInt-is;
  flux[fin].caisse=caisse;flux[fin].solde=0;
+ // Si les ventes ne remboursent pas tout, le solde à verser à la fin compte aussi.
+ if(caisse<creux-1e-6){creux=caisse;creuxMois=fin}
  const cash=-creux;
  return {not,achat,travHT,travTVA,annHT,annTVA,sansTVA,agATVA,agHT,agTVA,lots,parSurface,collectee,deductible,perdue,tvaNette:collectee-deductible,
   besoin,apport,crowd,crowdInt,crowdFrais,pret,interets,fraisBq,portage,loyers,revient,ventes,caHT,marge,is,net,cash,creuxMois,flux,fin,finTrav:trav?t1:0,
