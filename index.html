@@ -451,13 +451,17 @@ footer a{color:var(--gold2)}
 .door.pro .btn.gold{background:#DCC27A;color:#222B18}
 .space a{display:inline-flex;align-items:center;white-space:nowrap}
 @media(min-width:761px) and (max-width:960px){.brand small{display:none}.brand{font-size:16px}nav a{margin-left:11px;font-size:13.5px}.lang{margin-left:11px}nav .btn{padding:8px 11px;font-size:13px}}
-@media(min-width:761px) and (max-width:1360px){
+@media(min-width:761px) and (max-width:1560px){
  nav .space{display:none}
  .spacebar{display:flex;gap:8px;justify-content:center;padding:8px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
  .spacebar a{text-decoration:none;font:600 14px Inter,sans-serif;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:#fff}
  .spacebar a.on{background:var(--navy);color:#F7F4EC;border-color:var(--navy)}
  .spacebar .lang{display:none}
 }
+.space a.mdb::before,.spacebar a.mdb::before{background:#4A1F2A;box-shadow:0 0 0 2px #E0B98A}
+.space a.mdb:hover{background:#4A1F2A;color:#F9F3EC}
+@media(max-width:760px){.spacebar{flex-wrap:wrap;gap:6px}.spacebar a{flex:1 1 auto;font-size:13px;padding:9px 5px}.spacebar a::before{display:none}}
+.door.mdb{background:#4A1F2A;color:#F9F3EC;border-color:#4A1F2A;border-top-color:#E0B98A}.door.mdb p{color:#EBD9CF}.door.mdb .btn.gold{background:#E0B98A;color:#33141C}
 @media print{
  @page{size:A4;margin:12mm}
  body{background:#fff}
@@ -480,7 +484,7 @@ footer a{color:var(--gold2)}
 <header class="top"><div class="wrap">
   <a class="brand" href="#"><img src="logo/logo-96.png" alt="Logo INVESTIMMO PRO" width="40" height="40"><span>INVESTIMMO PRO<small data-i18n="tagline">Chiffrez l'avenir avant de signer le présent.</small></span></a>
   <nav>
-    <span class="space" role="group" aria-label="Espace"><a href="./" class="on inv" aria-current="page" data-i18n="sp.inv">Investisseur</a><a href="promoteur/" class="pro" data-i18n="sp.pro">Promoteur</a></span>
+    <span class="space" role="group" aria-label="Espace"><a href="./" class="on inv" aria-current="page" data-i18n="sp.inv">Investisseur</a><a href="promoteur/" class="pro" data-i18n="sp.pro">Promoteur</a><a href="marchand-de-biens/" class="mdb" data-i18n="sp.mdb">Marchand de biens</a></span>
     <a href="#simulateur" data-i18n="nav.sim">Simulateur</a>
     <a href="#pourquoi" data-i18n="nav.why">Pourquoi</a>
     <a href="#offres" data-i18n="nav.offers">Études</a>
@@ -492,7 +496,7 @@ footer a{color:var(--gold2)}
     <a class="btn navy" href="#simulateur" data-i18n="nav.cta">Rapport gratuit</a>
   </nav>
 </div><div class="mnav"><a href="#simulateur">Simulateur</a><a href="#pourquoi">Pourquoi</a><a href="#offres">Études</a><a href="guides.html"><strong>Guides</strong></a><a href="#faq">Questions</a></div></header>
-<div class="spacebar"><a href="./" class="on inv" aria-current="page" data-i18n="sp.inv">Investisseur</a><a href="promoteur/" class="pro" data-i18n="sp.pro">Promoteur</a><select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua"><option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="de" lang="de">DE</option><option value="it" lang="it">IT</option></select></div>
+<div class="spacebar"><a href="./" class="on inv" aria-current="page" data-i18n="sp.inv">Investisseur</a><a href="promoteur/" class="pro" data-i18n="sp.pro">Promoteur</a><a href="marchand-de-biens/" class="mdb" data-i18n="sp.mdb">Marchand de biens</a><select class="lang" aria-label="Langue · Language" title="Langue · Language · Idioma · Sprache · Lingua"><option value="fr" lang="fr">FR</option><option value="en" lang="en">EN</option><option value="es" lang="es">ES</option><option value="de" lang="de">DE</option><option value="it" lang="it">IT</option></select></div>
 
 <main>
 <section class="band hero"><div class="wrap">
@@ -603,11 +607,12 @@ footer a{color:var(--gold2)}
 </div></section>
 
 <section class="band" id="promoteur" style="background:#EFEADD"><div class="wrap">
-  <div class="eyebrow" data-i18n="sp.eyebrow">Deux espaces, un même outil</div>
-  <h2 data-i18n="sp.h2">Vous investissez ou vous construisez ?</h2>
+  <div class="eyebrow" data-i18n="sp.eyebrow">Trois métiers, trois simulateurs</div>
+  <h2 data-i18n="sp.h2">Vous louez, vous construisez ou vous revendez ?</h2>
   <div class="doors">
     <div class="door"><h3 data-i18n="sp.d1h">Investisseur locatif</h3><p data-i18n="sp.d1p">Rentabilité, cash-flow, résistance aux imprévus : rapport gratuit puis étude complète à 149 €.</p><a class="btn navy" href="#simulateur" style="margin-top:auto" data-i18n="sp.d1b">Simuler un achat locatif</a></div>
     <div class="door pro"><h3 data-i18n="sp.d2h">Promoteur immobilier</h3><p data-i18n="sp.d2p">Marge, point mort, financement et scénarios d'une opération, de quelques lots à un programme complet. Verdict gratuit puis étude à 149 €.</p><a class="btn gold" href="promoteur/" style="margin-top:auto" data-i18n="sp.d2b">Simuler une opération</a></div>
+    <div class="door mdb"><h3 data-i18n="sp.d3h">Marchand de biens</h3><p data-i18n="sp.d3p">Marge, score et trois scénarios d'un achat-revente. Verdict gratuit puis étude à 149 €.</p><a class="btn gold" href="marchand-de-biens/" style="margin-top:auto" data-i18n="sp.d3b">Simuler un achat-revente</a></div>
   </div>
 </div></section>
 
@@ -648,7 +653,7 @@ footer a{color:var(--gold2)}
     <div class="step"><h3>Cash-flow</h3><p>Ce qui reste chaque mois après le crédit, l'assurance et les charges. Positif, le bien s'autofinance. Négatif, il vous coûte de l'épargne chaque mois : c'est l'effort à tenir en cas de vacance locative.</p></div>
   </div>
   <p class="lead">Un bon investissement locatif ne se juge pas sur un seul chiffre : il se juge sur la résistance du projet quand les loyers baissent, que le logement reste vide ou que les taux montent. C'est ce que montrent les trois scénarios du rapport gratuit, et les seuils de rupture de l'étude complète.</p>
-  <p class="lead" style="margin-top:0">Pour aller plus loin : <a href="rentabilite-locative.html">calcul de la rentabilité locative</a>, <a href="cash-flow-investissement-locatif.html">le cash-flow</a> et <a href="frais-de-notaire-investissement-locatif.html">les frais de notaire</a> et <a href="guides.html">tous nos guides</a>.</p>
+  <p class="lead" style="margin-top:0">Pour aller plus loin : <a href="rentabilite-locative.html">calcul de la rentabilité locative</a>, <a href="cash-flow-investissement-locatif.html">le cash-flow</a> et <a href="frais-de-notaire-investissement-locatif.html">les frais de notaire</a> et <a href="guides.html">tous nos guides</a>. Vous achetez pour revendre ? Utilisez le <a href="marchand-de-biens/">simulateur marchand de biens</a>.</p>
   <p><a class="btn gold" href="#simulateur">Calculer la rentabilité de mon projet</a></p>
 </div></section>
 
