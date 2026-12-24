@@ -12,3 +12,13 @@
 .serie-l a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .serie .serie-n{font-size:14px;opacity:.85}
 @media(max-width:760px){.serie{grid-template-columns:1fr}.serie img{aspect-ratio:1/1;object-position:50% 12%}}
+/* Petit bandeau sous le premier bloc : mène à l'encart du héros. */
+#heros{scroll-margin-top:70px}
+.serie-b{border-bottom:1px solid var(--line);background:var(--card);padding:0 max(5vw,16px)}
+.serie-b a{display:flex;align-items:center;gap:14px;max-width:1180px;margin:0 auto;padding:12px 0;text-decoration:none;color:var(--ink);line-height:1.35}
+.serie-b img{width:56px;height:56px;border-radius:50%;flex:none;border:2px solid var(--gold2)}
+.serie-b span{flex:0 1 auto}
+.serie-b svg{width:22px;height:22px;flex:none;margin-left:auto;fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.serie-b a:hover b{text-decoration:underline}
+.serie-b a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+@media(max-width:760px){#heros{scroll-margin-top:110px}}
