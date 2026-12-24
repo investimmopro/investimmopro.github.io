@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marge d'un marchand de biens : calcul et exemple chiffré | INVESTIMMO PRO</title>
+<meta name="description" content="Marge d'un marchand de biens : prix de revient poste par poste, exemple chiffré, marge avant et après impôt, et effet d'une baisse de prix ou d'un retard.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://investimmopro.fr/marchand-de-biens/marge-marchand-de-biens.html">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#4A1F2A">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="INVESTIMMO PRO">
+<meta property="og:url" content="https://investimmopro.fr/marchand-de-biens/marge-marchand-de-biens.html">
+<meta property="og:title" content="Calculer la marge d'un marchand de biens, poste par poste">
+<meta property="og:description" content="Marge d'un marchand de biens : prix de revient poste par poste, exemple chiffré, marge avant et après impôt, et effet d'une baisse de prix ou d'un retard.">
+<meta property="og:image" content="https://investimmopro.fr/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>body{background:#F8F3EE;color:#4A1F2A;font:17px/1.65 Inter,system-ui,sans-serif;margin:0}header{background:#4A1F2A;padding:14px max(5vw,16px)}header a{color:#F8F3EE;text-decoration:none;font:600 18px Fraunces,Georgia,serif}main{max-width:780px;margin:0 auto;padding:36px max(5vw,16px) 24px}h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2}h1{font-size:clamp(30px,5vw,42px);margin:8px 0 12px}h2{font-size:26px;margin:36px 0 8px}.lead{font-size:19px;color:#574247}.crumb{font-size:14px;color:#574247}a{color:#8A4B22}.tbl{border-collapse:collapse;width:100%;margin:16px 0}.tbl td,.tbl th{border-bottom:1px solid #DCCBC1;padding:9px 6px;text-align:left}.tbl td+td,.tbl th+th{text-align:right}.btn{display:inline-block;background:#E0B98A;color:#4A1F2A;font-weight:700;padding:14px 22px;border-radius:8px;text-decoration:none}.cta{background:#4A1F2A;color:#F8F3EE;border-radius:10px;padding:24px;margin:36px 0}.cta h2{margin-top:0;color:#F8F3EE}details{border-top:1px solid #DCCBC1;padding:10px 0}summary{font-weight:600;cursor:pointer}.more a{display:block;margin:4px 0}footer{max-width:780px;margin:0 auto;padding:16px max(5vw,16px) 40px;font-size:14px;color:#574247}/*c2*/header{background:linear-gradient(90deg,#4A1F2A,#8A4B22);border-bottom:4px solid #8A4B22}h1{color:#4A1F2A;border-bottom:5px solid #8A4B22;display:inline-block;padding-bottom:6px}h2{color:#4A1F2A;background:linear-gradient(90deg,#F0DED2,rgba(240,222,210,0));border-left:6px solid #8A4B22;padding:8px 12px;border-radius:0 6px 6px 0}h2#sources{background:linear-gradient(90deg,#F1E4C4,rgba(241,228,196,0));border-left-color:#B8893B}.cta h2{background:none;border:0;padding:0}.lead{background:#F9F2D9;border-left:5px solid #E0B98A;padding:14px 16px;border-radius:0 8px 8px 0}.tbl{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 4px rgba(74,31,42,.12)}.tbl thead th,.tbl tr:first-child th,.tbl tr th{background:#8A4B22;color:#fff}.tbl tbody tr:nth-child(even) td{background:#FAF3EE}.tbl td:last-child{font-weight:600;color:#4A1F2A}main strong{color:#4A1F2A}a{color:#8A5A12}.crumb a{color:#8A4B22}.cta{background:linear-gradient(135deg,#4A1F2A,#8A4B22);border-top:5px solid #E0B98A}.btn{background:#E0B98A;box-shadow:0 2px 0 #B8893B}details{background:#fff;border:1px solid #DCCBC1;border-left:5px solid #8A4B22;border-radius:8px;padding:10px 14px;margin:8px 0}details[open]{background:#FDF9F6}footer{border-top:4px solid #8A4B22;margin-top:20px;padding-top:16px}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://investimmopro.fr/marchand-de-biens/marge-marchand-de-biens.html#article",
+   "headline": "Calculer la marge d'un marchand de biens, poste par poste",
+   "description": "Marge d'un marchand de biens : prix de revient poste par poste, exemple chiffré, marge avant et après impôt, et effet d'une baisse de prix ou d'un retard.",
+   "inLanguage": "fr-FR",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "mainEntityOfPage": "https://investimmopro.fr/marchand-de-biens/marge-marchand-de-biens.html",
+   "author": {
+    "@id": "https://investimmopro.fr/#organization"
+   },
+   "publisher": {
+    "@id": "https://investimmopro.fr/#organization"
+   },
+   "image": "https://investimmopro.fr/partage.jpg"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Accueil",
+     "item": "https://investimmopro.fr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Marchand de biens",
+     "item": "https://investimmopro.fr/marchand-de-biens/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Calculer la marge d'un marchand de biens, poste par poste",
+     "item": "https://investimmopro.fr/marchand-de-biens/marge-marchand-de-biens.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quelle est la marge moyenne d'un marchand de biens ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Aucun chiffre officiel ne fait référence. Nous retenons 15 % du prix de revient avant impôt comme seuil de prudence. La bonne marge est celle qui absorbe une baisse de prix et un retard."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La marge se calcule-t-elle avant ou après impôt ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On décide avec la marge avant impôt, car l'impôt dépend de la société et de ses autres résultats. On vérifie ensuite ce qui reste après impôt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il compter son propre temps ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, pour juger si l'opération en vaut la peine. Il n'apparaît pas dans le prix de revient tant que la société ne vous rémunère pas."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header style="display:flex;align-items:center;justify-content:space-between;gap:12px"><a href="../">INVESTIMMO PRO</a><span><a href="./#guides" style="font:500 15px Inter,Arial,sans-serif;margin-left:16px">Guides</a><a href="./#simulateur" style="font:500 15px Inter,Arial,sans-serif;margin-left:16px">Simulateur</a></span></header>
+<main>
+<p class="crumb"><a href="../">Accueil</a> › <a href="./">Marchand de biens</a> › Calculer la marge d'un marchand de biens, poste par poste</p>
+<h1>Calculer la marge d'un marchand de biens, poste par poste</h1>
+<p class="lead">Acheter 140 000 €, revendre 265 000 € : la marge n'est pas de 125 000 €. Entre les deux, il y a tous les coûts que l'annonce ne montre pas.</p>
+<h2>La formule</h2>
+<p><strong>Marge = prix de vente hors TVA éventuelle − prix de revient.</strong> Le prix de revient rassemble tout ce que l'opération a coûté, de la promesse à la dernière signature.</p>
+<h2>Exemple chiffré</h2>
+<p>L'exemple de ce guide est fictif : un appartement acheté 140 000 €, 40 000 € HT de travaux, revendu 265 000 € au bout de 12 mois. Il est calculé avec le moteur du simulateur marchand de biens.</p><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Poste</th><th>Montant</th></tr></thead><tbody>
+<tr><td>Achat et frais d'acquisition HT</td><td>143 857 €</td></tr>
+<tr><td>Travaux HT, avec 10 % d'imprévus</td><td>44 000 €</td></tr>
+<tr><td>TVA non récupérable</td><td>7 512 €</td></tr>
+<tr><td>Diagnostics et frais annexes HT</td><td>3 000 €</td></tr>
+<tr><td>Honoraires de revente HT</td><td>11 042 €</td></tr>
+<tr><td>Taxe foncière et charges</td><td>2 400 €</td></tr>
+<tr><td>Intérêts du prêt</td><td>7 558 €</td></tr>
+<tr><td>Frais bancaires</td><td>3 023 €</td></tr>
+<tr><td><strong>Prix de revient</strong></td><td>222 391 €</td></tr>
+<tr><td>Prix de revente</td><td>265 000 €</td></tr>
+<tr><td><strong>Marge avant impôt</strong></td><td>42 609 €</td></tr>
+</tbody></table></div>
+<p>La marge représente <strong>19,2 % du prix de revient</strong>. Après l'impôt sur les sociétés, il reste 36 207 € dans la société. Ce n'est pas encore votre revenu : il faut ensuite se verser un salaire ou des dividendes.</p>
+<h2>Ce qui fait fondre la marge</h2>
+<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Situation</th><th>Marge</th><th>% du revient</th></tr></thead><tbody>
+<tr><td>Cas prévu</td><td>42 609 €</td><td>19,2 %</td></tr>
+<tr><td>Revente 5 % moins chère</td><td>30 021 €</td><td>13,5 %</td></tr>
+<tr><td>Revente 10 % moins chère</td><td>17 434 €</td><td>7,9 %</td></tr>
+<tr><td>Travaux 20 % plus chers</td><td>32 251 €</td><td>13,9 %</td></tr>
+<tr><td>6 mois de retard</td><td>37 630 €</td><td>16,6 %</td></tr>
+<tr><td>Prix −10 %, travaux +15 %, 6 mois de retard</td><td>4 505 €</td><td>1,9 %</td></tr>
+</tbody></table></div>
+<p>Le prix de revente est le levier le plus sensible. Un retard seul coûte peu dans cet exemple, mais il arrive rarement seul : un bien long à vendre finit souvent par être vendu moins cher.</p>
+<h2>Trois marges à ne pas confondre</h2>
+<ul><li><strong>Marge brute :</strong> prix de vente moins prix d'achat. Elle ne dit presque rien.</li><li><strong>Marge avant impôt :</strong> après tous les coûts. C'est elle qui sert à décider.</li><li><strong>Marge nette :</strong> après l'impôt sur les sociétés, et avant votre propre imposition.</li></ul>
+<div class="cta"><h2>Testez votre opération en 2 minutes</h2><p>Le simulateur marchand de biens gratuit donne la marge, un score et trois scénarios. Rien n'est envoyé.</p><p><a class="btn" href="./#simulateur">Ouvrir le simulateur marchand de biens</a></p></div>
+<h2>Questions fréquentes</h2>
+<details><summary>Quelle est la marge moyenne d'un marchand de biens ?</summary><p>Aucun chiffre officiel ne fait référence. Nous retenons 15 % du prix de revient avant impôt comme seuil de prudence. La bonne marge est celle qui absorbe une baisse de prix et un retard.</p></details>
+<details><summary>La marge se calcule-t-elle avant ou après impôt ?</summary><p>On décide avec la marge avant impôt, car l'impôt dépend de la société et de ses autres résultats. On vérifie ensuite ce qui reste après impôt.</p></details>
+<details><summary>Faut-il compter son propre temps ?</summary><p>Oui, pour juger si l'opération en vaut la peine. Il n'apparaît pas dans le prix de revient tant que la société ne vous rémunère pas.</p></details>
+<h2 id="sources">Sources</h2>
+<ul><li><strong>Calcul INVESTIMMO PRO</strong> : exemples chiffrés, obtenus avec le simulateur marchand de biens ; les montants sont des hypothèses d'illustration.</li><li><a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36215" rel="noopener">Service-Public Entreprendre : impôt sur les sociétés</a> : taux de 15 % et 25 %.</li></ul>
+<p style="font-size:14px;color:#574247">Sources contrôlées le 24/12/2026. Les règles et les chiffres peuvent évoluer : vérifiez-les sur les sites officiels avant toute décision.</p>
+<h2>À lire aussi</h2>
+<p class="more"><a href="frais-de-notaire-marchand-de-biens.html">Frais de notaire du marchand de biens : l'engagement de revendre</a><a href="tva-marchand-de-biens.html">TVA du marchand de biens : marge, prix total ou exonération ?</a><a href="financement-marchand-de-biens.html">Financer une opération de marchand de biens</a><a href="../guides.html"><strong>Tous les guides</strong></a></p>
+<p style="font-size:14px;color:#574247">Contenu informatif, avec des chiffres indicatifs : il ne constitue ni un conseil financier, ni un conseil fiscal ou juridique. Faites valider votre opération par votre banque, votre notaire et votre expert-comptable.</p>
+</main>
+<footer><a href="../">Accueil</a> · <a href="./">Espace marchand de biens</a> · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../cgv.html">Conditions de vente</a></footer>
+<script src="../pwa.js"></script>
+</body>
+</html>
