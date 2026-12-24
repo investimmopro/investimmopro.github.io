@@ -239,6 +239,7 @@
 }
 </script>
 <link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="videos/video.css">
 <style>
 :root{--bg:#F7F4EC;--card:#fff;--ink:#0F1B2D;--soft:#3A4250;--line:#CFC8B6;--gold:#7A5C22;--gold2:#D9C28F;--navy:#0F1B2D;--pos:#1d6b45;--neg:#a3271c;--warn:#7A4B0C}
 *{box-sizing:border-box;min-width:0}
@@ -578,6 +579,18 @@ footer a{color:var(--gold2)}
   </div>
 </div></section>
 
+<section class="band vid-fr" lang="fr" id="video" style="padding-bottom:0"><div class="wrap"><div class="vid">
+  <figure><video src="videos/loyer-et-apres.mp4" poster="videos/loyer-et-apres.jpg" width="864" height="1080" preload="none" muted loop playsinline controls aria-label="Vidéo sans son : une maison se remplit avec le loyer, puis se vide avec le crédit, l'assurance et les charges" aria-describedby="video-texte"></video></figure>
+  <div id="video-texte">
+    <div class="eyebrow">L'exemple en 13 secondes</div>
+    <h2>700 € de loyer… et après ?</h2>
+    <p>Un loyer qui couvre presque le crédit ne suffit pas. Il faut aussi payer l'assurance et les charges.</p>
+    <ul class="vid-l"><li><span>Loyer encaissé</span><b>+ 700 €</b></li><li><span>Mensualité du crédit</span><b>− 696 €</b></li><li><span>Assurance du prêt</span><b>− 30 €</b></li><li><span>Charges non récupérables</span><b>− 138 €</b></li><li><span>Ce qu'il manque chaque mois</span><b>− 164 €</b></li></ul>
+    <p class="vid-n">Exemple fictif, calcul INVESTIMMO PRO, avant impôt : 120 000 € empruntés sur 20 ans à 3,5 %. <a href="cash-flow-investissement-locatif.html">Voir le calcul du cash-flow</a>.</p>
+    <a class="btn navy" href="#simulateur">Calculer mon cas gratuitement</a>
+  </div>
+</div></div></section>
+
 <section class="band" id="pourquoi"><div class="wrap">
   <div class="eyebrow" data-i18n="why.eyebrow">Pourquoi une étude complète</div>
   <h2 data-i18n="why.h2">Le rapport gratuit montre un mois. L'étude montre jusqu'où le projet résiste.</h2>
@@ -693,6 +706,7 @@ footer a{color:var(--gold2)}
 
 <script src="i18n.js"></script>
 <script src="simulateur.js"></script>
+<script src="videos/video.js"></script>
 <script src="pwa.js"></script>
 </body>
 </html>

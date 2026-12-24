@@ -22,6 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../videos/video.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -447,6 +448,18 @@ footer a{color:var(--gold2)}
   </div>
 </div></section>
 
+<section class="band" id="video" style="padding-top:0"><div class="wrap"><div class="vid">
+  <figure><video src="../videos/ce-qui-reste-marchand.mp4" poster="../videos/ce-qui-reste-marchand.jpg" width="864" height="1080" preload="none" muted loop playsinline controls aria-label="Vidéo sans son : deux maisons abîmées sont rénovées et vendues, puis les dépenses et les impôts sont retirés un à un" aria-describedby="video-texte"></video></figure>
+  <div id="video-texte">
+    <div class="eyebrow">L'exemple en 14 secondes</div>
+    <h2>420 000 € de ventes. Et dans la poche ?</h2>
+    <p>Deux opérations réussies dans l'année, puis tout ce qu'il faut payer avant de parler de revenu.</p>
+    <ul class="vid-l"><li><span>Ventes des deux logements</span><b>420 000 €</b></li><li><span>Achats, travaux, crédit, vente</span><b>− 353 200 €</b></li><li><span>Frais fixes de la société</span><b>− 9 000 €</b></li><li><span>Impôt sur les sociétés</span><b>− 10 200 €</b></li><li><span>Impôt et prélèvements personnels</span><b>− 14 946 €</b></li><li><span>Ce qui reste, soit 2 721 € par mois</span><b>32 654 €</b></li></ul>
+    <p class="vid-n">Exemple fictif, calcul INVESTIMMO PRO, aux taux d'impôt de 2026 : impôt sur les sociétés de 15 % puis 25 %, dividendes à 31,4 %. TVA supposée sans effet, bénéfice distribué en entier. Sources : Service-Public.gouv.fr, fiches <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36215" rel="noopener">F36215</a> et <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F32963" rel="noopener">F32963</a>.</p>
+    <a class="btn navy" href="#simulateur">Calculer ma marge gratuitement</a>
+  </div>
+</div></div></section>
+
 <section class="band" id="simulateur" style="padding-top:0"><div class="wrap">
   <div class="eyebrow">Simulateur marchand de biens</div>
   <h2>Simulez votre opération</h2>
@@ -542,6 +555,7 @@ footer a{color:var(--gold2)}
 
 <script src="moteur.js"></script>
 <script src="marchand.js"></script>
+<script src="../videos/video.js"></script>
 <script src="../pwa.js"></script>
 </body>
 </html>
