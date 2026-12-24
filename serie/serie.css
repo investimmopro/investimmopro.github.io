@@ -1,0 +1,14 @@
+/* Série BD : le héros de chaque espace, avec l'appel à le suivre. Reprend les couleurs de la page (--navy, --gold2). */
+.serie{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);background:var(--navy);color:#F7F4EC;border-radius:18px;overflow:hidden}
+.serie img{display:block;width:100%;height:100%;min-height:100%;object-fit:cover;object-position:50% 20%;aspect-ratio:4/5}
+.serie-t{padding:clamp(26px,4.5vw,60px);align-self:center}
+.serie .eyebrow{color:var(--gold2)}
+.serie p{max-width:54ch;margin:14px 0 0}
+.serie .serie-q{font:600 clamp(19px,2vw,23px)/1.35 Fraunces,Georgia,serif;color:var(--gold2)}
+.serie-l{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.serie-l a{display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;border-radius:8px;border:1px solid rgba(247,244,236,.55);font-weight:700;text-decoration:none}
+.serie-l li:first-child a{background:var(--gold2);border-color:var(--gold2);color:var(--ink)}
+.serie-l a:hover{text-decoration:underline}
+.serie-l a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.serie .serie-n{font-size:14px;opacity:.85}
+@media(max-width:760px){.serie{grid-template-columns:1fr}.serie img{aspect-ratio:1/1;object-position:50% 12%}}
