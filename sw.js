@@ -1,5 +1,5 @@
 // Service worker : permet l'installation et l'usage hors ligne des simulateurs.
-const CACHE = 'ip-v9';
+const CACHE = 'ip-v10';
 const ASSETS = [
   './', 'index.html', 'cgv.html', 'mentions-legales.html', 'i18n.js', 'i18n-legal.js', 'simulateur.js', 'pwa.js',
   'marchand-de-biens/', 'marchand-de-biens/moteur.js', 'marchand-de-biens/marchand.js',
