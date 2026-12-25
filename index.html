@@ -392,6 +392,12 @@ legend{font:600 15px Inter,sans-serif;color:var(--gold);margin-bottom:8px}
 .cmp td:last-child{background:#FBF8F0}
 @media(max-width:640px){.cmp{font-size:13px}.cmp th,.cmp td{padding:9px 8px}}
 .docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
+.apercu{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.apercu .pgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.apercu img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+.apercu h3{font-size:22px}
+.apercu p{margin:0;color:var(--soft)}
+.apercu .btn{align-self:flex-start}
 .doc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
 .doc .pg{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600}
 .doc h3{font-size:22px}
@@ -623,6 +629,12 @@ footer a{color:var(--gold2)}
   <h2 data-i18n="recv.h2">Un rapport premium de 8 pages</h2>
   <div class="docs">
     <div class="doc" data-i18n="recv.doc"><div class="pg">Rapport premium · 8 pages</div><h3>Le projet tient-il ?</h3><ul><li>Avis de viabilité sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture : jusqu'où le projet résiste</li><li>1 000 cas simulés et probabilité de réussite</li><li>Conditions à réunir et pièces à demander</li></ul><p>Pour décider : oui, non, ou oui à condition de…</p></div>
+    <div class="apercu" id="exemple">
+      <a class="pgs" href="exemple/exemple-rapport-premium.pdf" target="_blank" rel="noopener" aria-label="Ouvrir l'exemple de rapport premium (PDF)"><img src="exemple/couverture.webp" alt="Couverture du rapport : Le projet tient-il ?" width="640" height="926" loading="lazy" decoding="async"><img src="exemple/verdict.webp" alt="Page verdict : viable sous conditions, 14 sur 18" width="640" height="926" loading="lazy" decoding="async"><img src="exemple/resistance.webp" alt="Page résistance aux chocs et seuils de rupture" width="640" height="926" loading="lazy" decoding="async"></a>
+      <h3 data-i18n="exr.h">Feuilletez un exemple complet</h3>
+      <p data-i18n="exr.p">Un immeuble inventé de 4 logements, 226 800 € investis. Verdict : viable sous conditions, 14 sur 18. Le bien et tous les chiffres sont fictifs.</p>
+      <a class="btn navy" href="exemple/exemple-rapport-premium.pdf" target="_blank" rel="noopener" data-i18n="exr.btn">Voir l'exemple · PDF, 8 pages</a>
+    </div>
   </div>
   <p class="small" style="margin-top:16px" data-i18n="why.note">Simulations à faire valider par votre expert-comptable et votre banque : l'étude est une aide à la décision, pas un conseil fiscal ni une offre de prêt.</p>
 </div></section>
@@ -666,6 +678,7 @@ footer a{color:var(--gold2)}
       <div class="price" data-i18n="o2.price">149 € <small>· sous 72 h ouvrées</small></div>
       <p style="margin:0;color:#D5DBE5" data-i18n="o2.p">Moins d'un mois de loyer, pour éviter une erreur que vous paieriez pendant 20 ans.</p>
       <ul data-i18n="o2.list"><li>Avis de viabilité et score sur 9 critères</li><li>Plan de financement et trésorerie</li><li>Seuils de rupture : jusqu'où le projet résiste</li><li>1 000 cas simulés et probabilité de réussite</li><li>Conditions à réunir et pièces à demander</li><li>Un rapport premium de 8 pages en PDF</li></ul>
+      <a class="btn ghost" href="exemple/exemple-rapport-premium.pdf" target="_blank" rel="noopener" style="margin-top:0" data-i18n="exr.btn">Voir l'exemple · PDF, 8 pages</a>
       <label class="consent"><input type="checkbox" class="cgv-ok"> <span data-i18n="consent">J'ai lu les <a href="cgv.html" target="_blank">conditions de vente</a>. Je demande que l'étude soit réalisée sans attendre la fin du délai de rétractation de 14 jours, et je reconnais perdre ce droit une fois l'étude entièrement remise.</span></label>
       <p class="consent-msg" role="alert" style="margin:0"></p>
       <a class="btn gold pay" href="https://checkout.revolut.com/pay/0884cff3-2b2b-47c7-a6a1-479dade2dc42" target="_blank" rel="noopener" data-i18n="pay.btn">Payer mon étude · 149 €</a>
