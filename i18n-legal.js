@@ -41,6 +41,7 @@ en:{
 <p>GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
 <h2>Personal data</h2>
 <p>The simulator and the level-1 report are calculated in your browser: no data you enter is transmitted or stored. If you contact me (WhatsApp, telephone, email), your information is used solely to answer your request. You may request to consult, correct or delete it at any time by email.</p>
+<p>Visit statistics: the site uses GoatCounter, with no cookies and no advertising. It counts pages viewed, clicks on the main buttons, the referring site or campaign, browser type, screen size and country. Your IP address is not kept in these statistics, and nothing you enter in the simulators is included. You can opt out with the button at the bottom of this page.</p>
 <p>Exchanges via WhatsApp go through the WhatsApp messaging service (Meta group), subject to its own terms and privacy policy. If you prefer, you can contact me by email or telephone.</p>
 <p>If you believe your rights are not being respected, you can file a complaint with the CNIL, the French data protection authority (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
 <h2>Disclaimer</h2>
@@ -71,6 +72,7 @@ es:{
 <p>El estudio es una ayuda a la decisión basada en la información y las hipótesis facilitadas por el cliente. No constituye ni un asesoramiento en inversión financiera, ni un asesoramiento jurídico o fiscal, ni una oferta o promesa de financiación. Los resultados reales pueden diferir. Corresponde al cliente hacer validar su proyecto por los profesionales competentes (banco, asesor contable, notario). La responsabilidad del prestador se limita al importe pagado por el estudio.</p>
 <h2>7. Datos personales</h2>
 <p>La información facilitada se utiliza únicamente para realizar el estudio y comunicarse con el cliente. No se cede ni se vende. El cliente puede solicitar su consulta o supresión en cualquier momento por correo electrónico.</p>
+<p>Medición de visitas: el sitio utiliza GoatCounter, sin cookies ni publicidad. Se cuentan las páginas vistas, los clics en los botones principales, el sitio o la campaña de procedencia, el tipo de navegador, el tamaño de la pantalla y el país. Su dirección IP no se conserva en estas estadísticas y no figura nada de lo que introduce en los simuladores. Puede rechazar esta medición con el botón al final de esta página.</p>
 <h2>8. Reclamaciones y litigios</h2>
 <p>Cualquier reclamación puede dirigirse por correo electrónico a investimmopro@outlook.fr; se responde en un plazo de 15 días. Las presentes condiciones se rigen por el derecho francés.</p>`,
  'ml.title':`Aviso legal · INVESTIMMO PRO`,
@@ -133,6 +135,7 @@ de:{
 <p>GitHub Pages, ein Dienst von GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
 <h2>Datenschutz</h2>
 <p>Der Simulator und der Basisbericht werden in Ihrem Browser berechnet: Keine eingegebenen Daten werden übertragen oder gespeichert. Wenn Sie mich kontaktieren (WhatsApp, Telefon, E-Mail), werden Ihre Angaben ausschließlich zur Beantwortung Ihrer Anfrage verwendet. Sie können jederzeit per E-Mail Auskunft, Berichtigung oder Löschung verlangen.</p>
+<p>Besuchsmessung: Die Website verwendet GoatCounter, ohne Cookies und ohne Werbung. Gezählt werden aufgerufene Seiten, Klicks auf die wichtigsten Schaltflächen, die verweisende Website oder Kampagne, Browsertyp, Bildschirmgröße und Land. Ihre IP-Adresse wird in diesen Statistiken nicht gespeichert, und Ihre Eingaben in den Simulatoren sind nicht enthalten. Mit der Schaltfläche am Ende dieser Seite können Sie die Zählung ablehnen.</p>
 <p>Der Austausch über WhatsApp läuft über den Nachrichtendienst WhatsApp (Meta-Gruppe), der eigenen Bedingungen und einer eigenen Datenschutzrichtlinie unterliegt. Wenn Sie möchten, können Sie mich auch per E-Mail oder Telefon kontaktieren.</p>
 <p>Wenn Sie der Ansicht sind, dass Ihre Rechte nicht gewahrt werden, können Sie eine Beschwerde bei der CNIL, der französischen Datenschutzbehörde, einreichen (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
 <h2>Hinweis</h2>
@@ -163,6 +166,7 @@ it:{
 <p>Lo studio è un supporto alla decisione basato sulle informazioni e sulle ipotesi fornite dal cliente. Non costituisce né una consulenza in materia di investimenti finanziari, né una consulenza legale o fiscale, né un'offerta o una promessa di finanziamento. I risultati reali possono differire. Spetta al cliente far validare il proprio progetto dai professionisti competenti (banca, commercialista, notaio). La responsabilità del prestatore è limitata all'importo pagato per lo studio.</p>
 <h2>7. Dati personali</h2>
 <p>Le informazioni trasmesse servono unicamente a realizzare lo studio e a comunicare con il cliente. Non vengono né cedute né rivendute. Il cliente può chiederne la consultazione o la cancellazione in qualsiasi momento via e-mail.</p>
+<p>Misurazione delle visite: il sito usa GoatCounter, senza cookie né pubblicità. Vengono contate le pagine viste, i clic sui pulsanti principali, il sito o la campagna di provenienza, il tipo di browser, le dimensioni dello schermo e il paese. Il tuo indirizzo IP non viene conservato in queste statistiche e nulla di ciò che inserisci nei simulatori vi figura. Puoi rifiutare questo conteggio con il pulsante in fondo a questa pagina.</p>
 <h2>8. Reclami e controversie</h2>
 <p>Qualsiasi reclamo può essere inviato via e-mail a investimmopro@outlook.fr; viene fornita una risposta entro 15 giorni. Le presenti condizioni sono soggette alla legge francese.</p>`,
  'ml.title':`Note legali · INVESTIMMO PRO`,
