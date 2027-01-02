@@ -89,4 +89,18 @@ ok.addEventListener('change',()=>{if(ok.checked)msg.textContent=''});
 document.querySelectorAll('a.pay').forEach(a=>a.addEventListener('click',e=>{if(ok.checked)return;e.preventDefault();msg.textContent='Cochez la case ci-dessus pour accéder au paiement.';ok.scrollIntoView({block:'center'});ok.focus()}));
 // Lien reçu : seuls les nombres et choix connus sont repris.
 let lu=null;try{if(location.hash.startsWith('#op=')){const o=JSON.parse(decodeURIComponent(location.hash.slice(4)));if(o&&typeof o==='object'&&Array.isArray(o.lots))lu={...o,portage:o.charges,vente:o.lots.reduce((s,l)=>s+l.prix,0),tva:o.tvaChoisie||o.lots[0]?.tva,date:o.dateAchat}}}catch(e){}
-if(lu)fill(lu);else{press('appart');fill(P.appart[1])}
+// Budget travaux reçu par un lien : ?travaux=25000 (TTC) ou ?travaux=25000&base=ht. TVA de rénovation prise à 10 %.
+function travauxRecus(){
+ const q=new URLSearchParams(location.search),s=(q.get('travaux')||'').replace(',','.'),n=/^\d+(\.\d+)?$/.test(s)?+s:NaN;
+ return n>=0&&n<=1e7?{n,ht:q.get('base')==='ht'}:null;
+}
+const recu=lu?null:travauxRecus();
+if(lu)fill(lu);
+else if(recu){
+ // Ce simulateur compte les travaux hors taxes, puis ajoute la TVA à 10 %.
+ const ht=Math.round(recu.ht?recu.n:recu.n/1.1);
+ press('');fill({...P.appart[1],travaux:ht});
+ $('import').textContent='Budget travaux importé : '+eur(ht)+' hors taxes. Les autres valeurs sont un exemple : remplacez-les par les vôtres.';
+ $('import').hidden=false;
+}
+else{press('appart');fill(P.appart[1])}

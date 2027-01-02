@@ -185,4 +185,17 @@ $('printbtn').addEventListener('click',()=>print());
 I.on(()=>{labels();paypal();document.querySelectorAll('.consent-msg').forEach(m=>{if(m.textContent)m.textContent=t('pay.msg')});calc()});
 I.init();
 load('libre');
+// Budget travaux reçu par un lien : ?travaux=25000 (TTC) ou ?travaux=25000&base=ht. TVA de rénovation prise à 10 %.
+function travauxRecus(){
+ const q=new URLSearchParams(location.search),s=(q.get('travaux')||'').replace(',','.'),n=/^\d+(\.\d+)?$/.test(s)?+s:NaN;
+ return n>=0&&n<=1e7?{n,ht:q.get('base')==='ht'}:null;
+}
+const recu=travauxRecus();
+if(recu){
+ const ttc=Math.round(recu.ht?recu.n*1.1:recu.n);
+ $('travaux').value=String(ttc);cur=null;
+ pr.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));
+ const note=()=>{$('import').textContent=t('imp.ok',eur(ttc));$('import').hidden=false};
+ note();I.on(note);calc();
+}
 }
